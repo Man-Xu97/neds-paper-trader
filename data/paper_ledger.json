@@ -1,5 +1,5 @@
 {
-  "cash_aud": "986.07",
+  "cash_aud": "982.07",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -709,6 +709,74 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-11-29T12:04:28.092218+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:6c21bfe5-53ec-4334-8f4b-eba52c4a226b:3",
+      "race_id": "6c21bfe5-53ec-4334-8f4b-eba52c4a226b",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Bay Ja Blue",
+      "market": "PLACE",
+      "win_odds": "2.6",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-29T20:25:10.427852+00:00",
+      "start_time": "2026-11-29T20:29:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:93c96313-8cc5-4e7d-ae58-354aa7ee8ff7:6",
+      "race_id": "93c96313-8cc5-4e7d-ae58-354aa7ee8ff7",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Graduation Day",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-29T20:25:10.427896+00:00",
+      "start_time": "2026-11-29T20:30:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:f763eb10-6ac8-4ae6-acf0-730cfc1aa81d:1",
+      "race_id": "f763eb10-6ac8-4ae6-acf0-730cfc1aa81d",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Her Final Word",
+      "market": "PLACE",
+      "win_odds": "3.8",
+      "odds": "1.55",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-29T20:25:10.427922+00:00",
+      "start_time": "2026-11-29T20:33:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:57993f91-7d81-420c-9b33-9039f5038034:4",
+      "race_id": "57993f91-7d81-420c-9b33-9039f5038034",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Ciborio",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.12",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-29T20:25:10.427944+00:00",
+      "start_time": "2026-11-29T20:33:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
