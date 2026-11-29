@@ -1,5 +1,5 @@
 {
-  "cash_aud": "984.89",
+  "cash_aud": "986.07",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -701,8 +701,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-29T03:15:42.377627+00:00",
       "start_time": "2026-11-29T03:35:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.18",
+        "profit_aud": "0.18",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-11-29T12:04:28.092218+00:00"
+      }
     }
   ]
 }
