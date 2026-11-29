@@ -1,5 +1,5 @@
 {
-  "cash_aud": "985.89",
+  "cash_aud": "984.89",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -686,6 +686,23 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-11-28T16:48:03.525760+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:b6a49fd6-339c-4ec4-a545-28cbdf4f828b:4",
+      "race_id": "b6a49fd6-339c-4ec4-a545-28cbdf4f828b",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Weasel Sea",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.18",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-29T03:15:42.377627+00:00",
+      "start_time": "2026-11-29T03:35:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
