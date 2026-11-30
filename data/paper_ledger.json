@@ -1,5 +1,5 @@
 {
-  "cash_aud": "979.69",
+  "cash_aud": "980.15",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -838,8 +838,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:51.784355+00:00",
       "start_time": "2026-11-30T02:06:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.24",
+        "profit_aud": "0.24",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-11-30T11:28:26.622985+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:22c6a8f0-ddff-4dab-b91c-09571e7b728b:8",
@@ -855,8 +861,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:51.784419+00:00",
       "start_time": "2026-11-30T02:12:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.22",
+        "profit_aud": "0.22",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-11-30T11:28:26.623034+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:bc10acf2-e0f2-4acf-a082-936952fad25f:1",
@@ -872,6 +884,40 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:51.784457+00:00",
       "start_time": "2026-11-30T02:27:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:973ac2ba-1067-4e22-b639-801de8a95094:2",
+      "race_id": "973ac2ba-1067-4e22-b639-801de8a95094",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Ready Already",
+      "market": "PLACE",
+      "win_odds": "2.0",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T11:28:30.754458+00:00",
+      "start_time": "2026-11-30T11:35:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:01058147-b60b-4b56-93a3-bcbf2bc1573c:1",
+      "race_id": "01058147-b60b-4b56-93a3-bcbf2bc1573c",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Sand Land",
+      "market": "PLACE",
+      "win_odds": "1.3",
+      "odds": "1.03",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T11:28:30.754572+00:00",
+      "start_time": "2026-11-30T11:55:00Z",
       "status": "OPEN",
       "settlement": null
     }
