@@ -1,5 +1,5 @@
 {
-  "cash_aud": "982.07",
+  "cash_aud": "979.69",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -741,8 +741,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-29T20:25:10.427896+00:00",
       "start_time": "2026-11-29T20:30:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.50",
+        "profit_aud": "0.50",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-11-30T02:05:47.032406+00:00"
+      }
     },
     {
       "key": "PLACE:horse:f763eb10-6ac8-4ae6-acf0-730cfc1aa81d:1",
@@ -775,6 +781,97 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-29T20:25:10.427944+00:00",
       "start_time": "2026-11-29T20:33:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.12",
+        "profit_aud": "0.12",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-11-30T02:05:47.032440+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:76ffe472-d1b9-4c02-8977-04e810e0d518:12",
+      "race_id": "76ffe472-d1b9-4c02-8977-04e810e0d518",
+      "category": "horse",
+      "runner_id": "12",
+      "runner_name": "Alabama Flame",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.2",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T02:05:48.787212+00:00",
+      "start_time": "2026-11-30T02:30:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:8a0c4fe7-fb49-423d-88b8-e4372f98fc05:6",
+      "race_id": "8a0c4fe7-fb49-423d-88b8-e4372f98fc05",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Sister Patrick",
+      "market": "PLACE",
+      "win_odds": "1.5",
+      "odds": "1.12",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T02:05:48.787262+00:00",
+      "start_time": "2026-11-30T02:34:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:cc619f99-9b51-4e7f-8d36-4051de592704:7",
+      "race_id": "cc619f99-9b51-4e7f-8d36-4051de592704",
+      "category": "greyhound",
+      "runner_id": "7",
+      "runner_name": "Yeah You",
+      "market": "PLACE",
+      "win_odds": "2.25",
+      "odds": "1.24",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T02:05:51.784355+00:00",
+      "start_time": "2026-11-30T02:06:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:22c6a8f0-ddff-4dab-b91c-09571e7b728b:8",
+      "race_id": "22c6a8f0-ddff-4dab-b91c-09571e7b728b",
+      "category": "greyhound",
+      "runner_id": "8",
+      "runner_name": "Hara's Trevor",
+      "market": "PLACE",
+      "win_odds": "2.1",
+      "odds": "1.22",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T02:05:51.784419+00:00",
+      "start_time": "2026-11-30T02:12:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:bc10acf2-e0f2-4acf-a082-936952fad25f:1",
+      "race_id": "bc10acf2-e0f2-4acf-a082-936952fad25f",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Iceberg Ahead",
+      "market": "PLACE",
+      "win_odds": "3.2",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-11-30T02:05:51.784457+00:00",
+      "start_time": "2026-11-30T02:27:00Z",
       "status": "OPEN",
       "settlement": null
     }
