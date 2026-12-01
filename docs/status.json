@@ -4,7 +4,7 @@
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "979.15",
+  "bankroll_aud": "1003.15",
   "stake_aud": 1,
   "settled_bets": 23,
   "profit_aud": "3.15",
@@ -1603,128 +1603,7 @@
   "verified_place_candidates": 1,
   "new_settlements": 0,
   "results_returned": 200,
-  "settlement_diagnostics": [
-    {
-      "key": "PLACE:greyhound:9f275851-1b0a-4b94-83ee-09a3cd93d0e2:2",
-      "runner_name": "Simba Rose",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:f92fa05d-257f-4599-8456-c2a43b5e74ea:2",
-      "runner_name": "Achilles Legend",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:d8e5a027-f276-49be-b2b2-fe643659760a:1",
-      "runner_name": "Simulation",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:f42750d8-8c0c-4755-b5c9-83211f4c044f:1",
-      "runner_name": "Zero Control",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:dce8c8ef-a8b0-4d28-86bb-32a9580b4992:1",
-      "runner_name": "Elusive Curl",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:f536ba6c-ee3c-4473-9180-13b796b2ceda:1",
-      "runner_name": "Castello Grande",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:cb38397e-2783-49cb-b645-7c856ffcc31b:5",
-      "runner_name": "Wild Is The Wind",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:7803e97b-a800-4b3a-9ef1-8e4dd40e204b:1",
-      "runner_name": "Sustainable",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:aa1a93cf-f1f0-414c-bd70-250b063ca3e7:1",
-      "runner_name": "Overriding",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:895f7e9f-e306-45ff-81c1-9bfaeb2adccb:3",
-      "runner_name": "Not Sorry",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:ca1e0e76-5441-45d3-8178-75e8580a3f72:1",
-      "runner_name": "Talk Too Much",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:4de05f3f-30b2-4ebd-a1e2-a4b878cd144d:2",
-      "runner_name": "Metalcraft",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:24aea77a-9d15-44c0-ad98-ac356a291d33:1",
-      "runner_name": "Sand Dunes",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:e4891cfd-5ffa-47c7-aa8a-187aad8898b7:7",
-      "runner_name": "Carlando",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:d5763df3-b733-4e8b-8c45-d5301d7cf0a6:3",
-      "runner_name": "Boy Named Blue",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:43fd5e00-8e54-48b8-9d30-19c1b9d78055:1",
-      "runner_name": "Bourbon And Coke",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:6c21bfe5-53ec-4334-8f4b-eba52c4a226b:3",
-      "runner_name": "Bay Ja Blue",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:f763eb10-6ac8-4ae6-acf0-730cfc1aa81d:1",
-      "runner_name": "Her Final Word",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:76ffe472-d1b9-4c02-8977-04e810e0d518:12",
-      "runner_name": "Alabama Flame",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:8a0c4fe7-fb49-423d-88b8-e4372f98fc05:6",
-      "runner_name": "Sister Patrick",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:bc10acf2-e0f2-4acf-a082-936952fad25f:1",
-      "runner_name": "Iceberg Ahead",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:973ac2ba-1067-4e22-b639-801de8a95094:2",
-      "runner_name": "Ready Already",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:01058147-b60b-4b56-93a3-bcbf2bc1573c:1",
-      "runner_name": "Sand Land",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:2788315c-9c09-4c1b-addb-b5841c9d9d9c:8",
-      "runner_name": "Spuns Kitten",
-      "reason": "赛果接口未返回该赛事"
-    }
-  ],
+  "settlement_diagnostics": [],
   "settlement_checked_at": "2026-12-01T00:17:15.042387+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
@@ -1733,11 +1612,11 @@
       "band": "1.50–1.79",
       "bets": 5,
       "settled": 2,
-      "open": 3,
+      "open": 0,
       "wins": 2,
-      "hit_rate_pct": 100.0,
+      "hit_rate_pct": 100,
       "profit_aud": "1.20",
-      "roi_pct": 60.0
+      "roi_pct": 60
     },
     {
       "category": "horse",
@@ -1746,9 +1625,9 @@
       "settled": 1,
       "open": 0,
       "wins": 1,
-      "hit_rate_pct": 100.0,
+      "hit_rate_pct": 100,
       "profit_aud": "0.95",
-      "roi_pct": 95.0
+      "roi_pct": 95
     },
     {
       "category": "horse",
@@ -1766,7 +1645,7 @@
       "band": "1.50–1.79",
       "bets": 3,
       "settled": 0,
-      "open": 3,
+      "open": 0,
       "wins": 0,
       "hit_rate_pct": null,
       "profit_aud": "0",
@@ -1797,7 +1676,7 @@
   ],
   "wins": 21,
   "losses": 2,
-  "paper_bets_open": 24,
+  "paper_bets_open": 0,
   "new_paper_bets": 1,
   "recent_paper_bets": [
     {
@@ -1883,8 +1762,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-29T20:25:10.427852+00:00",
       "start_time": "2026-11-29T20:29:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:horse:93c96313-8cc5-4e7d-ae58-354aa7ee8ff7:6",
@@ -1923,8 +1806,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-29T20:25:10.427922+00:00",
       "start_time": "2026-11-29T20:33:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:horse:57993f91-7d81-420c-9b33-9039f5038034:4",
@@ -1963,8 +1850,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:48.787212+00:00",
       "start_time": "2026-11-30T02:30:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:horse:8a0c4fe7-fb49-423d-88b8-e4372f98fc05:6",
@@ -1980,8 +1871,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:48.787262+00:00",
       "start_time": "2026-11-30T02:34:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:greyhound:cc619f99-9b51-4e7f-8d36-4051de592704:7",
@@ -2043,8 +1938,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T02:05:51.784457+00:00",
       "start_time": "2026-11-30T02:27:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:greyhound:973ac2ba-1067-4e22-b639-801de8a95094:2",
@@ -2060,8 +1959,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T11:28:30.754458+00:00",
       "start_time": "2026-11-30T11:35:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:greyhound:01058147-b60b-4b56-93a3-bcbf2bc1573c:1",
@@ -2077,8 +1980,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T11:28:30.754572+00:00",
       "start_time": "2026-11-30T11:55:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     },
     {
       "key": "PLACE:horse:2788315c-9c09-4c1b-addb-b5841c9d9d9c:8",
@@ -2094,8 +2001,12 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-01T00:17:11.898961+00:00",
       "start_time": "2026-12-01T00:20:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "REFUNDED",
+      "settlement": null,
+      "refund": {
+        "amount_aud": "1.00",
+        "reason": "User requested return of outstanding virtual stakes"
+      }
     }
   ]
 }

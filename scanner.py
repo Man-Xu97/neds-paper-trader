@@ -208,7 +208,7 @@ def main():
             wins=sum(b['status']=='WON' for b in finished)
             staked=sum((Decimal(str(b.get('stake_aud',1))) for b in finished),Decimal('0'))
             profit=sum((Decimal(str(b['settlement']['profit_aud'])) for b in finished),Decimal('0'))
-            report['place_odds_analysis'].append({'category':category,'band':label,'bets':len(bets),'settled':len(finished),'open':len(bets)-len(finished),'wins':wins,'hit_rate_pct':round(100*wins/len(finished),2) if finished else None,'profit_aud':str(profit),'roi_pct':round(float(100*profit/staked),2) if staked else None})
+            report['place_odds_analysis'].append({'category':category,'band':label,'bets':len(bets),'settled':len(finished),'open':sum(b.get('status')=='OPEN' for b in bets),'wins':wins,'hit_rate_pct':round(100*wins/len(finished),2) if finished else None,'profit_aud':str(profit),'roi_pct':round(float(100*profit/staked),2) if staked else None})
     report['wins']=sum(b.get('status')=='WON' for b in ledger['bets'])
     report['losses']=sum(b.get('status')=='LOST' for b in ledger['bets'])
     report['place_bets']=len([b for b in ledger['bets'] if b.get('market')=='PLACE'])
