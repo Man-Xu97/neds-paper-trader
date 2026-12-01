@@ -1,5 +1,5 @@
 {
-  "cash_aud": "980.15",
+  "cash_aud": "979.15",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -918,6 +918,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-11-30T11:28:30.754572+00:00",
       "start_time": "2026-11-30T11:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:2788315c-9c09-4c1b-addb-b5841c9d9d9c:8",
+      "race_id": "2788315c-9c09-4c1b-addb-b5841c9d9d9c",
+      "category": "horse",
+      "runner_id": "8",
+      "runner_name": "Spuns Kitten",
+      "market": "PLACE",
+      "win_odds": "3.6",
+      "odds": "1.5",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-01T00:17:11.898961+00:00",
+      "start_time": "2026-12-01T00:20:00Z",
       "status": "OPEN",
       "settlement": null
     }
