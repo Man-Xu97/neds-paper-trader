@@ -1,5 +1,5 @@
 {
-  "cash_aud": "1003.15",
+  "cash_aud": "1002.15",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -1033,6 +1033,23 @@
         "amount_aud": "1.00",
         "reason": "User requested return of outstanding virtual stakes"
       }
+    },
+    {
+      "key": "PLACE:greyhound:a0ef2d0c-7e87-4889-a90a-0b70c3735904:2",
+      "race_id": "a0ef2d0c-7e87-4889-a90a-0b70c3735904",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Global Force",
+      "market": "PLACE",
+      "win_odds": "1.6",
+      "odds": "1.18",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-02T13:56:33.574788+00:00",
+      "start_time": "2026-12-02T14:01:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
