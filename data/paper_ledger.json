@@ -1,5 +1,5 @@
 {
-  "cash_aud": "990.05",
+  "cash_aud": "988.05",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -1361,6 +1361,40 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-08T11:17:57.865544+00:00",
       "start_time": "2026-12-08T11:42:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:d694add7-bf4c-49c0-8729-a3d6e39a80d1:4",
+      "race_id": "d694add7-bf4c-49c0-8729-a3d6e39a80d1",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Lady Belmont",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-08T22:28:15.715761+00:00",
+      "start_time": "2026-12-08T23:38:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:c361e60d-2c4a-4dad-9064-0851c62d7bee:1",
+      "race_id": "c361e60d-2c4a-4dad-9064-0851c62d7bee",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Rothwell Bonnie",
+      "market": "PLACE",
+      "win_odds": "1.65",
+      "odds": "1.25",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-08T22:28:15.715827+00:00",
+      "start_time": "2026-12-09T00:45:00Z",
       "status": "OPEN",
       "settlement": null
     }
