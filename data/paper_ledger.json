@@ -1,5 +1,5 @@
 {
-  "cash_aud": "998.05",
+  "cash_aud": "997.05",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -1227,6 +1227,23 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-04T17:44:15.612923+00:00"
       }
+    },
+    {
+      "key": "PLACE:greyhound:d5cad396-6997-467a-b31c-d55bf762f80a:6",
+      "race_id": "d5cad396-6997-467a-b31c-d55bf762f80a",
+      "category": "greyhound",
+      "runner_id": "6",
+      "runner_name": "Tapa Pockets",
+      "market": "PLACE",
+      "win_odds": "2.45",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-08T00:41:43.647391+00:00",
+      "start_time": "2026-12-08T01:05:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
