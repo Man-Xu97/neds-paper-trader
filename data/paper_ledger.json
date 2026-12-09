@@ -1,5 +1,5 @@
 {
-  "cash_aud": "982.45",
+  "cash_aud": "979.45",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -1520,6 +1520,57 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-09T06:59:23.465175+00:00",
       "start_time": "2026-12-09T07:24:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:23b1c27e-f0f9-4150-a049-74bea74616eb:7",
+      "race_id": "23b1c27e-f0f9-4150-a049-74bea74616eb",
+      "category": "greyhound",
+      "runner_id": "7",
+      "runner_name": "Demon Days",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-09T22:13:48.471280+00:00",
+      "start_time": "2026-12-10T00:26:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:73efe333-d1c9-49b0-a8d0-570740bc7a91:4",
+      "race_id": "73efe333-d1c9-49b0-a8d0-570740bc7a91",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Miss Annabelle",
+      "market": "PLACE",
+      "win_odds": "2.4",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-09T22:13:48.471347+00:00",
+      "start_time": "2026-12-10T00:45:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:06f1eb5d-d43d-4874-80d0-abb97d469c38:4",
+      "race_id": "06f1eb5d-d43d-4874-80d0-abb97d469c38",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Scott Matrix",
+      "market": "PLACE",
+      "win_odds": "1.55",
+      "odds": "1.14",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-09T22:13:48.471386+00:00",
+      "start_time": "2026-12-10T01:02:00Z",
       "status": "OPEN",
       "settlement": null
     }
