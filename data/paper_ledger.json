@@ -1,5 +1,5 @@
 {
-  "cash_aud": "922.40",
+  "cash_aud": "921.40",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -3746,6 +3746,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-17T19:03:19.001167+00:00",
       "start_time": "2026-12-17T19:08:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:204f4bfd-dbd3-44ad-9377-739b9dccb608:3",
+      "race_id": "204f4bfd-dbd3-44ad-9377-739b9dccb608",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Let'em Hate",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.55",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-17T22:44:37.295794+00:00",
+      "start_time": "2026-12-17T22:45:00Z",
       "status": "OPEN",
       "settlement": null
     }
