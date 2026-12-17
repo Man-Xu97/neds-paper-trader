@@ -1,5 +1,5 @@
 {
-  "cash_aud": "923.40",
+  "cash_aud": "922.40",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -3729,6 +3729,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-17T07:06:13.844315+00:00",
       "start_time": "2026-12-17T10:04:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:40dd4ce7-b2a6-46d8-91ca-a0da0b801115:11",
+      "race_id": "40dd4ce7-b2a6-46d8-91ca-a0da0b801115",
+      "category": "horse",
+      "runner_id": "11",
+      "runner_name": "Oldfields Star",
+      "market": "PLACE",
+      "win_odds": "2.9",
+      "odds": "1.45",
+      "places_paid": 4,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-17T19:03:19.001167+00:00",
+      "start_time": "2026-12-17T19:08:00Z",
       "status": "OPEN",
       "settlement": null
     }
