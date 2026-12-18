@@ -1,5 +1,5 @@
 {
-  "cash_aud": "914.63",
+  "cash_aud": "912.05",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4078,8 +4078,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-18T18:49:50.729262+00:00",
       "start_time": "2026-12-18T18:55:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.12",
+        "profit_aud": "0.12",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-18T22:29:27.901430+00:00"
+      }
     },
     {
       "key": "PLACE:horse:245a53c0-8f11-4af7-82ff-87ca0197d553:8",
@@ -4095,6 +4101,97 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-18T18:49:50.729390+00:00",
       "start_time": "2026-12-18T18:58:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.30",
+        "profit_aud": "0.30",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-18T22:29:27.901464+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:ec080a81-93a8-4cf8-83d0-537af36c74b6:1",
+      "race_id": "ec080a81-93a8-4cf8-83d0-537af36c74b6",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Kinnaird",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T22:29:29.695587+00:00",
+      "start_time": "2026-12-19T00:05:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:7af3d0af-f488-427a-a3b3-134299c2aeaf:11",
+      "race_id": "7af3d0af-f488-427a-a3b3-134299c2aeaf",
+      "category": "horse",
+      "runner_id": "11",
+      "runner_name": "Ariadne",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.5",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T22:29:29.695780+00:00",
+      "start_time": "2026-12-19T00:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:2e64dc54-bdec-4e3d-a954-6a7c12eeb388:4",
+      "race_id": "2e64dc54-bdec-4e3d-a954-6a7c12eeb388",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Angels Brew",
+      "market": "PLACE",
+      "win_odds": "2.9",
+      "odds": "1.3",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T22:29:29.695876+00:00",
+      "start_time": "2026-12-19T01:14:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:b0bdc60d-f638-4bd3-a6e4-9c99fd72d20f:2",
+      "race_id": "b0bdc60d-f638-4bd3-a6e4-9c99fd72d20f",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Fire Rosie",
+      "market": "PLACE",
+      "win_odds": "2.2",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T22:29:32.500334+00:00",
+      "start_time": "2026-12-18T22:37:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:914ce3f3-9c10-4b5a-a3e8-42f31fb55a90:4",
+      "race_id": "914ce3f3-9c10-4b5a-a3e8-42f31fb55a90",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Cyclone Sebas",
+      "market": "PLACE",
+      "win_odds": "2.6",
+      "odds": "1.6",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T22:29:32.500426+00:00",
+      "start_time": "2026-12-18T22:53:00Z",
       "status": "OPEN",
       "settlement": null
     }
