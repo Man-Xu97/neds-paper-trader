@@ -1,257 +1,25 @@
 {
-  "updated_at": "2026-12-17T22:44:35.589296+00:00",
+  "updated_at": "2026-12-18T01:49:07.746702+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "921.40",
+  "bankroll_aud": "915.95",
   "stake_aud": 1,
-  "settled_bets": 76,
-  "profit_aud": "10.40",
-  "place_bets": 189,
+  "settled_bets": 77,
+  "profit_aud": "10.95",
+  "place_bets": 196,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 9495,
-  "new_races": 181,
+  "races_seen_total": 9522,
+  "new_races": 27,
   "observations": [
     {
-      "race_id": "204f4bfd-dbd3-44ad-9377-739b9dccb608",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 1,
-      "start_time": "2026-12-17T22:45:00Z"
-    },
-    {
-      "race_id": "11a66734-b9cc-426b-97b9-7fd7c5c3359d",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 9,
-      "start_time": "2026-12-17T22:45:00Z"
-    },
-    {
-      "race_id": "20cc88df-f8b8-4a4e-bf22-2864ce63bda8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 1,
-      "start_time": "2026-12-17T22:55:00Z"
-    },
-    {
-      "race_id": "6dd91a78-edba-453f-ab07-eed8952574de",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 9,
-      "start_time": "2026-12-17T23:02:00Z"
-    },
-    {
-      "race_id": "e75ebfba-80f8-4e87-b357-17a94b36ed06",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 2,
-      "start_time": "2026-12-17T23:14:00Z"
-    },
-    {
-      "race_id": "f534d21a-5384-4ab2-be64-38c26d526795",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 2,
-      "start_time": "2026-12-17T23:25:00Z"
-    },
-    {
-      "race_id": "8a15c07f-fda4-4aae-b77a-02be8a0adceb",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Otaki",
-      "race_number": 1,
-      "start_time": "2026-12-17T23:30:00Z"
-    },
-    {
-      "race_id": "bb0b9369-fc89-4e2b-a0f8-88515ab5e9c4",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 3,
-      "start_time": "2026-12-17T23:43:00Z"
-    },
-    {
-      "race_id": "f20ff267-83c6-4247-8364-c5d62347fe67",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 3,
-      "start_time": "2026-12-17T23:55:00Z"
-    },
-    {
-      "race_id": "0a9bfbb3-6d01-4ff4-bd78-1342342818e1",
-      "category": "horse",
-      "country": "US",
-      "venue": "Charles Town",
-      "race_number": 1,
-      "start_time": "2026-12-18T00:00:00Z"
-    },
-    {
-      "race_id": "5fde9236-eed2-46be-9c75-3e26643a6036",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Otaki",
-      "race_number": 2,
-      "start_time": "2026-12-18T00:04:00Z"
-    },
-    {
-      "race_id": "0f6fd3b6-ed5e-4b73-8e44-90754ae1d34f",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 4,
-      "start_time": "2026-12-18T00:12:00Z"
-    },
-    {
-      "race_id": "bf5404ab-0eb0-41fc-b3f6-dfd1d750b628",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 4,
-      "start_time": "2026-12-18T00:25:00Z"
-    },
-    {
-      "race_id": "e1eba6bb-8ec0-43b1-b12c-206f33737084",
-      "category": "horse",
-      "country": "US",
-      "venue": "Charles Town",
-      "race_number": 2,
-      "start_time": "2026-12-18T00:30:00Z"
-    },
-    {
-      "race_id": "00cc7087-30ad-4da2-93b4-062e1c5f891f",
-      "category": "horse",
-      "country": "US",
-      "venue": "Remington Park",
-      "race_number": null,
-      "start_time": "2026-12-18T00:30:00Z"
-    },
-    {
-      "race_id": "eb4a4288-7b74-4907-a073-b52444ee63cf",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Otaki",
-      "race_number": 3,
-      "start_time": "2026-12-18T00:37:00Z"
-    },
-    {
-      "race_id": "421aa3ae-d241-4a7c-9280-3ec1ec0e9e22",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 5,
-      "start_time": "2026-12-18T00:41:00Z"
-    },
-    {
-      "race_id": "af3848c2-136a-4b85-9934-39a1f31a5ff8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": null,
-      "start_time": "2026-12-18T00:55:00Z"
-    },
-    {
-      "race_id": "9c5bf872-6b6f-4130-ae87-cb0211f27ef6",
-      "category": "horse",
-      "country": "US",
-      "venue": "Charles Town",
-      "race_number": 3,
-      "start_time": "2026-12-18T00:57:00Z"
-    },
-    {
-      "race_id": "9c25889c-2d48-4cb0-9a0c-db0a78e98070",
-      "category": "horse",
-      "country": "US",
-      "venue": "Remington Park",
-      "race_number": null,
-      "start_time": "2026-12-18T00:58:00Z"
-    },
-    {
-      "race_id": "e1ed8c58-7b1e-4ce9-9a5a-fdbd6b3f43e1",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 6,
-      "start_time": "2026-12-18T01:10:00Z"
-    },
-    {
-      "race_id": "a785ac07-8d3b-4519-b202-1e663b451031",
+      "race_id": "19c0a5f1-4533-472f-ab28-ba9cd21c559c",
       "category": "horse",
       "country": "NZ",
       "venue": "Otaki",
       "race_number": 4,
-      "start_time": "2026-12-18T01:10:00Z"
-    },
-    {
-      "race_id": "e710f02a-de2a-4255-8f09-cc58d04a28ef",
-      "category": "horse",
-      "country": "US",
-      "venue": "Charles Town",
-      "race_number": 4,
-      "start_time": "2026-12-18T01:25:00Z"
-    },
-    {
-      "race_id": "056d2592-91c1-4e46-9334-b2746ed74675",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": null,
-      "start_time": "2026-12-18T01:25:00Z"
-    },
-    {
-      "race_id": "15c8d94f-2840-4169-85e3-5e4f3bba1972",
-      "category": "horse",
-      "country": "US",
-      "venue": "Remington Park",
-      "race_number": null,
-      "start_time": "2026-12-18T01:26:00Z"
-    },
-    {
-      "race_id": "cb924afa-8020-444c-804c-3e1040448b87",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Matamata",
-      "race_number": 1,
-      "start_time": "2026-12-18T01:33:00Z"
-    },
-    {
-      "race_id": "e873ebee-a99e-4346-822d-67a42fdaad35",
-      "category": "horse",
-      "country": "US",
-      "venue": "Penn National",
-      "race_number": 7,
-      "start_time": "2026-12-18T01:39:00Z"
-    },
-    {
-      "race_id": "0d8297ae-b1a7-4623-8d2f-323daa018706",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Yarra Valley",
-      "race_number": 1,
-      "start_time": "2026-12-18T01:40:00Z"
-    },
-    {
-      "race_id": "e2c30183-4b47-4193-97bd-b7ddd20c9acb",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Otaki",
-      "race_number": 5,
       "start_time": "2026-12-18T01:50:00Z"
-    },
-    {
-      "race_id": "7595dac0-0a99-4470-95ea-6f2fc338e708",
-      "category": "horse",
-      "country": "US",
-      "venue": "Charles Town",
-      "race_number": 5,
-      "start_time": "2026-12-18T01:53:00Z"
     },
     {
       "race_id": "be2c681e-ed53-40f8-85e4-8faac6e8bf77",
@@ -262,12 +30,36 @@
       "start_time": "2026-12-18T01:54:00Z"
     },
     {
+      "race_id": "57ff8c09-96a3-4e06-b5ef-ab76f732e44b",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Kasamatsu",
+      "race_number": 2,
+      "start_time": "2026-12-18T01:55:00Z"
+    },
+    {
       "race_id": "2f7071cb-6639-45d3-bcac-7d52db7607ff",
       "category": "horse",
       "country": "US",
       "venue": "Turfway Park",
       "race_number": 7,
       "start_time": "2026-12-18T01:55:00Z"
+    },
+    {
+      "race_id": "4fbd85b5-93e0-4eeb-8ee2-5d9f50ddb9eb",
+      "category": "horse",
+      "country": "US",
+      "venue": "Delta Downs",
+      "race_number": 8,
+      "start_time": "2026-12-18T01:56:00Z"
+    },
+    {
+      "race_id": "7595dac0-0a99-4470-95ea-6f2fc338e708",
+      "category": "horse",
+      "country": "US",
+      "venue": "Charles Town",
+      "race_number": 5,
+      "start_time": "2026-12-18T02:07:00Z"
     },
     {
       "race_id": "7b3b90ec-d8f1-4130-b98f-cf6e14d34b28",
@@ -318,19 +110,27 @@
       "start_time": "2026-12-18T02:24:00Z"
     },
     {
+      "race_id": "77d84548-c04f-4f63-ba95-cfebcb855274",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 6,
+      "start_time": "2026-12-18T02:25:00Z"
+    },
+    {
+      "race_id": "a18ac0c0-ad77-4324-9a58-6e29ad327bda",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 5,
+      "start_time": "2026-12-18T02:25:00Z"
+    },
+    {
       "race_id": "803f1cd4-618b-4fca-ab7a-f22b52f98a12",
       "category": "horse",
       "country": "US",
       "venue": "Turfway Park",
       "race_number": 8,
-      "start_time": "2026-12-18T02:25:00Z"
-    },
-    {
-      "race_id": "b0b853e0-efa2-4807-9f75-44f07ce3aeee",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Otaki",
-      "race_number": 6,
       "start_time": "2026-12-18T02:25:00Z"
     },
     {
@@ -386,7 +186,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Turfway Park",
-      "race_number": null,
+      "race_number": 9,
       "start_time": "2026-12-18T02:55:00Z"
     },
     {
@@ -398,11 +198,19 @@
       "start_time": "2026-12-18T02:56:00Z"
     },
     {
-      "race_id": "32771a2b-59cd-412f-ba2e-478fb46e6c6f",
+      "race_id": "76128b96-6fce-4342-a338-7626d92347be",
       "category": "horse",
       "country": "NZ",
       "venue": "Otaki",
       "race_number": 7,
+      "start_time": "2026-12-18T02:58:00Z"
+    },
+    {
+      "race_id": "1ec21b39-4c61-4747-8051-f949f6cc5822",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 6,
       "start_time": "2026-12-18T02:58:00Z"
     },
     {
@@ -470,7 +278,15 @@
       "start_time": "2026-12-18T03:32:00Z"
     },
     {
-      "race_id": "e18e2b31-a52f-4aa7-8242-4572c2fa125d",
+      "race_id": "21d79d78-eaea-42df-b3c7-cd18cf28615b",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 7,
+      "start_time": "2026-12-18T03:38:00Z"
+    },
+    {
+      "race_id": "b72a90e1-6c4e-4443-8732-0b1bf28c97d1",
       "category": "horse",
       "country": "NZ",
       "venue": "Otaki",
@@ -540,6 +356,14 @@
       "venue": "Kilcoy",
       "race_number": 2,
       "start_time": "2026-12-18T04:07:00Z"
+    },
+    {
+      "race_id": "ebae8f83-a0c6-480a-a712-6a208d221e7a",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 8,
+      "start_time": "2026-12-18T04:09:00Z"
     },
     {
       "race_id": "365bc8f6-6d38-4e34-8090-e707c6c69c40",
@@ -1222,19 +1046,19 @@
       "start_time": "2026-12-18T15:08:00Z"
     },
     {
-      "race_id": "fc98bb2c-fe6e-4c71-8528-2bde16471b7c",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 8,
-      "start_time": "2026-12-18T15:15:00Z"
-    },
-    {
       "race_id": "c7051603-8aad-4c07-8eca-41f0bf3f3db3",
       "category": "horse",
       "country": "ZA",
       "venue": "Greyville",
       "race_number": 2,
+      "start_time": "2026-12-18T15:15:00Z"
+    },
+    {
+      "race_id": "fc98bb2c-fe6e-4c71-8528-2bde16471b7c",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Uttoxeter",
+      "race_number": 8,
       "start_time": "2026-12-18T15:15:00Z"
     },
     {
@@ -1318,6 +1142,22 @@
       "start_time": "2026-12-18T16:40:00Z"
     },
     {
+      "race_id": "d12c8769-2c77-45d7-8081-e5109c9cf39e",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Dundalk",
+      "race_number": 2,
+      "start_time": "2026-12-18T16:50:00Z"
+    },
+    {
+      "race_id": "2ff5c6f2-1ff3-4c76-90fc-a3d453adf0e2",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 4,
+      "start_time": "2026-12-18T17:00:00Z"
+    },
+    {
       "race_id": "a80740ef-7694-47a3-874a-e800bba3883a",
       "category": "horse",
       "country": "ZA",
@@ -1326,12 +1166,44 @@
       "start_time": "2026-12-18T17:00:00Z"
     },
     {
+      "race_id": "a8aabc70-94c5-4e67-9ac4-841131da4660",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 8,
+      "start_time": "2026-12-18T17:10:00Z"
+    },
+    {
+      "race_id": "5a40d916-1237-4c27-87cf-c2f43d6c8408",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Dundalk",
+      "race_number": 3,
+      "start_time": "2026-12-18T17:20:00Z"
+    },
+    {
+      "race_id": "e696369a-0e41-4578-8c09-ba191b8bbdd7",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 5,
+      "start_time": "2026-12-18T17:30:00Z"
+    },
+    {
       "race_id": "17428727-ec09-49d2-9bd4-c01150750e4d",
       "category": "horse",
       "country": "ZA",
       "venue": "Greyville",
       "race_number": 6,
       "start_time": "2026-12-18T17:35:00Z"
+    },
+    {
+      "race_id": "095e193e-bc55-4fb9-b6be-44977a096ff7",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 9,
+      "start_time": "2026-12-18T17:40:00Z"
     },
     {
       "race_id": "00547630-73a6-434c-bfd3-93e870ce9c44",
@@ -1350,124 +1222,92 @@
       "start_time": "2026-12-18T18:45:00Z"
     },
     {
-      "race_id": "aff5d153-8928-46a6-b267-17f699aff4d4",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
+      "race_id": "ec080a81-93a8-4cf8-83d0-537af36c74b6",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Trentham",
       "race_number": 1,
-      "start_time": "2026-12-17T23:23:00Z"
+      "start_time": "2026-12-19T00:05:00Z"
     },
     {
-      "race_id": "a8e4a2da-ea32-4a3a-b7d1-bc23d974e6b0",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
+      "race_id": "b37e4ff2-53ad-4f8b-a23a-0af4615767bf",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Te Rapa",
       "race_number": 2,
-      "start_time": "2026-12-17T23:40:00Z"
+      "start_time": "2026-12-19T00:21:00Z"
     },
     {
-      "race_id": "a0f39b72-25ff-4a34-9f92-12c5e577644f",
-      "category": "greyhound",
+      "race_id": "0652dc61-c19a-46c6-ae57-6bed357eaede",
+      "category": "horse",
       "country": "AU",
-      "venue": "Healesville",
+      "venue": "Alice Springs",
+      "race_number": 1,
+      "start_time": "2026-12-19T00:35:00Z"
+    },
+    {
+      "race_id": "3f72845f-49f3-42ef-ae06-469394d7bc1d",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Trentham",
+      "race_number": 2,
+      "start_time": "2026-12-19T00:40:00Z"
+    },
+    {
+      "race_id": "7af3d0af-f488-427a-a3b3-134299c2aeaf",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Te Rapa",
       "race_number": 3,
-      "start_time": "2026-12-17T23:57:00Z"
+      "start_time": "2026-12-19T00:55:00Z"
     },
     {
-      "race_id": "c9d329fb-1b78-4295-9c12-add30b357a1a",
-      "category": "greyhound",
+      "race_id": "c5144dbd-3c93-4e44-afee-f94cf247db37",
+      "category": "horse",
       "country": "AU",
-      "venue": "Healesville",
-      "race_number": 4,
-      "start_time": "2026-12-18T00:17:00Z"
-    },
-    {
-      "race_id": "ee2334f3-f1f8-40b7-8152-cb8dd734e887",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
-      "race_number": 5,
-      "start_time": "2026-12-18T00:34:00Z"
-    },
-    {
-      "race_id": "531dea1e-e832-4be8-a354-60e039aad9b5",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Murray Bridge",
-      "race_number": 1,
-      "start_time": "2026-12-18T00:46:00Z"
-    },
-    {
-      "race_id": "759c9b89-2e7c-4036-8753-3ad79d4a9d08",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
-      "race_number": 6,
-      "start_time": "2026-12-18T00:50:00Z"
-    },
-    {
-      "race_id": "081e6c0a-2f9d-4a2e-aad6-1c03f406c974",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Murray Bridge",
+      "venue": "Alice Springs",
       "race_number": 2,
-      "start_time": "2026-12-18T01:03:00Z"
+      "start_time": "2026-12-19T01:09:00Z"
     },
     {
-      "race_id": "63ad87f5-579e-4fc7-8c21-bf65b3773b0f",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Townsville",
-      "race_number": 1,
-      "start_time": "2026-12-18T01:07:00Z"
-    },
-    {
-      "race_id": "7debad3f-44ae-4597-8b2b-caf7c0261716",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
-      "race_number": 7,
-      "start_time": "2026-12-18T01:15:00Z"
-    },
-    {
-      "race_id": "5de953b8-1332-4b1d-8168-5397dee4b29b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Murray Bridge",
+      "race_id": "2e64dc54-bdec-4e3d-a954-6a7c12eeb388",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Trentham",
       "race_number": 3,
-      "start_time": "2026-12-18T01:23:00Z"
+      "start_time": "2026-12-19T01:14:00Z"
     },
     {
-      "race_id": "f34fa737-07f7-413f-9653-7f9466a7cc28",
-      "category": "greyhound",
+      "race_id": "fe5d2235-8bdb-4fce-b7eb-c07a119a526b",
+      "category": "horse",
       "country": "AU",
-      "venue": "Townsville",
-      "race_number": 2,
-      "start_time": "2026-12-18T01:30:00Z"
-    },
-    {
-      "race_id": "8fe41a00-316e-4778-84b7-084572a72c70",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Healesville",
-      "race_number": 8,
-      "start_time": "2026-12-18T01:37:00Z"
-    },
-    {
-      "race_id": "d2260155-9b0c-4c33-be9c-a0eafb523aa3",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Murray Bridge",
-      "race_number": 4,
-      "start_time": "2026-12-18T01:44:00Z"
-    },
-    {
-      "race_id": "88f4261e-c74a-47e9-954f-66ae2a2d4708",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Goulburn",
+      "venue": "Sandown",
       "race_number": 1,
-      "start_time": "2026-12-18T01:47:00Z"
+      "start_time": "2026-12-19T01:20:00Z"
+    },
+    {
+      "race_id": "fff6b7f9-0813-4edc-aa17-c20b831dcc27",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Te Rapa",
+      "race_number": 4,
+      "start_time": "2026-12-19T01:28:00Z"
+    },
+    {
+      "race_id": "7dbfb443-c88a-4c15-81d6-9456517510a9",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Randwick",
+      "race_number": 1,
+      "start_time": "2026-12-19T01:35:00Z"
+    },
+    {
+      "race_id": "3d54917a-23d0-4b75-a64b-83cb05d71324",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Alice Springs",
+      "race_number": 3,
+      "start_time": "2026-12-19T01:44:00Z"
     },
     {
       "race_id": "ef4bbf25-a53c-42ca-931b-bd37c59abdc6",
@@ -2423,24 +2263,30 @@
     }
   ],
   "errors": [],
-  "credits_remaining": "1140",
+  "credits_remaining": "1130",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
       "country": "AU",
       "category": "horse",
-      "races": 73,
+      "races": 77,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 24,
+      "races": 28,
       "status": "queried"
     },
     {
       "country": "IE",
+      "category": "horse",
+      "races": 3,
+      "status": "queried"
+    },
+    {
+      "country": "JP",
       "category": "horse",
       "races": 1,
       "status": "queried"
@@ -2448,13 +2294,13 @@
     {
       "country": "NZ",
       "category": "horse",
-      "races": 16,
+      "races": 21,
       "status": "queried"
     },
     {
       "country": "US",
       "category": "horse",
-      "races": 36,
+      "races": 15,
       "status": "queried"
     },
     {
@@ -2466,18 +2312,18 @@
     {
       "country": "AU",
       "category": "greyhound",
-      "races": 134,
+      "races": 119,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 301,
-    "valid_place_candidates": 1,
+    "races_checked": 281,
+    "valid_place_candidates": 7,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 1,
-  "new_settlements": 0,
+  "verified_place_candidates": 7,
+  "new_settlements": 1,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -2921,31 +2767,61 @@
       "reason": "赛果字段或参赛者身份无法安全匹配"
     },
     {
-      "key": "PLACE:horse:204f4bfd-dbd3-44ad-9377-739b9dccb608:3",
-      "runner_name": "Let'em Hate",
+      "key": "PLACE:horse:19c0a5f1-4533-472f-ab28-ba9cd21c559c:1",
+      "runner_name": "Congolian",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:2f7071cb-6639-45d3-bcac-7d52db7607ff:6",
+      "runner_name": "Grade A",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:7b3b90ec-d8f1-4130-b98f-cf6e14d34b28:13",
+      "runner_name": "Katerina Petrova",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:fa487455-a6f2-4c5c-9cd6-0e28977f7ca7:10",
+      "runner_name": "Marbles",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:0078d03b-d494-4272-8971-14f466705f66:6",
+      "runner_name": "Flying Poppi",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:greyhound:493f41fa-ff84-4ce5-89dc-df0a92add966:2",
+      "runner_name": "In The Clouds",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:greyhound:6cb49f0a-3d91-4740-a002-39189cafcaa7:5",
+      "runner_name": "Ghost Currency",
       "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-17T22:44:39.464739+00:00",
+  "settlement_checked_at": "2026-12-18T01:49:13.881532+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
       "category": "horse",
       "band": "1.50–1.79",
-      "bets": 14,
-      "settled": 5,
+      "bets": 15,
+      "settled": 6,
       "open": 6,
-      "wins": 4,
-      "hit_rate_pct": 80.0,
-      "profit_aud": "1.25",
-      "roi_pct": 25.0
+      "wins": 5,
+      "hit_rate_pct": 83.33,
+      "profit_aud": "1.80",
+      "roi_pct": 30.0
     },
     {
       "category": "horse",
       "band": "1.80–1.99",
-      "bets": 2,
+      "bets": 3,
       "settled": 2,
-      "open": 0,
+      "open": 1,
       "wins": 2,
       "hit_rate_pct": 100.0,
       "profit_aud": "1.85",
@@ -2996,160 +2872,11 @@
       "roi_pct": null
     }
   ],
-  "wins": 68,
+  "wins": 69,
   "losses": 8,
-  "paper_bets_open": 89,
-  "new_paper_bets": 1,
+  "paper_bets_open": 95,
+  "new_paper_bets": 7,
   "recent_paper_bets": [
-    {
-      "key": "PLACE:greyhound:998acbee-8398-421a-8570-06e1e5132a30:6",
-      "race_id": "998acbee-8398-421a-8570-06e1e5132a30",
-      "category": "greyhound",
-      "runner_id": "6",
-      "runner_name": "Laurie's Rupee",
-      "market": "PLACE",
-      "win_odds": "2.5",
-      "odds": "1.3",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.843821+00:00",
-      "start_time": "2026-12-17T09:19:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 1,
-        "payout_aud": "1.30",
-        "profit_aud": "0.30",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-17T14:14:41.835702+00:00"
-      }
-    },
-    {
-      "key": "PLACE:greyhound:f0285c0c-e7fa-4fe5-9f88-89eb768c8321:6",
-      "race_id": "f0285c0c-e7fa-4fe5-9f88-89eb768c8321",
-      "category": "greyhound",
-      "runner_id": "6",
-      "runner_name": "Maximum Penalty",
-      "market": "PLACE",
-      "win_odds": "2.3",
-      "odds": "1.26",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.843860+00:00",
-      "start_time": "2026-12-17T09:22:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 2,
-        "payout_aud": "1.26",
-        "profit_aud": "0.26",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-17T14:14:41.835707+00:00"
-      }
-    },
-    {
-      "key": "PLACE:greyhound:c48f85f4-26d0-450d-a3db-862f2449e489:8",
-      "race_id": "c48f85f4-26d0-450d-a3db-862f2449e489",
-      "category": "greyhound",
-      "runner_id": "8",
-      "runner_name": "Swift Ariel",
-      "market": "PLACE",
-      "win_odds": "2.4",
-      "odds": "1.5",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.843899+00:00",
-      "start_time": "2026-12-17T09:31:00Z",
-      "status": "LOST",
-      "settlement": {
-        "position": 4,
-        "payout_aud": "0.00",
-        "profit_aud": "-1.00",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-17T14:14:41.835712+00:00"
-      }
-    },
-    {
-      "key": "PLACE:greyhound:64780729-dfd3-4a4d-82a6-23297a3279ae:5",
-      "race_id": "64780729-dfd3-4a4d-82a6-23297a3279ae",
-      "category": "greyhound",
-      "runner_id": "5",
-      "runner_name": "Mister Rico",
-      "market": "PLACE",
-      "win_odds": "2.7",
-      "odds": "1.35",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.843942+00:00",
-      "start_time": "2026-12-17T09:34:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 1,
-        "payout_aud": "1.35",
-        "profit_aud": "0.35",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-17T14:14:41.835718+00:00"
-      }
-    },
-    {
-      "key": "PLACE:greyhound:be9d8853-df39-45be-93a7-3c8e66eabf16:6",
-      "race_id": "be9d8853-df39-45be-93a7-3c8e66eabf16",
-      "category": "greyhound",
-      "runner_id": "6",
-      "runner_name": "Ringside Wolf",
-      "market": "PLACE",
-      "win_odds": "3.3",
-      "odds": "1.45",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.843981+00:00",
-      "start_time": "2026-12-17T09:35:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
-    {
-      "key": "PLACE:greyhound:a6bab7c0-ac37-4417-ba14-a5cb89a1116e:2",
-      "race_id": "a6bab7c0-ac37-4417-ba14-a5cb89a1116e",
-      "category": "greyhound",
-      "runner_id": "2",
-      "runner_name": "She's Peakin'",
-      "market": "PLACE",
-      "win_odds": "1.45",
-      "odds": "1.08",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.844020+00:00",
-      "start_time": "2026-12-17T09:37:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 2,
-        "payout_aud": "1.08",
-        "profit_aud": "0.08",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-17T14:14:41.835727+00:00"
-      }
-    },
-    {
-      "key": "PLACE:greyhound:44b69d16-b6e4-47a9-bb62-9f5cfce33b88:1",
-      "race_id": "44b69d16-b6e4-47a9-bb62-9f5cfce33b88",
-      "category": "greyhound",
-      "runner_id": "1",
-      "runner_name": "Paw Elodee",
-      "market": "PLACE",
-      "win_odds": "3.1",
-      "odds": "1.4",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-17T07:06:13.844060+00:00",
-      "start_time": "2026-12-17T09:40:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
     {
       "key": "PLACE:greyhound:efdeaa95-777e-4c29-bf74-27af4c0fa7c1:1",
       "race_id": "efdeaa95-777e-4c29-bf74-27af4c0fa7c1",
@@ -3313,6 +3040,131 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-17T22:44:37.295794+00:00",
       "start_time": "2026-12-17T22:45:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.55",
+        "profit_aud": "0.55",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-18T01:49:07.743931+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:19c0a5f1-4533-472f-ab28-ba9cd21c559c:1",
+      "race_id": "19c0a5f1-4533-472f-ab28-ba9cd21c559c",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Congolian",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:10.176586+00:00",
+      "start_time": "2026-12-18T01:50:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:2f7071cb-6639-45d3-bcac-7d52db7607ff:6",
+      "race_id": "2f7071cb-6639-45d3-bcac-7d52db7607ff",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Grade A",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.8",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:10.176682+00:00",
+      "start_time": "2026-12-18T01:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:7b3b90ec-d8f1-4130-b98f-cf6e14d34b28:13",
+      "race_id": "7b3b90ec-d8f1-4130-b98f-cf6e14d34b28",
+      "category": "horse",
+      "runner_id": "13",
+      "runner_name": "Katerina Petrova",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.5",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:10.176736+00:00",
+      "start_time": "2026-12-18T02:08:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:fa487455-a6f2-4c5c-9cd6-0e28977f7ca7:10",
+      "race_id": "fa487455-a6f2-4c5c-9cd6-0e28977f7ca7",
+      "category": "horse",
+      "runner_id": "10",
+      "runner_name": "Marbles",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.09",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:10.176774+00:00",
+      "start_time": "2026-12-18T02:10:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:0078d03b-d494-4272-8971-14f466705f66:6",
+      "race_id": "0078d03b-d494-4272-8971-14f466705f66",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Flying Poppi",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:10.176798+00:00",
+      "start_time": "2026-12-18T02:14:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:493f41fa-ff84-4ce5-89dc-df0a92add966:2",
+      "race_id": "493f41fa-ff84-4ce5-89dc-df0a92add966",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "In The Clouds",
+      "market": "PLACE",
+      "win_odds": "2.15",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:13.881197+00:00",
+      "start_time": "2026-12-18T02:01:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:6cb49f0a-3d91-4740-a002-39189cafcaa7:5",
+      "race_id": "6cb49f0a-3d91-4740-a002-39189cafcaa7",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Ghost Currency",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.18",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-18T01:49:13.881262+00:00",
+      "start_time": "2026-12-18T02:07:00Z",
       "status": "OPEN",
       "settlement": null
     }
