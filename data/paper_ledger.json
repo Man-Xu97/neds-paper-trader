@@ -1,5 +1,5 @@
 {
-  "cash_aud": "908.50",
+  "cash_aud": "906.03",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4164,8 +4164,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-18T22:29:29.695876+00:00",
       "start_time": "2026-12-19T01:14:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "1.30",
+        "profit_aud": "0.30",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T06:53:26.869294+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:b0bdc60d-f638-4bd3-a6e4-9c99fd72d20f:2",
@@ -4238,8 +4244,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T01:32:50.818895+00:00",
       "start_time": "2026-12-19T01:38:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.18",
+        "profit_aud": "0.18",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T06:53:26.869330+00:00"
+      }
     },
     {
       "key": "PLACE:horse:3d54917a-23d0-4b75-a64b-83cb05d71324:6",
@@ -4255,8 +4267,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T01:32:50.818932+00:00",
       "start_time": "2026-12-19T01:44:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.30",
+        "profit_aud": "0.30",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T06:53:26.869339+00:00"
+      }
     },
     {
       "key": "PLACE:horse:e1fa3a36-96db-4966-9426-c4c1db9fc77c:4",
@@ -4272,8 +4290,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T01:32:50.818965+00:00",
       "start_time": "2026-12-19T01:50:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.30",
+        "profit_aud": "0.30",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T06:53:26.869347+00:00"
+      }
     },
     {
       "key": "PLACE:horse:fb9067b1-9542-40e7-a291-82f0b012e776:1",
@@ -4289,6 +4313,165 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T01:32:50.819020+00:00",
       "start_time": "2026-12-19T01:57:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.45",
+        "profit_aud": "0.45",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T06:53:26.869355+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:cb769d02-d504-4d8e-8037-7992c203c483:5",
+      "race_id": "cb769d02-d504-4d8e-8037-7992c203c483",
+      "category": "horse",
+      "runner_id": "5",
+      "runner_name": "Nitro",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:29.133272+00:00",
+      "start_time": "2026-12-19T06:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:f657ebac-90ad-4d61-beda-58badcd65247:11",
+      "race_id": "f657ebac-90ad-4d61-beda-58badcd65247",
+      "category": "horse",
+      "runner_id": "11",
+      "runner_name": "Peach Galantes",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.3",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:29.133357+00:00",
+      "start_time": "2026-12-19T06:57:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:5450e311-a6c0-440d-a46d-48202649c376:4",
+      "race_id": "5450e311-a6c0-440d-a46d-48202649c376",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Major Rumble",
+      "market": "PLACE",
+      "win_odds": "3.8",
+      "odds": "1.7",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:29.133455+00:00",
+      "start_time": "2026-12-19T06:59:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:6c151ac7-ffc1-4c8e-b957-9ff03b303f03:3",
+      "race_id": "6c151ac7-ffc1-4c8e-b957-9ff03b303f03",
+      "category": "greyhound",
+      "runner_id": "3",
+      "runner_name": "Zero Gravity",
+      "market": "PLACE",
+      "win_odds": "1.7",
+      "odds": "1.12",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.681880+00:00",
+      "start_time": "2026-12-19T07:07:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:a54a70fe-193f-42c2-b4ed-b40ef1a5bb75:1",
+      "race_id": "a54a70fe-193f-42c2-b4ed-b40ef1a5bb75",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Rock It Buddy",
+      "market": "PLACE",
+      "win_odds": "1.5",
+      "odds": "1.06",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.681974+00:00",
+      "start_time": "2026-12-19T07:14:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:9825071b-a174-453e-b09c-511cc0cb1404:1",
+      "race_id": "9825071b-a174-453e-b09c-511cc0cb1404",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Jackpot Lady",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.18",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.682017+00:00",
+      "start_time": "2026-12-19T07:21:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:3d2f5f77-e352-40c0-848a-44906db56221:7",
+      "race_id": "3d2f5f77-e352-40c0-848a-44906db56221",
+      "category": "greyhound",
+      "runner_id": "7",
+      "runner_name": "She's Crazy",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.682090+00:00",
+      "start_time": "2026-12-19T08:32:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:0ba01208-b11d-49cd-9be7-0d196ce33960:2",
+      "race_id": "0ba01208-b11d-49cd-9be7-0d196ce33960",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Hard Style Girl",
+      "market": "PLACE",
+      "win_odds": "1.45",
+      "odds": "1.16",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.682132+00:00",
+      "start_time": "2026-12-19T09:01:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:eb3df354-7b76-4fdf-8094-9d72ea91e17b:1",
+      "race_id": "eb3df354-7b76-4fdf-8094-9d72ea91e17b",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Zipping Osaka",
+      "market": "PLACE",
+      "win_odds": "2.15",
+      "odds": "1.2",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T06:53:32.682185+00:00",
+      "start_time": "2026-12-19T09:42:00Z",
       "status": "OPEN",
       "settlement": null
     }
