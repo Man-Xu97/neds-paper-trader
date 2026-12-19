@@ -1,5 +1,5 @@
 {
-  "cash_aud": "914.71",
+  "cash_aud": "913.71",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4514,6 +4514,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T06:53:32.682185+00:00",
       "start_time": "2026-12-19T09:42:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:55aee2e3-a675-44aa-850c-78219503fea8:5",
+      "race_id": "55aee2e3-a675-44aa-850c-78219503fea8",
+      "category": "horse",
+      "runner_id": "5",
+      "runner_name": "Originality",
+      "market": "PLACE",
+      "win_odds": "2.2",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T17:22:35.290780+00:00",
+      "start_time": "2026-12-19T17:28:00Z",
       "status": "OPEN",
       "settlement": null
     }
