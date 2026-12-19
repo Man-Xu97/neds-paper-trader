@@ -1,5 +1,5 @@
 {
-  "cash_aud": "912.11",
+  "cash_aud": "912.36",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4554,8 +4554,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T20:22:54.034162+00:00",
       "start_time": "2026-12-19T20:25:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T23:13:33.523914+00:00"
+      }
     },
     {
       "key": "PLACE:horse:d51cc1bb-6c6f-4618-aa0b-4d3600b9d491:8",
@@ -4571,8 +4577,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T20:22:54.034254+00:00",
       "start_time": "2026-12-19T20:27:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.35",
+        "profit_aud": "0.35",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T23:13:33.523944+00:00"
+      }
     },
     {
       "key": "PLACE:horse:1576518a-101c-452e-be3c-10db1a378206:2",
@@ -4588,6 +4600,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T20:22:54.034303+00:00",
       "start_time": "2026-12-19T20:29:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.50",
+        "profit_aud": "0.50",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T23:13:33.523956+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:23a795f1-a078-4e51-8272-da7c8a4c7e7e:1",
+      "race_id": "23a795f1-a078-4e51-8272-da7c8a4c7e7e",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Mendelssohns Comet",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.25",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T23:13:35.587583+00:00",
+      "start_time": "2026-12-19T23:15:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:af00cf10-8be0-4317-9469-01a01d2cf616:1",
+      "race_id": "af00cf10-8be0-4317-9469-01a01d2cf616",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Johnny Wyoming",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.18",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T23:13:35.587693+00:00",
+      "start_time": "2026-12-19T23:16:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:1fcab8ac-3399-485e-9eb1-7879e161e179:1",
+      "race_id": "1fcab8ac-3399-485e-9eb1-7879e161e179",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Autumn Breeze",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.5",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T23:13:35.587771+00:00",
+      "start_time": "2026-12-19T23:30:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:0af483d1-4c36-4e21-bb2b-642586088219:6",
+      "race_id": "0af483d1-4c36-4e21-bb2b-642586088219",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Just For Pipa",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T23:13:35.587798+00:00",
+      "start_time": "2026-12-19T23:45:00Z",
       "status": "OPEN",
       "settlement": null
     }
