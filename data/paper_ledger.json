@@ -1,5 +1,5 @@
 {
-  "cash_aud": "913.71",
+  "cash_aud": "912.11",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4531,6 +4531,63 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T17:22:35.290780+00:00",
       "start_time": "2026-12-19T17:28:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-19T20:22:52.039431+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:00d91d32-f0ba-4918-a02f-8908ffe0396c:3",
+      "race_id": "00d91d32-f0ba-4918-a02f-8908ffe0396c",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Aeolian",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T20:22:54.034162+00:00",
+      "start_time": "2026-12-19T20:25:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:d51cc1bb-6c6f-4618-aa0b-4d3600b9d491:8",
+      "race_id": "d51cc1bb-6c6f-4618-aa0b-4d3600b9d491",
+      "category": "horse",
+      "runner_id": "8",
+      "runner_name": "Baylor",
+      "market": "PLACE",
+      "win_odds": "2.05",
+      "odds": "1.35",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T20:22:54.034254+00:00",
+      "start_time": "2026-12-19T20:27:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:1576518a-101c-452e-be3c-10db1a378206:2",
+      "race_id": "1576518a-101c-452e-be3c-10db1a378206",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Whitley",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.5",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-19T20:22:54.034303+00:00",
+      "start_time": "2026-12-19T20:29:00Z",
       "status": "OPEN",
       "settlement": null
     }
