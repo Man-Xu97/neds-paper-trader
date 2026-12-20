@@ -1,5 +1,5 @@
 {
-  "cash_aud": "912.36",
+  "cash_aud": "909.54",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4640,8 +4640,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T23:13:35.587693+00:00",
       "start_time": "2026-12-19T23:16:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.18",
+        "profit_aud": "0.18",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-20T01:56:38.056715+00:00"
+      }
     },
     {
       "key": "PLACE:horse:1fcab8ac-3399-485e-9eb1-7879e161e179:1",
@@ -4674,6 +4680,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-19T23:13:35.587798+00:00",
       "start_time": "2026-12-19T23:45:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-20T01:56:38.056754+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:311bee18-bf0b-47fe-bf00-913fbda30a71:2",
+      "race_id": "311bee18-bf0b-47fe-bf00-913fbda30a71",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Marquis Legend",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T01:56:40.304762+00:00",
+      "start_time": "2026-12-20T02:03:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:9d2e8e44-4736-4368-ac76-ba562b3f6e60:1",
+      "race_id": "9d2e8e44-4736-4368-ac76-ba562b3f6e60",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Social Deception",
+      "market": "PLACE",
+      "win_odds": "2.9",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T01:56:40.305037+00:00",
+      "start_time": "2026-12-20T04:26:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:35ac78a9-d3e3-45c6-a7fe-cbd611da00f9:1",
+      "race_id": "35ac78a9-d3e3-45c6-a7fe-cbd611da00f9",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Hard Small Town",
+      "market": "PLACE",
+      "win_odds": "1.35",
+      "odds": "1.04",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T01:56:42.777067+00:00",
+      "start_time": "2026-12-20T02:00:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:467eefd4-4441-41e1-a0a7-a029bf81f3a4:5",
+      "race_id": "467eefd4-4441-41e1-a0a7-a029bf81f3a4",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Magic Mania",
+      "market": "PLACE",
+      "win_odds": "1.28",
+      "odds": "1.03",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T01:56:42.777170+00:00",
+      "start_time": "2026-12-20T02:17:00Z",
       "status": "OPEN",
       "settlement": null
     }
