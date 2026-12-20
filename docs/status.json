@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:44:40.386206+00:00",
+  "updated_at": "2026-12-20T17:57:21.243385+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
@@ -10,232 +10,16 @@
   "profit_aud": "13.99",
   "place_bets": 241,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 10415,
-  "new_races": 69,
+  "races_seen_total": 10458,
+  "new_races": 43,
   "observations": [
     {
-      "race_id": "4d088e6f-b20a-4c86-9d6c-51a34c431661",
-      "category": "horse",
-      "country": "IT",
-      "venue": "Siracusa",
-      "race_number": 1,
-      "start_time": "2026-12-20T13:45:00Z"
-    },
-    {
-      "race_id": "df9c9031-42c1-4b50-8926-0d3909779bdf",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Fakenham",
-      "race_number": 4,
-      "start_time": "2026-12-20T13:45:00Z"
-    },
-    {
-      "race_id": "171fb3e1-d268-4074-916f-d77ddfaa2246",
-      "category": "horse",
-      "country": "TR",
-      "venue": "Izmir",
-      "race_number": 6,
-      "start_time": "2026-12-20T14:00:00Z"
-    },
-    {
-      "race_id": "e7f86d44-2b28-4a02-9c06-332bf27a023f",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 6,
-      "start_time": "2026-12-20T14:03:00Z"
-    },
-    {
-      "race_id": "c545f32c-618f-4513-896e-062be6ff9867",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Kenilworth",
-      "race_number": 6,
-      "start_time": "2026-12-20T14:05:00Z"
-    },
-    {
-      "race_id": "7475d60a-02af-48fb-83cc-2ee237da53cd",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Fakenham",
-      "race_number": 5,
-      "start_time": "2026-12-20T14:15:00Z"
-    },
-    {
-      "race_id": "ff2a4557-8799-45b5-968f-4f1d4247d820",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 7,
-      "start_time": "2026-12-20T14:33:00Z"
-    },
-    {
-      "race_id": "bcd41513-5b33-4922-8223-01055f0f4654",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Kenilworth",
-      "race_number": 7,
-      "start_time": "2026-12-20T14:40:00Z"
-    },
-    {
-      "race_id": "626e5737-9b8d-4348-9d6c-f38665690e76",
+      "race_id": "7f499da7-d1c7-4e8a-ad32-bcfc165d6535",
       "category": "horse",
       "country": "TR",
       "venue": "Adana",
-      "race_number": 1,
-      "start_time": "2026-12-20T14:45:00Z"
-    },
-    {
-      "race_id": "b57a4b5a-d758-4278-ba82-e11ff066fce7",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Fakenham",
-      "race_number": 6,
-      "start_time": "2026-12-20T14:45:00Z"
-    },
-    {
-      "race_id": "9ffd8b35-11c5-49b1-963e-6c575446b1bd",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 8,
-      "start_time": "2026-12-20T15:03:00Z"
-    },
-    {
-      "race_id": "865be7e8-fb9c-4450-8f17-003b769c6b58",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Marseille Vivaux",
-      "race_number": 1,
-      "start_time": "2026-12-20T15:07:00Z"
-    },
-    {
-      "race_id": "c79e577e-9f8f-4b84-9d34-9696855fec1d",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Kenilworth",
-      "race_number": 8,
-      "start_time": "2026-12-20T15:10:00Z"
-    },
-    {
-      "race_id": "881b433b-df55-4f9c-9ce1-9828ccc11920",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Fakenham",
       "race_number": 7,
-      "start_time": "2026-12-20T15:15:00Z"
-    },
-    {
-      "race_id": "18ee0d3a-cf32-4470-9a29-899b648bd743",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 9,
-      "start_time": "2026-12-20T15:33:00Z"
-    },
-    {
-      "race_id": "ae2df223-ca3c-43d1-9aef-0fd3a0ba957b",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Marseille Vivaux",
-      "race_number": 2,
-      "start_time": "2026-12-20T15:42:00Z"
-    },
-    {
-      "race_id": "1121632c-a34d-42c4-a9be-173ab3db4ab3",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Marseille Vivaux",
-      "race_number": 3,
-      "start_time": "2026-12-20T16:17:00Z"
-    },
-    {
-      "race_id": "06d8b317-fd03-441f-bbd4-1d9f9d74a4b8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Belmont Park",
-      "race_number": null,
-      "start_time": "2026-12-20T16:40:00Z"
-    },
-    {
-      "race_id": "092e54de-5eda-416e-8833-6d5b20475bbf",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Marseille Vivaux",
-      "race_number": 4,
-      "start_time": "2026-12-20T16:52:00Z"
-    },
-    {
-      "race_id": "54b32897-12ed-4feb-ab2b-2d342fb65288",
-      "category": "horse",
-      "country": "US",
-      "venue": "Laurel Park",
-      "race_number": null,
-      "start_time": "2026-12-20T17:00:00Z"
-    },
-    {
-      "race_id": "884b34e9-785d-4527-96c3-c618f4e76784",
-      "category": "horse",
-      "country": "US",
-      "venue": "Belmont Park",
-      "race_number": null,
-      "start_time": "2026-12-20T17:10:00Z"
-    },
-    {
-      "race_id": "0c8ddd72-c78a-438f-b163-0b12c8d605d6",
-      "category": "horse",
-      "country": "US",
-      "venue": "Mahoning Valley",
-      "race_number": null,
-      "start_time": "2026-12-20T17:15:00Z"
-    },
-    {
-      "race_id": "2c8b4b13-ae9f-4607-b415-2b8420a1e744",
-      "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": null,
-      "start_time": "2026-12-20T17:20:00Z"
-    },
-    {
-      "race_id": "0f7b50a1-3a31-4772-ad5b-bf2960eb3626",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Marseille Vivaux",
-      "race_number": 5,
-      "start_time": "2026-12-20T17:27:00Z"
-    },
-    {
-      "race_id": "c31f9c8c-37d1-404f-b7c3-e91bfeefb724",
-      "category": "horse",
-      "country": "US",
-      "venue": "Laurel Park",
-      "race_number": null,
-      "start_time": "2026-12-20T17:28:00Z"
-    },
-    {
-      "race_id": "f97175e2-627b-4d6a-9924-42395d75e8cb",
-      "category": "horse",
-      "country": "US",
-      "venue": "Belmont Park",
-      "race_number": null,
-      "start_time": "2026-12-20T17:39:00Z"
-    },
-    {
-      "race_id": "86cb6637-970d-4134-84b0-50e8b71cf583",
-      "category": "horse",
-      "country": "US",
-      "venue": "Mahoning Valley",
-      "race_number": null,
-      "start_time": "2026-12-20T17:43:00Z"
-    },
-    {
-      "race_id": "40cc9c6b-33ee-4ef9-a9f1-d21427badb24",
-      "category": "horse",
-      "country": "US",
-      "venue": "Laurel Park",
-      "race_number": null,
-      "start_time": "2026-12-20T17:56:00Z"
+      "start_time": "2026-12-20T18:00:00Z"
     },
     {
       "race_id": "47ffa09f-23aa-454f-b809-bc9575611db8",
@@ -258,7 +42,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 3,
       "start_time": "2026-12-20T18:11:00Z"
     },
     {
@@ -266,7 +50,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 3,
       "start_time": "2026-12-20T18:19:00Z"
     },
     {
@@ -274,7 +58,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Laurel Park",
-      "race_number": null,
+      "race_number": 4,
       "start_time": "2026-12-20T18:26:00Z"
     },
     {
@@ -282,7 +66,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Oaklawn Park",
-      "race_number": null,
+      "race_number": 1,
       "start_time": "2026-12-20T18:30:00Z"
     },
     {
@@ -294,11 +78,19 @@
       "start_time": "2026-12-20T18:34:00Z"
     },
     {
+      "race_id": "61ffca25-e1a5-463b-b822-a0b7a7bb8e4c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2026-12-20T18:38:00Z"
+    },
+    {
       "race_id": "87bd355b-b519-4f5a-b630-e2c11d0e6bf2",
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 4,
       "start_time": "2026-12-20T18:39:00Z"
     },
     {
@@ -306,7 +98,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Fair Grounds",
-      "race_number": null,
+      "race_number": 1,
       "start_time": "2026-12-20T18:45:00Z"
     },
     {
@@ -314,7 +106,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 4,
       "start_time": "2026-12-20T18:49:00Z"
     },
     {
@@ -322,7 +114,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Laurel Park",
-      "race_number": null,
+      "race_number": 5,
       "start_time": "2026-12-20T18:55:00Z"
     },
     {
@@ -330,7 +122,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Oaklawn Park",
-      "race_number": null,
+      "race_number": 2,
       "start_time": "2026-12-20T18:58:00Z"
     },
     {
@@ -346,7 +138,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 5,
       "start_time": "2026-12-20T19:07:00Z"
     },
     {
@@ -362,15 +154,23 @@
       "category": "horse",
       "country": "US",
       "venue": "Fair Grounds",
-      "race_number": null,
+      "race_number": 2,
       "start_time": "2026-12-20T19:15:00Z"
+    },
+    {
+      "race_id": "561c476a-6997-40eb-805a-66b4e4aab449",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 5,
+      "start_time": "2026-12-20T19:18:00Z"
     },
     {
       "race_id": "074f89c0-18b8-490d-8abd-29b121e4accb",
       "category": "horse",
       "country": "US",
       "venue": "Laurel Park",
-      "race_number": null,
+      "race_number": 6,
       "start_time": "2026-12-20T19:25:00Z"
     },
     {
@@ -378,7 +178,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Oaklawn Park",
-      "race_number": null,
+      "race_number": 3,
       "start_time": "2026-12-20T19:28:00Z"
     },
     {
@@ -386,7 +186,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 6,
       "start_time": "2026-12-20T19:35:00Z"
     },
     {
@@ -398,11 +198,19 @@
       "start_time": "2026-12-20T19:38:00Z"
     },
     {
+      "race_id": "3b854214-7b72-4062-8339-d0fedaeb89e3",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 3,
+      "start_time": "2026-12-20T19:45:00Z"
+    },
+    {
       "race_id": "050a3dff-a25e-4632-b98e-d08014af6dde",
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 6,
       "start_time": "2026-12-20T19:48:00Z"
     },
     {
@@ -410,7 +218,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Laurel Park",
-      "race_number": null,
+      "race_number": 7,
       "start_time": "2026-12-20T19:55:00Z"
     },
     {
@@ -418,7 +226,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Oaklawn Park",
-      "race_number": null,
+      "race_number": 4,
       "start_time": "2026-12-20T19:58:00Z"
     },
     {
@@ -426,15 +234,39 @@
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 7,
       "start_time": "2026-12-20T20:03:00Z"
+    },
+    {
+      "race_id": "923f0004-1048-40a9-a3df-6cbeac0b9984",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2026-12-20T20:09:00Z"
+    },
+    {
+      "race_id": "e444fc09-f5a8-43fa-a8af-7d158d7ea77c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 4,
+      "start_time": "2026-12-20T20:15:00Z"
+    },
+    {
+      "race_id": "1f85a6d7-9e29-438f-9fd7-4cd8159ab328",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 7,
+      "start_time": "2026-12-20T20:18:00Z"
     },
     {
       "race_id": "5579fca3-b0ea-4430-9a51-3b1799beecdd",
       "category": "horse",
       "country": "US",
       "venue": "Laurel Park",
-      "race_number": null,
+      "race_number": 8,
       "start_time": "2026-12-20T20:25:00Z"
     },
     {
@@ -442,7 +274,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Oaklawn Park",
-      "race_number": null,
+      "race_number": 5,
       "start_time": "2026-12-20T20:28:00Z"
     },
     {
@@ -450,7 +282,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Mahoning Valley",
-      "race_number": null,
+      "race_number": 8,
       "start_time": "2026-12-20T20:31:00Z"
     },
     {
@@ -462,20 +294,108 @@
       "start_time": "2026-12-20T20:40:00Z"
     },
     {
+      "race_id": "bb1a5501-9e96-4029-8a08-22e72f2012a1",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 5,
+      "start_time": "2026-12-20T20:45:00Z"
+    },
+    {
       "race_id": "9878aa7b-62ab-4889-b5f3-00c1246e7531",
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 8,
       "start_time": "2026-12-20T20:48:00Z"
+    },
+    {
+      "race_id": "44203572-7e3b-42d2-b691-401e2b781c3b",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": 6,
+      "start_time": "2026-12-20T20:58:00Z"
+    },
+    {
+      "race_id": "24b7cd07-341a-4efb-9d37-903d0edc4cea",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2026-12-20T21:10:00Z"
+    },
+    {
+      "race_id": "789bf517-a3a5-4e44-9d07-bb63a3ac3c76",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 6,
+      "start_time": "2026-12-20T21:15:00Z"
+    },
+    {
+      "race_id": "c6cf6533-2458-4589-ac30-662be52eeed0",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 9,
+      "start_time": "2026-12-20T21:18:00Z"
+    },
+    {
+      "race_id": "9a17621f-84ff-40f0-bcf1-382d48a03cf9",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": 7,
+      "start_time": "2026-12-20T21:28:00Z"
+    },
+    {
+      "race_id": "78710246-0270-42ef-aea5-8e69956db4ff",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 7,
+      "start_time": "2026-12-20T21:45:00Z"
     },
     {
       "race_id": "e5a19800-fd0e-4434-82da-b7874831219e",
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 10,
       "start_time": "2026-12-20T21:48:00Z"
+    },
+    {
+      "race_id": "3730f25c-ea46-4d5e-8686-38012987c94b",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": 8,
+      "start_time": "2026-12-20T21:58:00Z"
+    },
+    {
+      "race_id": "6d60f88e-ef9d-4b44-b8f6-019c5ea47901",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 8,
+      "start_time": "2026-12-20T22:15:00Z"
+    },
+    {
+      "race_id": "39e430ca-bd33-4d10-9d6d-99082c242d80",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": 9,
+      "start_time": "2026-12-20T22:26:00Z"
+    },
+    {
+      "race_id": "4de6e420-305e-408a-972b-780f957e745b",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": 10,
+      "start_time": "2026-12-20T22:54:00Z"
     },
     {
       "race_id": "6e4fd2f2-b0da-4d4c-b535-3dd1e6d3de6e",
@@ -550,84 +470,204 @@
       "start_time": "2026-12-21T06:30:00Z"
     },
     {
-      "race_id": "1719bac0-fabc-4a79-9d11-41aec6759097",
-      "category": "greyhound",
+      "race_id": "355c389e-c922-4100-8877-ddbb788aebaf",
+      "category": "horse",
       "country": "GB",
-      "venue": "Yarmouth",
-      "race_number": 11,
-      "start_time": "2026-12-20T13:51:00Z"
-    },
-    {
-      "race_id": "83b34f26-5a36-4994-8ae9-fe99517a9dff",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Sunderland",
-      "race_number": 11,
-      "start_time": "2026-12-20T13:59:00Z"
-    },
-    {
-      "race_id": "b4a37487-c146-4d78-8c8c-b4b852a28c0d",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Yarmouth",
-      "race_number": 12,
-      "start_time": "2026-12-20T14:07:00Z"
-    },
-    {
-      "race_id": "94a217c3-8f72-4f66-8df4-caeb19f5ffbc",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Sunderland",
-      "race_number": 12,
-      "start_time": "2026-12-20T14:14:00Z"
-    },
-    {
-      "race_id": "29491070-182d-4669-a71b-60129d8913e2",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Hove",
+      "venue": "Musselburgh",
       "race_number": 1,
-      "start_time": "2026-12-20T14:23:00Z"
+      "start_time": "2026-12-21T12:10:00Z"
     },
     {
-      "race_id": "ca8b37ab-ccd5-42fa-a6a3-dac38b219728",
-      "category": "greyhound",
+      "race_id": "812f4495-cc2b-4799-8c58-731602b07dc4",
+      "category": "horse",
       "country": "GB",
-      "venue": "Sheffield",
+      "venue": "Huntingdon",
       "race_number": 1,
-      "start_time": "2026-12-20T14:29:00Z"
+      "start_time": "2026-12-21T12:20:00Z"
     },
     {
-      "race_id": "de4397e7-f4ab-4f23-a47b-dba44e52cb97",
-      "category": "greyhound",
+      "race_id": "a54b0416-498d-4c0b-8bb8-de346cf996f5",
+      "category": "horse",
       "country": "GB",
-      "venue": "Towcester",
+      "venue": "Taunton",
       "race_number": 1,
-      "start_time": "2026-12-20T14:36:00Z"
+      "start_time": "2026-12-21T12:30:00Z"
     },
     {
-      "race_id": "780cae5c-6c2d-4fcd-adbf-abdd05e0be50",
-      "category": "greyhound",
+      "race_id": "8dede746-aab3-485f-b799-5a3cdf8053ef",
+      "category": "horse",
       "country": "GB",
-      "venue": "Sheffield",
+      "venue": "Musselburgh",
       "race_number": 2,
-      "start_time": "2026-12-20T14:48:00Z"
+      "start_time": "2026-12-21T12:40:00Z"
     },
     {
-      "race_id": "e4b848b3-c2ee-4724-bf5f-a7b1365acf31",
-      "category": "greyhound",
+      "race_id": "8604b22c-3c8d-4df8-95a2-902529eebdf2",
+      "category": "horse",
       "country": "GB",
-      "venue": "Towcester",
+      "venue": "Huntingdon",
       "race_number": 2,
-      "start_time": "2026-12-20T14:54:00Z"
+      "start_time": "2026-12-21T12:50:00Z"
     },
     {
-      "race_id": "a72465dc-140c-4322-8f70-0a9c78f18081",
-      "category": "greyhound",
+      "race_id": "bd30e18d-f580-4e21-bda8-023038d3baf7",
+      "category": "horse",
       "country": "GB",
-      "venue": "Sheffield",
+      "venue": "Taunton",
+      "race_number": 2,
+      "start_time": "2026-12-21T13:00:00Z"
+    },
+    {
+      "race_id": "ef2ae52f-9807-4036-80ff-78421282df47",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
       "race_number": 3,
-      "start_time": "2026-12-20T15:07:00Z"
+      "start_time": "2026-12-21T13:10:00Z"
+    },
+    {
+      "race_id": "2ef36695-8b74-4752-882e-8cc7ccb2bae6",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Huntingdon",
+      "race_number": 3,
+      "start_time": "2026-12-21T13:20:00Z"
+    },
+    {
+      "race_id": "3097349a-ecb6-4038-a1f6-586545b3ae46",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Taunton",
+      "race_number": 3,
+      "start_time": "2026-12-21T13:30:00Z"
+    },
+    {
+      "race_id": "f489922d-582b-46de-86da-d81fe1af817f",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 4,
+      "start_time": "2026-12-21T13:40:00Z"
+    },
+    {
+      "race_id": "38a10f61-61dd-4af8-ae1c-ac48d40b52cc",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Huntingdon",
+      "race_number": 4,
+      "start_time": "2026-12-21T13:50:00Z"
+    },
+    {
+      "race_id": "3ceb96a6-e696-4127-a06c-b74ac05c4039",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Taunton",
+      "race_number": 4,
+      "start_time": "2026-12-21T14:00:00Z"
+    },
+    {
+      "race_id": "e7827b96-14e6-4d58-a06b-b7047e485383",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 5,
+      "start_time": "2026-12-21T14:10:00Z"
+    },
+    {
+      "race_id": "c32bb132-f8b6-43c5-a710-672813cd1302",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Huntingdon",
+      "race_number": 5,
+      "start_time": "2026-12-21T14:20:00Z"
+    },
+    {
+      "race_id": "e8a21757-0e0b-4614-81f8-34d9bef366d3",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Taunton",
+      "race_number": 5,
+      "start_time": "2026-12-21T14:30:00Z"
+    },
+    {
+      "race_id": "3b2c605c-fc5f-4f69-9cec-fb808393cb1b",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 6,
+      "start_time": "2026-12-21T14:40:00Z"
+    },
+    {
+      "race_id": "205568fc-376c-4570-bc04-5fcbe9447975",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Huntingdon",
+      "race_number": 6,
+      "start_time": "2026-12-21T14:50:00Z"
+    },
+    {
+      "race_id": "fee89813-a45a-4899-9386-2d7f074c77c1",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Taunton",
+      "race_number": 6,
+      "start_time": "2026-12-21T15:00:00Z"
+    },
+    {
+      "race_id": "8e69a001-c010-4568-8c7a-5a094fb4a6c4",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 7,
+      "start_time": "2026-12-21T15:10:00Z"
+    },
+    {
+      "race_id": "0f51734f-f39c-4c54-bb79-6fa4fb49c9c7",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Huntingdon",
+      "race_number": 7,
+      "start_time": "2026-12-21T15:20:00Z"
+    },
+    {
+      "race_id": "65c4e148-3325-4826-9dc3-225467d0b712",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 1,
+      "start_time": "2026-12-21T16:30:00Z"
+    },
+    {
+      "race_id": "4a62017e-441b-4ec7-9fd0-de5d30a40778",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 2,
+      "start_time": "2026-12-21T17:00:00Z"
+    },
+    {
+      "race_id": "0a8a85f5-1254-4b62-bda3-a4413ac0644b",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 3,
+      "start_time": "2026-12-21T17:30:00Z"
+    },
+    {
+      "race_id": "5984ad17-86a6-493f-95f9-a7efb2b33309",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Towcester",
+      "race_number": 12,
+      "start_time": "2026-12-20T18:02:00Z"
+    },
+    {
+      "race_id": "7f1e6ab0-087e-498e-97c7-59a9f691f38a",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Kinsley",
+      "race_number": 1,
+      "start_time": "2026-12-20T18:08:00Z"
     },
     {
       "race_id": "8ddef897-d23e-4c97-99c9-8bd27fda8bf8",
@@ -727,7 +767,7 @@
     }
   ],
   "errors": [],
-  "credits_remaining": "1000",
+  "credits_remaining": "990",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
@@ -740,37 +780,25 @@
     {
       "country": "FR",
       "category": "horse",
-      "races": 8,
+      "races": 3,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 8,
-      "status": "queried"
-    },
-    {
-      "country": "IT",
-      "category": "horse",
-      "races": 1,
+      "races": 23,
       "status": "queried"
     },
     {
       "country": "TR",
       "category": "horse",
-      "races": 2,
+      "races": 1,
       "status": "queried"
     },
     {
       "country": "US",
       "category": "horse",
-      "races": 36,
-      "status": "queried"
-    },
-    {
-      "country": "ZA",
-      "category": "horse",
-      "races": 3,
+      "races": 44,
       "status": "queried"
     },
     {
@@ -782,17 +810,17 @@
     {
       "country": "GB",
       "category": "greyhound",
-      "races": 10,
+      "races": 2,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 89,
+    "races_checked": 94,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
   "verified_place_candidates": 0,
-  "new_settlements": 5,
+  "new_settlements": 0,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -1296,7 +1324,7 @@
       "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-20T13:44:43.424190+00:00",
+  "settlement_checked_at": "2026-12-20T17:57:24.103622+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
