@@ -1,5 +1,5 @@
 {
-  "cash_aud": "913.99",
+  "cash_aud": "911.99",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4895,6 +4895,40 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-20T13:44:40.382931+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:24b7cd07-341a-4efb-9d37-903d0edc4cea:13",
+      "race_id": "24b7cd07-341a-4efb-9d37-903d0edc4cea",
+      "category": "horse",
+      "runner_id": "13",
+      "runner_name": "Wyatt Earp",
+      "market": "PLACE",
+      "win_odds": "3.7",
+      "odds": "1.65",
+      "places_paid": 4,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T21:08:38.068092+00:00",
+      "start_time": "2026-12-20T21:14:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:c6cf6533-2458-4589-ac30-662be52eeed0:2",
+      "race_id": "c6cf6533-2458-4589-ac30-662be52eeed0",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Indecisiveness",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.22",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-20T21:08:38.068185+00:00",
+      "start_time": "2026-12-20T21:20:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
