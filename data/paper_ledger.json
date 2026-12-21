@@ -1,5 +1,5 @@
 {
-  "cash_aud": "911.21",
+  "cash_aud": "910.61",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4967,6 +4967,46 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-21T00:22:19.876506+00:00",
       "start_time": "2026-12-21T00:25:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-21T05:56:38.302231+00:00"
+      }
+    },
+    {
+      "key": "PLACE:greyhound:8e845bf9-723e-49d8-b4ec-016a5d16a0ca:1",
+      "race_id": "8e845bf9-723e-49d8-b4ec-016a5d16a0ca",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Nangar Finn",
+      "market": "PLACE",
+      "win_odds": "1.35",
+      "odds": "1.1",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-21T05:56:42.966655+00:00",
+      "start_time": "2026-12-21T05:57:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:eb77d6bc-d22e-4fc6-9a09-27a0e44d41c1:6",
+      "race_id": "eb77d6bc-d22e-4fc6-9a09-27a0e44d41c1",
+      "category": "greyhound",
+      "runner_id": "6",
+      "runner_name": "Paw Tiffy",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.35",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-21T05:56:42.966788+00:00",
+      "start_time": "2026-12-21T06:22:00Z",
       "status": "OPEN",
       "settlement": null
     }
