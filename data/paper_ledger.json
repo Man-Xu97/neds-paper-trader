@@ -1,5 +1,5 @@
 {
-  "cash_aud": "910.61",
+  "cash_aud": "913.06",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -4990,8 +4990,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-21T05:56:42.966655+00:00",
       "start_time": "2026-12-21T05:57:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.10",
+        "profit_aud": "0.10",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-21T14:13:51.185428+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:eb77d6bc-d22e-4fc6-9a09-27a0e44d41c1:6",
@@ -5007,8 +5013,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-21T05:56:42.966788+00:00",
       "start_time": "2026-12-21T06:22:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.35",
+        "profit_aud": "0.35",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-21T14:13:51.185461+00:00"
+      }
     }
   ]
 }
