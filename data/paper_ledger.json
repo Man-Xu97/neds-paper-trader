@@ -1,5 +1,5 @@
 {
-  "cash_aud": "913.06",
+  "cash_aud": "911.06",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -5021,6 +5021,40 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-21T14:13:51.185461+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:ff385c94-a683-497e-a400-176752d91ca3:2",
+      "race_id": "ff385c94-a683-497e-a400-176752d91ca3",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "The Diplomat",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.2",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-22T03:16:56.507602+00:00",
+      "start_time": "2026-12-22T03:30:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:23cd742f-0abc-460f-ae11-00934ffca682:3",
+      "race_id": "23cd742f-0abc-460f-ae11-00934ffca682",
+      "category": "greyhound",
+      "runner_id": "3",
+      "runner_name": "Funky Kong",
+      "market": "PLACE",
+      "win_odds": "2.0",
+      "odds": "1.35",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-22T03:16:59.552332+00:00",
+      "start_time": "2026-12-22T03:26:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
