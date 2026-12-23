@@ -1,5 +1,5 @@
 {
-  "cash_aud": "908.71",
+  "cash_aud": "904.87",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -5214,8 +5214,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-23T02:42:00.758660+00:00",
       "start_time": "2026-12-23T02:55:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-23T09:07:40.978402+00:00"
+      }
     },
     {
       "key": "PLACE:horse:c92bd9fe-0668-4d8d-93f4-15303a9509e1:1",
@@ -5231,8 +5237,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-23T02:42:00.758765+00:00",
       "start_time": "2026-12-23T03:03:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-23T09:07:40.978445+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:818cbe14-6c88-4d38-9da5-409bbb75cc75:4",
@@ -5248,6 +5260,97 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-23T02:42:06.694671+00:00",
       "start_time": "2026-12-23T02:48:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-23T09:07:40.978458+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:63bb324c-f08f-4474-86f9-d5b78abd7075:3",
+      "race_id": "63bb324c-f08f-4474-86f9-d5b78abd7075",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Buster's Babe",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T09:07:43.258581+00:00",
+      "start_time": "2026-12-23T09:35:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:863a65bb-a2fe-4db1-8e3c-bbbfe5de7477:4",
+      "race_id": "863a65bb-a2fe-4db1-8e3c-bbbfe5de7477",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Shuffle Queen",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.24",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T09:07:45.748158+00:00",
+      "start_time": "2026-12-23T09:10:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:9a8549e4-cf27-47ed-b6e3-fc1a3f682646:1",
+      "race_id": "9a8549e4-cf27-47ed-b6e3-fc1a3f682646",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Minnie Angel",
+      "market": "PLACE",
+      "win_odds": "1.7",
+      "odds": "1.12",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T09:07:45.748253+00:00",
+      "start_time": "2026-12-23T09:13:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:4bdd45f8-013e-474a-908b-11d1385d9eed:1",
+      "race_id": "4bdd45f8-013e-474a-908b-11d1385d9eed",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "My Little Shark",
+      "market": "PLACE",
+      "win_odds": "1.12",
+      "odds": "1.03",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T09:07:45.748291+00:00",
+      "start_time": "2026-12-23T09:16:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:9aafd859-9a1e-43fd-8cc6-8cef7ae455f3:1",
+      "race_id": "9aafd859-9a1e-43fd-8cc6-8cef7ae455f3",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Cobble Hill",
+      "market": "PLACE",
+      "win_odds": "1.4",
+      "odds": "1.05",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T09:07:45.748338+00:00",
+      "start_time": "2026-12-23T09:32:00Z",
       "status": "OPEN",
       "settlement": null
     }
