@@ -1,5 +1,5 @@
 {
-  "cash_aud": "911.71",
+  "cash_aud": "908.71",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -5197,6 +5197,57 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-22T17:38:09.906639+00:00",
       "start_time": "2026-12-22T17:43:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:abcb1a37-1111-442c-8db9-3884e772091a:6",
+      "race_id": "abcb1a37-1111-442c-8db9-3884e772091a",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Onyx Charm",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T02:42:00.758660+00:00",
+      "start_time": "2026-12-23T02:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:c92bd9fe-0668-4d8d-93f4-15303a9509e1:1",
+      "race_id": "c92bd9fe-0668-4d8d-93f4-15303a9509e1",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Miles High",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.7",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T02:42:00.758765+00:00",
+      "start_time": "2026-12-23T03:03:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:818cbe14-6c88-4d38-9da5-409bbb75cc75:4",
+      "race_id": "818cbe14-6c88-4d38-9da5-409bbb75cc75",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Zipping Shamrock",
+      "market": "PLACE",
+      "win_odds": "1.55",
+      "odds": "1.14",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-23T02:42:06.694671+00:00",
+      "start_time": "2026-12-23T02:48:00Z",
       "status": "OPEN",
       "settlement": null
     }
