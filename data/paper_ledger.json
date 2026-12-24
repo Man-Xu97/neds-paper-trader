@@ -1,5 +1,5 @@
 {
-  "cash_aud": "907.31",
+  "cash_aud": "906.31",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6290,6 +6290,23 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-24T15:18:26.227935+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:8ed7b459-0845-4760-ac1b-42ff42f985c0:6",
+      "race_id": "8ed7b459-0845-4760-ac1b-42ff42f985c0",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Harrow",
+      "market": "PLACE",
+      "win_odds": "3.5",
+      "odds": "1.95",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-24T20:43:25.725320+00:00",
+      "start_time": "2026-12-24T20:50:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }

@@ -1,168 +1,32 @@
 {
-  "updated_at": "2026-12-24T15:18:26.232101+00:00",
+  "updated_at": "2026-12-24T20:43:24.704086+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "907.31",
+  "bankroll_aud": "906.31",
   "stake_aud": 1,
   "settled_bets": 171,
   "profit_aud": "16.31",
-  "place_bets": 304,
+  "place_bets": 305,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 11328,
-  "new_races": 25,
+  "races_seen_total": 11330,
+  "new_races": 2,
   "observations": [
     {
-      "race_id": "2fb6ad9e-c48d-4c7a-87a1-85a9b8a6dba0",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 2,
-      "start_time": "2026-12-24T15:30:00Z"
-    },
-    {
-      "race_id": "3e3d1b9e-a3ba-4935-a1fe-1f1c0a6c7859",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 3,
-      "start_time": "2026-12-24T16:00:00Z"
-    },
-    {
-      "race_id": "01b25d3e-79e1-4703-917e-91705b7b9b7d",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 4,
-      "start_time": "2026-12-24T16:30:00Z"
-    },
-    {
-      "race_id": "f7b38e74-c29d-4f0d-971e-8c9d46367321",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 5,
-      "start_time": "2026-12-24T17:00:00Z"
-    },
-    {
-      "race_id": "1d353947-7b3c-4f55-82d5-afc98e2f4285",
-      "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": 1,
-      "start_time": "2026-12-24T17:20:00Z"
-    },
-    {
-      "race_id": "22f39355-3850-4ecf-813c-8e0faa0c9e10",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 6,
-      "start_time": "2026-12-24T17:30:00Z"
-    },
-    {
-      "race_id": "b2c0132e-2374-4b93-b3da-3f0abc78d80a",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": 1,
-      "start_time": "2026-12-24T17:33:00Z"
-    },
-    {
-      "race_id": "3a5b7040-cff4-4fa9-99e7-528570f28f1b",
+      "race_id": "8ed7b459-0845-4760-ac1b-42ff42f985c0",
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream Park",
-      "race_number": 2,
-      "start_time": "2026-12-24T17:48:00Z"
-    },
-    {
-      "race_id": "8e2df77d-e57e-4c07-9072-561c88c14542",
-      "category": "horse",
-      "country": "BH",
-      "venue": "Bahrain",
-      "race_number": 7,
-      "start_time": "2026-12-24T18:00:00Z"
-    },
-    {
-      "race_id": "18dbec6a-b220-447d-ad1c-e243f437edb7",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": 2,
-      "start_time": "2026-12-24T18:03:00Z"
-    },
-    {
-      "race_id": "54967253-22f1-4884-884a-b820c2f09716",
-      "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": 3,
-      "start_time": "2026-12-24T18:16:00Z"
-    },
-    {
-      "race_id": "d2f81bb0-6469-485b-898c-7cd54df1eec8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": null,
-      "start_time": "2026-12-24T18:33:00Z"
-    },
-    {
-      "race_id": "f27468eb-d956-44d1-9d51-4639688a6982",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": null,
-      "start_time": "2026-12-24T19:03:00Z"
-    },
-    {
-      "race_id": "6e998e5a-e7ea-48ec-9371-fcb72e4e7578",
-      "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": null,
-      "start_time": "2026-12-24T19:15:00Z"
-    },
-    {
-      "race_id": "056fc38e-9158-4c42-b447-508dbb1c7da3",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": null,
-      "start_time": "2026-12-24T19:33:00Z"
-    },
-    {
-      "race_id": "f31e96de-cf26-4dd0-8c4c-f31d9ba8c09b",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": null,
-      "start_time": "2026-12-24T20:03:00Z"
-    },
-    {
-      "race_id": "77c8a23a-e386-4b0d-8289-ad1f72d3d673",
-      "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": 7,
-      "start_time": "2026-12-24T20:15:00Z"
-    },
-    {
-      "race_id": "07345c1c-85ec-41d9-aff4-eca229ddb6d8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": null,
-      "start_time": "2026-12-24T20:33:00Z"
+      "race_number": 8,
+      "start_time": "2026-12-24T20:50:00Z"
     },
     {
       "race_id": "b47e7a10-9b64-4e92-a473-5047a3e4faa7",
       "category": "horse",
       "country": "US",
       "venue": "Tampa Bay Downs",
-      "race_number": null,
+      "race_number": 8,
       "start_time": "2026-12-24T21:03:00Z"
     },
     {
@@ -170,7 +34,7 @@
       "category": "horse",
       "country": "US",
       "venue": "Gulfstream",
-      "race_number": null,
+      "race_number": 9,
       "start_time": "2026-12-24T21:17:00Z"
     },
     {
@@ -178,73 +42,38 @@
       "category": "horse",
       "country": "US",
       "venue": "Tampa Bay Downs",
-      "race_number": null,
+      "race_number": 9,
       "start_time": "2026-12-24T21:33:00Z"
     },
     {
-      "race_id": "dd29e674-d3c2-432d-9018-cc917fc74d18",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Central Park",
-      "race_number": 4,
-      "start_time": "2026-12-24T15:19:00Z"
-    },
-    {
-      "race_id": "8442085c-5b0f-4b0d-a79f-05614d4fa10a",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Dunstall Park",
-      "race_number": 4,
-      "start_time": "2026-12-24T15:26:00Z"
-    },
-    {
-      "race_id": "ef937217-1447-4716-9f8f-fa7bf126f32c",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Towcester",
-      "race_number": 4,
-      "start_time": "2026-12-24T15:32:00Z"
-    },
-    {
-      "race_id": "41040306-1550-4324-8eae-940826828450",
-      "category": "greyhound",
-      "country": "GB",
-      "venue": "Towcester",
-      "race_number": 5,
-      "start_time": "2026-12-24T15:51:00Z"
+      "race_id": "fb9238b1-6812-4a03-96a0-75d49bf285aa",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 10,
+      "start_time": "2026-12-24T21:47:00Z"
     }
   ],
   "errors": [],
-  "credits_remaining": "830",
+  "credits_remaining": "824",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
-      "country": "BH",
-      "category": "horse",
-      "races": 6,
-      "status": "queried"
-    },
-    {
       "country": "US",
       "category": "horse",
-      "races": 15,
-      "status": "queried"
-    },
-    {
-      "country": "GB",
-      "category": "greyhound",
-      "races": 4,
+      "races": 5,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 25,
+    "races_checked": 5,
+    "valid_place_candidates": 1,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 0,
-  "new_settlements": 12,
+  "verified_place_candidates": 1,
+  "new_settlements": 0,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -791,9 +620,14 @@
       "key": "PLACE:greyhound:90af4d01-59ed-4396-a561-be1a4e216852:6",
       "runner_name": "Deeds Not Words",
       "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:8ed7b459-0845-4760-ac1b-42ff42f985c0:6",
+      "runner_name": "Harrow",
+      "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-24T15:18:27.781796+00:00",
+  "settlement_checked_at": "2026-12-24T20:43:26.302090+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -810,9 +644,9 @@
     {
       "category": "horse",
       "band": "1.80–1.99",
-      "bets": 6,
+      "bets": 7,
       "settled": 3,
-      "open": 3,
+      "open": 4,
       "wins": 2,
       "hit_rate_pct": 66.67,
       "profit_aud": "0.85",
@@ -865,32 +699,9 @@
   ],
   "wins": 148,
   "losses": 23,
-  "paper_bets_open": 109,
-  "new_paper_bets": 0,
+  "paper_bets_open": 110,
+  "new_paper_bets": 1,
   "recent_paper_bets": [
-    {
-      "key": "PLACE:greyhound:235f03ce-a25f-453d-b1d8-b4ce9bcee3f5:5",
-      "race_id": "235f03ce-a25f-453d-b1d8-b4ce9bcee3f5",
-      "category": "greyhound",
-      "runner_id": "5",
-      "runner_name": "Whispering Mist",
-      "market": "PLACE",
-      "win_odds": "2.2",
-      "odds": "1.18",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-24T01:44:03.830400+00:00",
-      "start_time": "2026-12-24T04:18:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 3,
-        "payout_aud": "1.18",
-        "profit_aud": "0.18",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-24T07:54:47.306200+00:00"
-      }
-    },
     {
       "key": "PLACE:greyhound:90af4d01-59ed-4396-a561-be1a4e216852:6",
       "race_id": "90af4d01-59ed-4396-a561-be1a4e216852",
@@ -1206,6 +1017,23 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-24T15:18:26.227935+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:8ed7b459-0845-4760-ac1b-42ff42f985c0:6",
+      "race_id": "8ed7b459-0845-4760-ac1b-42ff42f985c0",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Harrow",
+      "market": "PLACE",
+      "win_odds": "3.5",
+      "odds": "1.95",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-24T20:43:25.725320+00:00",
+      "start_time": "2026-12-24T20:50:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
