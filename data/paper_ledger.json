@@ -1,5 +1,5 @@
 {
-  "cash_aud": "906.31",
+  "cash_aud": "903.31",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6313,6 +6313,57 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-25T00:49:52.050909+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:8812e95a-43e4-4061-9545-8e95194f9c6a:2",
+      "race_id": "8812e95a-43e4-4061-9545-8e95194f9c6a",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Clevor Trever",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.28",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-25T07:06:43.736669+00:00",
+      "start_time": "2026-12-26T06:05:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:99ad53cd-ca02-4219-86e8-da33d7accf50:2",
+      "race_id": "99ad53cd-ca02-4219-86e8-da33d7accf50",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Graffiti Tycoon",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-25T07:06:43.736814+00:00",
+      "start_time": "2026-12-26T06:20:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:035776d7-9813-4212-a4d7-c54ac6256e19:3",
+      "race_id": "035776d7-9813-4212-a4d7-c54ac6256e19",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Ihtsaking",
+      "market": "PLACE",
+      "win_odds": "3.3",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-25T07:06:43.736908+00:00",
+      "start_time": "2026-12-26T07:05:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
