@@ -6305,8 +6305,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-24T20:43:25.725320+00:00",
       "start_time": "2026-12-24T20:50:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-25T00:49:52.050909+00:00"
+      }
     }
   ]
 }

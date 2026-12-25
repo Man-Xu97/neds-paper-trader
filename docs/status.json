@@ -1,79 +1,102 @@
 {
-  "updated_at": "2026-12-24T20:43:24.704086+00:00",
+  "updated_at": "2026-12-25T00:49:52.056048+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
   "bankroll_aud": "906.31",
   "stake_aud": 1,
-  "settled_bets": 171,
-  "profit_aud": "16.31",
+  "settled_bets": 172,
+  "profit_aud": "15.31",
   "place_bets": 305,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 11330,
-  "new_races": 2,
+  "races_seen_total": 11338,
+  "new_races": 8,
   "observations": [
     {
-      "race_id": "8ed7b459-0845-4760-ac1b-42ff42f985c0",
+      "race_id": "8bb951c7-51d0-4344-9833-2f131a6a6ade",
       "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream Park",
-      "race_number": 8,
-      "start_time": "2026-12-24T20:50:00Z"
+      "country": "NZ",
+      "venue": "Wingatui",
+      "race_number": 1,
+      "start_time": "2026-12-25T23:05:00Z"
     },
     {
-      "race_id": "b47e7a10-9b64-4e92-a473-5047a3e4faa7",
+      "race_id": "c7e292eb-814f-496b-90d7-134623023cf8",
       "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": 8,
-      "start_time": "2026-12-24T21:03:00Z"
+      "country": "NZ",
+      "venue": "Ellerslie",
+      "race_number": 1,
+      "start_time": "2026-12-25T23:30:00Z"
     },
     {
-      "race_id": "cd5cc381-3aa2-423e-96ed-61d5366e41b8",
+      "race_id": "2aa41da8-41ae-4b17-baec-5fa120bcdeed",
       "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": 9,
-      "start_time": "2026-12-24T21:17:00Z"
+      "country": "NZ",
+      "venue": "Wingatui",
+      "race_number": 2,
+      "start_time": "2026-12-25T23:40:00Z"
     },
     {
-      "race_id": "41eeabf3-245e-462e-9325-af2a26967fd0",
+      "race_id": "29d266e1-dc71-4d7c-ba6b-40da8d1e2661",
       "category": "horse",
-      "country": "US",
-      "venue": "Tampa Bay Downs",
-      "race_number": 9,
-      "start_time": "2026-12-24T21:33:00Z"
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 1,
+      "start_time": "2026-12-25T23:50:00Z"
     },
     {
-      "race_id": "fb9238b1-6812-4a03-96a0-75d49bf285aa",
+      "race_id": "1ec2df93-41d9-4cfe-b112-4d27fc7adf56",
       "category": "horse",
-      "country": "US",
-      "venue": "Gulfstream",
-      "race_number": 10,
-      "start_time": "2026-12-24T21:47:00Z"
+      "country": "NZ",
+      "venue": "Ellerslie",
+      "race_number": 2,
+      "start_time": "2026-12-26T00:05:00Z"
+    },
+    {
+      "race_id": "e4feb575-08e2-4cea-a51a-8bab453c3184",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Wingatui",
+      "race_number": 3,
+      "start_time": "2026-12-26T00:15:00Z"
+    },
+    {
+      "race_id": "91c02d4c-50b8-4cc3-bbe3-f95aa4a87d6f",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Otaki",
+      "race_number": 2,
+      "start_time": "2026-12-26T00:25:00Z"
+    },
+    {
+      "race_id": "7a20497d-3f35-4f71-b05c-62aae3e62573",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Ellerslie",
+      "race_number": 3,
+      "start_time": "2026-12-26T00:39:00Z"
     }
   ],
   "errors": [],
-  "credits_remaining": "824",
+  "credits_remaining": "818",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
-      "country": "US",
+      "country": "NZ",
       "category": "horse",
-      "races": 5,
+      "races": 8,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 5,
-    "valid_place_candidates": 1,
+    "races_checked": 8,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 1,
-  "new_settlements": 0,
+  "verified_place_candidates": 0,
+  "new_settlements": 1,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -620,14 +643,9 @@
       "key": "PLACE:greyhound:90af4d01-59ed-4396-a561-be1a4e216852:6",
       "runner_name": "Deeds Not Words",
       "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:8ed7b459-0845-4760-ac1b-42ff42f985c0:6",
-      "runner_name": "Harrow",
-      "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-24T20:43:26.302090+00:00",
+  "settlement_checked_at": "2026-12-25T00:49:54.137577+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -645,12 +663,12 @@
       "category": "horse",
       "band": "1.80–1.99",
       "bets": 7,
-      "settled": 3,
-      "open": 4,
+      "settled": 4,
+      "open": 3,
       "wins": 2,
-      "hit_rate_pct": 66.67,
-      "profit_aud": "0.85",
-      "roi_pct": 28.33
+      "hit_rate_pct": 50.0,
+      "profit_aud": "-0.15",
+      "roi_pct": -3.75
     },
     {
       "category": "horse",
@@ -698,9 +716,9 @@
     }
   ],
   "wins": 148,
-  "losses": 23,
-  "paper_bets_open": 110,
-  "new_paper_bets": 1,
+  "losses": 24,
+  "paper_bets_open": 109,
+  "new_paper_bets": 0,
   "recent_paper_bets": [
     {
       "key": "PLACE:greyhound:90af4d01-59ed-4396-a561-be1a4e216852:6",
@@ -1032,8 +1050,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-24T20:43:25.725320+00:00",
       "start_time": "2026-12-24T20:50:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-25T00:49:52.050909+00:00"
+      }
     }
   ]
 }
