@@ -1,5 +1,5 @@
 {
-  "cash_aud": "896.11",
+  "cash_aud": "894.79",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6328,8 +6328,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-25T07:06:43.736669+00:00",
       "start_time": "2026-12-26T06:05:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.28",
+        "profit_aud": "0.28",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T11:27:32.376116+00:00"
+      }
     },
     {
       "key": "PLACE:horse:99ad53cd-ca02-4219-86e8-da33d7accf50:2",
@@ -6683,8 +6689,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T04:57:25.511112+00:00",
       "start_time": "2026-12-26T05:01:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T11:27:32.376161+00:00"
+      }
     },
     {
       "key": "PLACE:horse:20e7bc8b-5ad7-4e99-9102-780723a2aa36:1",
@@ -6717,6 +6729,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T04:57:25.511341+00:00",
       "start_time": "2026-12-26T05:17:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T11:27:32.376170+00:00"
+      }
+    },
+    {
+      "key": "PLACE:greyhound:3c25892d-74ff-475b-bdb9-3b161f2977d6:6",
+      "race_id": "3c25892d-74ff-475b-bdb9-3b161f2977d6",
+      "category": "greyhound",
+      "runner_id": "6",
+      "runner_name": "Canya Let Loose",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T11:27:36.662743+00:00",
+      "start_time": "2026-12-26T11:28:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:ad0c0ba7-1113-4967-875a-c2120344e734:2",
+      "race_id": "ad0c0ba7-1113-4967-875a-c2120344e734",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "My Cupcake",
+      "market": "PLACE",
+      "win_odds": "3.2",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T11:27:36.662861+00:00",
+      "start_time": "2026-12-26T11:38:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:9b265c91-dcad-48f8-9573-502321ddd548:3",
+      "race_id": "9b265c91-dcad-48f8-9573-502321ddd548",
+      "category": "greyhound",
+      "runner_id": "3",
+      "runner_name": "Good Different",
+      "market": "PLACE",
+      "win_odds": "2.6",
+      "odds": "1.26",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T11:27:36.662895+00:00",
+      "start_time": "2026-12-26T11:39:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:0d1be6a8-df64-42f0-9fcf-8a86f7639440:4",
+      "race_id": "0d1be6a8-df64-42f0-9fcf-8a86f7639440",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Yuki",
+      "market": "PLACE",
+      "win_odds": "1.4",
+      "odds": "1.1",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T11:27:36.662937+00:00",
+      "start_time": "2026-12-26T11:47:00Z",
       "status": "OPEN",
       "settlement": null
     }
