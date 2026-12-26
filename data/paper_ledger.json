@@ -1,5 +1,5 @@
 {
-  "cash_aud": "890.79",
+  "cash_aud": "891.75",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6837,8 +6837,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T16:56:57.904525+00:00",
       "start_time": "2026-12-26T17:10:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.26",
+        "profit_aud": "0.26",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T20:38:19.227409+00:00"
+      }
     },
     {
       "key": "PLACE:horse:76f0c819-9d8a-4405-afcf-86ceb643fe8f:6",
@@ -6854,8 +6860,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T16:56:57.904574+00:00",
       "start_time": "2026-12-26T17:20:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.70",
+        "profit_aud": "0.70",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T20:38:19.227439+00:00"
+      }
     },
     {
       "key": "PLACE:horse:70dcfdff-4eef-43fc-8a7c-257fe4862538:6",
@@ -6871,6 +6883,46 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T16:56:57.904608+00:00",
       "start_time": "2026-12-26T17:28:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-26T20:38:19.227451+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:94a53500-5cec-45a6-b300-0d37fa82522a:7",
+      "race_id": "94a53500-5cec-45a6-b300-0d37fa82522a",
+      "category": "horse",
+      "runner_id": "7",
+      "runner_name": "Sunday Finery",
+      "market": "PLACE",
+      "win_odds": "2.15",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T20:38:22.235936+00:00",
+      "start_time": "2026-12-26T20:45:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:29faf255-1eea-47a2-8469-313ed00ec034:7",
+      "race_id": "29faf255-1eea-47a2-8469-313ed00ec034",
+      "category": "horse",
+      "runner_id": "7",
+      "runner_name": "Gran Oriente",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.28",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-26T20:38:22.236061+00:00",
+      "start_time": "2026-12-26T20:49:00Z",
       "status": "OPEN",
       "settlement": null
     }
