@@ -1,5 +1,5 @@
 {
-  "cash_aud": "891.75",
+  "cash_aud": "890.89",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6906,8 +6906,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T20:38:22.235936+00:00",
       "start_time": "2026-12-26T20:45:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.14",
+        "profit_aud": "0.14",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-27T00:00:34.054213+00:00"
+      }
     },
     {
       "key": "PLACE:horse:29faf255-1eea-47a2-8469-313ed00ec034:7",
@@ -6923,6 +6929,40 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-26T20:38:22.236061+00:00",
       "start_time": "2026-12-26T20:49:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:613202ec-cb40-4c45-9f87-06cb12c7b124:4",
+      "race_id": "613202ec-cb40-4c45-9f87-06cb12c7b124",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Quantum Dragon",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-27T00:00:40.415267+00:00",
+      "start_time": "2026-12-27T00:06:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:531081d9-7365-4a27-84b6-f3fa0c337434:2",
+      "race_id": "531081d9-7365-4a27-84b6-f3fa0c337434",
+      "category": "horse",
+      "runner_id": "2",
+      "runner_name": "Tam Tam",
+      "market": "PLACE",
+      "win_odds": "1.75",
+      "odds": "1.12",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-27T00:00:40.415420+00:00",
+      "start_time": "2026-12-27T00:22:00Z",
       "status": "OPEN",
       "settlement": null
     }
