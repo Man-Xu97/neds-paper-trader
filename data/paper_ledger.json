@@ -1,5 +1,5 @@
 {
-  "cash_aud": "892.41",
+  "cash_aud": "891.41",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6992,6 +6992,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-27T05:25:50.237697+00:00",
       "start_time": "2026-12-27T05:50:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:633181eb-e2ee-40a4-9ee7-741732037248:7",
+      "race_id": "633181eb-e2ee-40a4-9ee7-741732037248",
+      "category": "horse",
+      "runner_id": "7",
+      "runner_name": "Hurricane Lynn",
+      "market": "PLACE",
+      "win_odds": "2.2",
+      "odds": "1.26",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-27T17:49:09.354250+00:00",
+      "start_time": "2026-12-27T17:56:00Z",
       "status": "OPEN",
       "settlement": null
     }
