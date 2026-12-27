@@ -1,5 +1,5 @@
 {
-  "cash_aud": "890.89",
+  "cash_aud": "892.41",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -6946,8 +6946,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-27T00:00:40.415267+00:00",
       "start_time": "2026-12-27T00:06:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-27T05:25:48.389684+00:00"
+      }
     },
     {
       "key": "PLACE:horse:531081d9-7365-4a27-84b6-f3fa0c337434:2",
@@ -6963,6 +6969,29 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-27T00:00:40.415420+00:00",
       "start_time": "2026-12-27T00:22:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.12",
+        "profit_aud": "0.12",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-27T05:25:48.389717+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:7dae195c-a6e0-4b36-be57-19369a32b31b:4",
+      "race_id": "7dae195c-a6e0-4b36-be57-19369a32b31b",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Night Invader",
+      "market": "PLACE",
+      "win_odds": "3.1",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-27T05:25:50.237697+00:00",
+      "start_time": "2026-12-27T05:50:00Z",
       "status": "OPEN",
       "settlement": null
     }
