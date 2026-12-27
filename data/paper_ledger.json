@@ -1,5 +1,5 @@
 {
-  "cash_aud": "891.41",
+  "cash_aud": "890.41",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7009,6 +7009,29 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-27T17:49:09.354250+00:00",
       "start_time": "2026-12-27T17:56:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-27T21:36:32.219317+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:f14d971a-e568-49e8-8fea-015d541ae9af:1",
+      "race_id": "f14d971a-e568-49e8-8fea-015d541ae9af",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Two's A Crowd",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-27T21:36:35.336761+00:00",
+      "start_time": "2026-12-27T21:40:00Z",
       "status": "OPEN",
       "settlement": null
     }
