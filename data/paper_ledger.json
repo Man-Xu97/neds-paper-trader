@@ -1,5 +1,5 @@
 {
-  "cash_aud": "885.57",
+  "cash_aud": "884.57",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7140,6 +7140,23 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-28T08:51:27.495667+00:00",
       "start_time": "2026-12-28T09:15:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:f7ea02b2-e1f6-4d4e-9105-1641935edd16:6",
+      "race_id": "f7ea02b2-e1f6-4d4e-9105-1641935edd16",
+      "category": "horse",
+      "runner_id": "6",
+      "runner_name": "Water Into Wine",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.28",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T19:29:50.581593+00:00",
+      "start_time": "2026-12-28T19:35:00Z",
       "status": "OPEN",
       "settlement": null
     }
