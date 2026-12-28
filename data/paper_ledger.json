@@ -1,5 +1,5 @@
 {
-  "cash_aud": "888.41",
+  "cash_aud": "885.57",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7066,6 +7066,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-28T01:40:21.414520+00:00",
       "start_time": "2026-12-28T02:02:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-28T08:51:22.812484+00:00"
+      }
+    },
+    {
+      "key": "PLACE:greyhound:1ae4ac8a-9e6e-4703-8190-2cd4235fb5be:1",
+      "race_id": "1ae4ac8a-9e6e-4703-8190-2cd4235fb5be",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Kensington Girl",
+      "market": "PLACE",
+      "win_odds": "3.3",
+      "odds": "1.65",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495395+00:00",
+      "start_time": "2026-12-28T08:53:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:efe859f7-abf1-47a0-a5a1-acc21d86029c:4",
+      "race_id": "efe859f7-abf1-47a0-a5a1-acc21d86029c",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Zipping Herbert",
+      "market": "PLACE",
+      "win_odds": "2.15",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495527+00:00",
+      "start_time": "2026-12-28T08:56:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:f81dbb1f-6a5c-4894-9517-c1909b0c0e13:5",
+      "race_id": "f81dbb1f-6a5c-4894-9517-c1909b0c0e13",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Sweet Sinner",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495612+00:00",
+      "start_time": "2026-12-28T09:12:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:48008bb3-8b09-48f1-8b5a-65e005945614:4",
+      "race_id": "48008bb3-8b09-48f1-8b5a-65e005945614",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Aston Author",
+      "market": "PLACE",
+      "win_odds": "1.65",
+      "odds": "1.25",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495667+00:00",
+      "start_time": "2026-12-28T09:15:00Z",
       "status": "OPEN",
       "settlement": null
     }

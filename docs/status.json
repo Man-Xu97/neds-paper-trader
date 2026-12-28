@@ -1,361 +1,25 @@
 {
-  "updated_at": "2026-12-28T01:40:12.301117+00:00",
+  "updated_at": "2026-12-28T08:51:22.818081+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "888.41",
+  "bankroll_aud": "885.57",
   "stake_aud": 1,
-  "settled_bets": 193,
-  "profit_aud": "13.41",
-  "place_bets": 342,
+  "settled_bets": 194,
+  "profit_aud": "13.57",
+  "place_bets": 346,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 12372,
-  "new_races": 13,
+  "races_seen_total": 12446,
+  "new_races": 74,
   "observations": [
     {
-      "race_id": "175f2cf0-05a4-4662-90bd-f38be19356fa",
+      "race_id": "b453643b-61ef-4a42-bf13-daced7d702d0",
       "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 1,
-      "start_time": "2026-12-28T02:05:00Z"
-    },
-    {
-      "race_id": "fc2829c1-7c18-4656-a0da-d045c5d5ef75",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
-      "race_number": 3,
-      "start_time": "2026-12-28T02:13:00Z"
-    },
-    {
-      "race_id": "1b5e1f23-4484-48ea-9f62-54371ae1798c",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 1,
-      "start_time": "2026-12-28T02:30:00Z"
-    },
-    {
-      "race_id": "c2dd3819-d5cb-4eff-8991-8affb4db4e3d",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 2,
-      "start_time": "2026-12-28T02:40:00Z"
-    },
-    {
-      "race_id": "fc333f6d-66c9-4f00-ab0e-b4e32616410c",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 1,
-      "start_time": "2026-12-28T02:45:00Z"
-    },
-    {
-      "race_id": "8726caa5-e663-46b2-a398-1ada5da64aa9",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
-      "race_number": 4,
-      "start_time": "2026-12-28T02:50:00Z"
-    },
-    {
-      "race_id": "9aaba2cc-364e-4c22-b5b5-8e15ec567959",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 1,
-      "start_time": "2026-12-28T02:55:00Z"
-    },
-    {
-      "race_id": "5bf62a98-84b5-4aca-997c-6093af7c7fcd",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 2,
-      "start_time": "2026-12-28T03:05:00Z"
-    },
-    {
-      "race_id": "fcf63a64-8da5-49c2-abf4-3207d597fca1",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 3,
-      "start_time": "2026-12-28T03:15:00Z"
-    },
-    {
-      "race_id": "cda47ae7-6a1f-4f89-b0bf-5d0cc20699cd",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 2,
-      "start_time": "2026-12-28T03:20:00Z"
-    },
-    {
-      "race_id": "55ec39f4-06c7-4420-a8d9-363fc78490f3",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
-      "race_number": 5,
-      "start_time": "2026-12-28T03:24:00Z"
-    },
-    {
-      "race_id": "1929a421-7cde-4337-a52f-39d143ae1e3d",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 2,
-      "start_time": "2026-12-28T03:30:00Z"
-    },
-    {
-      "race_id": "caf9c28a-f395-4fca-87fd-64f0603d65b2",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 3,
-      "start_time": "2026-12-28T03:40:00Z"
-    },
-    {
-      "race_id": "9d9fd8d4-992a-456a-9542-1f1015f2db2e",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 4,
-      "start_time": "2026-12-28T03:50:00Z"
-    },
-    {
-      "race_id": "6d2b51dc-f08a-4c20-9809-15b3e5c2cb66",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 3,
-      "start_time": "2026-12-28T03:57:00Z"
-    },
-    {
-      "race_id": "06884774-e2d2-42d5-be81-ca3faa0a46da",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
+      "country": "JP",
+      "venue": "Oi",
       "race_number": 6,
-      "start_time": "2026-12-28T04:01:00Z"
-    },
-    {
-      "race_id": "2212162d-b00b-41ab-8676-dec36d8280d6",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 3,
-      "start_time": "2026-12-28T04:05:00Z"
-    },
-    {
-      "race_id": "f6e4a4d4-82b5-47cf-a173-2969daf7ad9e",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 4,
-      "start_time": "2026-12-28T04:15:00Z"
-    },
-    {
-      "race_id": "e3668adf-fe07-4eaf-b8d4-4e493e78761f",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 4,
-      "start_time": "2026-12-28T04:15:00Z"
-    },
-    {
-      "race_id": "d0d4c0e8-381c-41e3-aca6-0e289fe2ec3e",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 5,
-      "start_time": "2026-12-28T04:25:00Z"
-    },
-    {
-      "race_id": "d3007e4b-98f2-49ac-89c6-ac695c0c3af7",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
-      "race_number": 7,
-      "start_time": "2026-12-28T04:35:00Z"
-    },
-    {
-      "race_id": "ae323172-3cc0-4dbc-9916-34eeaa631aa6",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 4,
-      "start_time": "2026-12-28T04:35:00Z"
-    },
-    {
-      "race_id": "0aa553c6-a68b-4779-a446-eda1484d77c5",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 4,
-      "start_time": "2026-12-28T04:40:00Z"
-    },
-    {
-      "race_id": "b7d2f984-df94-4d4e-865d-6d6e05379c7d",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 5,
-      "start_time": "2026-12-28T04:50:00Z"
-    },
-    {
-      "race_id": "cfe72f71-6685-41a5-82ff-e5d3765aa015",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 6,
-      "start_time": "2026-12-28T05:00:00Z"
-    },
-    {
-      "race_id": "b3968f99-5046-4081-8825-d9e86146dba5",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 5,
-      "start_time": "2026-12-28T05:10:00Z"
-    },
-    {
-      "race_id": "1a21a78d-a735-46f5-89b0-c9c1746205e5",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Phar Lap R/way",
-      "race_number": 8,
-      "start_time": "2026-12-28T05:10:00Z"
-    },
-    {
-      "race_id": "8335e651-3950-4efb-9a28-4203d28ef769",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 5,
-      "start_time": "2026-12-28T05:20:00Z"
-    },
-    {
-      "race_id": "c8da714c-ba83-4fc2-a862-93a3bac8332b",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 6,
-      "start_time": "2026-12-28T05:30:00Z"
-    },
-    {
-      "race_id": "f381182f-470e-4b4e-8ceb-9f4288db8ecd",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 7,
-      "start_time": "2026-12-28T05:40:00Z"
-    },
-    {
-      "race_id": "eef1aeab-6376-4473-b36f-bd6c839f4f5c",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 6,
-      "start_time": "2026-12-28T05:45:00Z"
-    },
-    {
-      "race_id": "f4939d06-42d6-4466-8487-b9829060e320",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 1,
-      "start_time": "2026-12-28T05:53:00Z"
-    },
-    {
-      "race_id": "21943f34-19bc-4bee-9d7e-d6ab25c91708",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 6,
-      "start_time": "2026-12-28T06:00:00Z"
-    },
-    {
-      "race_id": "259faaf6-d18c-42e6-a417-bfe826488062",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 7,
-      "start_time": "2026-12-28T06:10:00Z"
-    },
-    {
-      "race_id": "3ac4bf41-83c3-445d-9dd4-aff1c1121f8d",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Stony Creek",
-      "race_number": 8,
-      "start_time": "2026-12-28T06:20:00Z"
-    },
-    {
-      "race_id": "99aef9ba-bd97-49bd-b64c-0ee1727e2f40",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Lismore",
-      "race_number": 7,
-      "start_time": "2026-12-28T06:25:00Z"
-    },
-    {
-      "race_id": "594d53e7-f25c-4248-9841-cd6bdb3083a1",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 2,
-      "start_time": "2026-12-28T06:33:00Z"
-    },
-    {
-      "race_id": "935801df-ef49-4166-88e9-18d4767a735c",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Naracoorte",
-      "race_number": 7,
-      "start_time": "2026-12-28T06:40:00Z"
-    },
-    {
-      "race_id": "b08902b1-3f55-436c-80f9-fcfb8778365e",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Sapphire Coast",
-      "race_number": 8,
-      "start_time": "2026-12-28T06:50:00Z"
-    },
-    {
-      "race_id": "7068e5ae-823f-469d-9d96-f4184c51046d",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 3,
-      "start_time": "2026-12-28T07:03:00Z"
-    },
-    {
-      "race_id": "b4da4033-27b7-4454-8b8f-2a2b9df07023",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 4,
-      "start_time": "2026-12-28T07:33:00Z"
-    },
-    {
-      "race_id": "3f08d64b-e917-41cb-ae0e-8fdc66ab5866",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 5,
-      "start_time": "2026-12-28T08:11:00Z"
-    },
-    {
-      "race_id": "52c9165e-1c3d-4498-93f9-73ef96a6ffcf",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Bunbury",
-      "race_number": 6,
-      "start_time": "2026-12-28T08:46:00Z"
+      "start_time": "2026-12-28T09:20:00Z"
     },
     {
       "race_id": "01e18405-ac21-4ad5-9ee6-47bd1acf1666",
@@ -366,12 +30,60 @@
       "start_time": "2026-12-28T09:21:00Z"
     },
     {
+      "race_id": "6f70ba7b-4ec2-442a-abb7-5941e8b5453a",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Oi",
+      "race_number": 7,
+      "start_time": "2026-12-28T09:55:00Z"
+    },
+    {
+      "race_id": "27f76829-a049-4544-a5a8-c8a5c3cc6800",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 1,
+      "start_time": "2026-12-28T10:26:00Z"
+    },
+    {
+      "race_id": "7e9a8a4e-ff8f-421c-a4c3-5314a5c8dcc3",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Oi",
+      "race_number": 8,
+      "start_time": "2026-12-28T10:30:00Z"
+    },
+    {
+      "race_id": "a7b63272-2ede-4239-babe-95eac2fd428d",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 2,
+      "start_time": "2026-12-28T11:00:00Z"
+    },
+    {
       "race_id": "de8e4fb8-0389-4f42-9e18-4e0b65ba46d6",
       "category": "horse",
       "country": "ZA",
       "venue": "Kenilworth",
       "race_number": 1,
       "start_time": "2026-12-28T11:07:00Z"
+    },
+    {
+      "race_id": "28ecfd61-fd1e-4868-9b44-36f5e12441c9",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Oi",
+      "race_number": 9,
+      "start_time": "2026-12-28T11:10:00Z"
+    },
+    {
+      "race_id": "776315f2-b1ff-423c-908c-d8a9e60ea797",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 3,
+      "start_time": "2026-12-28T11:35:00Z"
     },
     {
       "race_id": "55b09dd0-0457-4fdc-a1d3-0bad2cf0cb20",
@@ -412,6 +124,14 @@
       "venue": "Chepstow",
       "race_number": 1,
       "start_time": "2026-12-28T12:05:00Z"
+    },
+    {
+      "race_id": "703d478b-688c-492a-bcee-51c7ddb66713",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 4,
+      "start_time": "2026-12-28T12:10:00Z"
     },
     {
       "race_id": "e5784ca9-d630-4127-bf71-05ecbc57537b",
@@ -478,6 +198,14 @@
       "start_time": "2026-12-28T12:50:00Z"
     },
     {
+      "race_id": "02b28ebd-82dc-43d3-acaf-99fa0dc884a2",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 5,
+      "start_time": "2026-12-28T12:55:00Z"
+    },
+    {
       "race_id": "970f960c-91f9-4c1e-8d08-c23a2b257568",
       "category": "horse",
       "country": "GB",
@@ -524,6 +252,14 @@
       "venue": "Leopardstown",
       "race_number": 4,
       "start_time": "2026-12-28T13:25:00Z"
+    },
+    {
+      "race_id": "9010a7ac-6031-4de4-b517-dea49e94723a",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 6,
+      "start_time": "2026-12-28T13:30:00Z"
     },
     {
       "race_id": "22c4633f-f9a2-43e5-b26b-2e18a74b16c2",
@@ -582,6 +318,14 @@
       "start_time": "2026-12-28T14:00:00Z"
     },
     {
+      "race_id": "33733868-ac2f-4ee8-a53a-8f0cdbd77a7e",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 7,
+      "start_time": "2026-12-28T14:05:00Z"
+    },
+    {
       "race_id": "693a9ba0-a8ca-4c56-ac49-c42afd3473f3",
       "category": "horse",
       "country": "GB",
@@ -636,6 +380,14 @@
       "venue": "Leopardstown",
       "race_number": 6,
       "start_time": "2026-12-28T14:35:00Z"
+    },
+    {
+      "race_id": "1a823ea3-1d32-429c-9fc3-b7b7e559efdf",
+      "category": "horse",
+      "country": "FR",
+      "venue": "Pau",
+      "race_number": 8,
+      "start_time": "2026-12-28T14:40:00Z"
     },
     {
       "race_id": "7f351586-7534-479a-8b93-235f84fe7935",
@@ -774,12 +526,60 @@
       "start_time": "2026-12-28T17:30:00Z"
     },
     {
+      "race_id": "2139c978-f43f-4be1-ad97-5468d30610ca",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 9,
+      "start_time": "2026-12-28T18:00:00Z"
+    },
+    {
+      "race_id": "efd06c33-4859-45fc-bd0b-42b96a40ba16",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 1,
+      "start_time": "2026-12-28T23:00:00Z"
+    },
+    {
+      "race_id": "c4673d76-84a6-46d2-b379-6d5d1696a4f6",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 2,
+      "start_time": "2026-12-28T23:30:00Z"
+    },
+    {
       "race_id": "2d9e01a9-c756-41f5-a87f-c0963031ddb3",
       "category": "horse",
       "country": "NZ",
       "venue": "Taupo",
       "race_number": 1,
       "start_time": "2026-12-29T00:00:00Z"
+    },
+    {
+      "race_id": "81c06870-68ac-4a9e-9b67-588dbaeac2e3",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 3,
+      "start_time": "2026-12-29T00:00:00Z"
+    },
+    {
+      "race_id": "2f40bed7-0ba8-483b-9276-f2ac52427ffe",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 1,
+      "start_time": "2026-12-29T00:10:00Z"
+    },
+    {
+      "race_id": "b4dd9231-c34f-4081-b485-ffa20f9c775d",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 4,
+      "start_time": "2026-12-29T00:30:00Z"
     },
     {
       "race_id": "62c7b98b-ddbc-480a-b733-19bdbd9afe27",
@@ -790,6 +590,22 @@
       "start_time": "2026-12-29T00:34:00Z"
     },
     {
+      "race_id": "ce0ee5c4-abd8-4fb2-80e4-13c84f566082",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 2,
+      "start_time": "2026-12-29T00:40:00Z"
+    },
+    {
+      "race_id": "3afc0d03-c36f-405c-8267-86c7c0ffaf7f",
+      "category": "horse",
+      "country": "UNKNOWN",
+      "venue": "Yarra Valley",
+      "race_number": 5,
+      "start_time": "2026-12-29T01:00:00Z"
+    },
+    {
       "race_id": "0d8e8193-ac26-46f2-b0d8-d7a8a2b05cad",
       "category": "horse",
       "country": "NZ",
@@ -798,444 +614,332 @@
       "start_time": "2026-12-29T01:08:00Z"
     },
     {
-      "race_id": "0ec77ca8-7843-4264-b535-7739f521fc70",
-      "category": "greyhound",
+      "race_id": "122c034e-b236-4c88-9dfc-6904b55f7a54",
+      "category": "horse",
       "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 9,
-      "start_time": "2026-12-28T01:47:00Z"
-    },
-    {
-      "race_id": "f1f8257f-41f0-497d-b692-a6d430c93f7a",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 10,
-      "start_time": "2026-12-28T02:02:00Z"
-    },
-    {
-      "race_id": "92204e60-ab90-4dba-8b5e-c1a050c9c884",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 11,
-      "start_time": "2026-12-28T02:20:00Z"
-    },
-    {
-      "race_id": "5230caa8-d634-421b-8846-09c92405fb8b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 12,
-      "start_time": "2026-12-28T02:37:00Z"
-    },
-    {
-      "race_id": "f2155513-fa6a-4f47-8ee3-d993b1d3fee3",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 13,
-      "start_time": "2026-12-28T03:02:00Z"
-    },
-    {
-      "race_id": "3b5a968a-59c7-4856-aba8-5232be28e012",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Shepparton",
-      "race_number": 14,
-      "start_time": "2026-12-28T03:27:00Z"
-    },
-    {
-      "race_id": "e31c2efc-4eba-4e17-b79a-ddc45eafed2b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 1,
-      "start_time": "2026-12-28T03:37:00Z"
-    },
-    {
-      "race_id": "e5e6fc42-1cec-410e-b45b-83e4b01e2648",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 2,
-      "start_time": "2026-12-28T03:54:00Z"
-    },
-    {
-      "race_id": "98ea8655-2e6d-42ca-ba58-5a5300c79eba",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
+      "venue": "Corowa",
       "race_number": 3,
-      "start_time": "2026-12-28T04:12:00Z"
+      "start_time": "2026-12-29T01:10:00Z"
     },
     {
-      "race_id": "02104ada-5014-4c9d-a25d-259070a7552e",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 4,
-      "start_time": "2026-12-28T04:29:00Z"
-    },
-    {
-      "race_id": "41aae331-d552-4dda-800c-1445d4f95946",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 1,
-      "start_time": "2026-12-28T04:32:00Z"
-    },
-    {
-      "race_id": "7bb92eff-8c3f-4977-967a-73cc3ad54f27",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 5,
-      "start_time": "2026-12-28T04:47:00Z"
-    },
-    {
-      "race_id": "a7a2713f-c60c-407d-9eec-0b5bc67d3c30",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 2,
-      "start_time": "2026-12-28T04:57:00Z"
-    },
-    {
-      "race_id": "978b8763-8c9d-458a-b0f7-4b7eeb73c5d0",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
+      "race_id": "709275fe-8140-4100-8474-c3c76ec9a5b7",
+      "category": "horse",
+      "country": "UNKNOWN",
+      "venue": "Yarra Valley",
       "race_number": 6,
-      "start_time": "2026-12-28T05:06:00Z"
+      "start_time": "2026-12-29T01:30:00Z"
     },
     {
-      "race_id": "b6b8b989-ecdd-461a-9f23-2cf235d6f54e",
-      "category": "greyhound",
+      "race_id": "2c49a632-f925-4800-a4d2-1f1d1fbbfc03",
+      "category": "horse",
       "country": "AU",
-      "venue": "Grafton",
-      "race_number": 3,
-      "start_time": "2026-12-28T05:17:00Z"
-    },
-    {
-      "race_id": "b13c2ca0-e503-40cc-ad2b-d6d86b2321a6",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 7,
-      "start_time": "2026-12-28T05:27:00Z"
-    },
-    {
-      "race_id": "a4568912-4113-42ea-8285-1442cba09602",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
+      "venue": "Corowa",
       "race_number": 4,
-      "start_time": "2026-12-28T05:37:00Z"
+      "start_time": "2026-12-29T01:40:00Z"
     },
     {
-      "race_id": "5a8b7c51-57ad-476c-8cf2-431698c4240c",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 8,
-      "start_time": "2026-12-28T05:43:00Z"
+      "race_id": "e238dc8f-f0f7-4868-b83d-a0201e6c7cf7",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Taupo",
+      "race_number": 4,
+      "start_time": "2026-12-29T01:43:00Z"
     },
     {
-      "race_id": "8751666d-785a-46d1-a7bc-7867fc6c2726",
-      "category": "greyhound",
+      "race_id": "623a85d7-3213-4fac-aecd-326b246b714c",
+      "category": "horse",
+      "country": "UNKNOWN",
+      "venue": "Yarra Valley",
+      "race_number": 7,
+      "start_time": "2026-12-29T02:00:00Z"
+    },
+    {
+      "race_id": "3bf2a379-b726-4da9-a8c1-6e58e529fd3f",
+      "category": "horse",
       "country": "AU",
-      "venue": "Grafton",
+      "venue": "Corowa",
       "race_number": 5,
-      "start_time": "2026-12-28T05:57:00Z"
+      "start_time": "2026-12-29T02:10:00Z"
     },
     {
-      "race_id": "2d3682eb-90df-48e9-a9f5-63a7e2c280c3",
-      "category": "greyhound",
+      "race_id": "7cdfb085-854a-4c15-a368-8d10be2fa6ad",
+      "category": "horse",
       "country": "AU",
-      "venue": "Warrnambool",
+      "venue": "Gosford",
       "race_number": 1,
-      "start_time": "2026-12-28T06:02:00Z"
+      "start_time": "2026-12-29T02:10:00Z"
     },
     {
-      "race_id": "acecc511-1a01-4ced-ba08-54c7b511b7be",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 9,
-      "start_time": "2026-12-28T06:07:00Z"
+      "race_id": "6d6df0e5-0848-48f4-9b68-0f0da00863b1",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Taupo",
+      "race_number": 5,
+      "start_time": "2026-12-29T02:24:00Z"
     },
     {
-      "race_id": "03a20d75-b0f2-432e-ab7f-eb676051b15e",
-      "category": "greyhound",
+      "race_id": "a2a30554-36de-41fb-928b-fc5b93aeac0a",
+      "category": "horse",
+      "country": "UNKNOWN",
+      "venue": "Yarra Valley",
+      "race_number": 8,
+      "start_time": "2026-12-29T02:30:00Z"
+    },
+    {
+      "race_id": "58d78fe0-15ff-45b3-a197-5b1eef3cc300",
+      "category": "horse",
       "country": "AU",
-      "venue": "Grafton",
+      "venue": "Yarra Valley",
+      "race_number": 1,
+      "start_time": "2026-12-29T02:30:00Z"
+    },
+    {
+      "race_id": "8a060f8a-879d-4c25-8db4-c6bd04bcd2bf",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
       "race_number": 6,
-      "start_time": "2026-12-28T06:17:00Z"
+      "start_time": "2026-12-29T02:40:00Z"
     },
     {
-      "race_id": "7264dcb7-e615-4f71-b7e7-53bf2c3defb1",
-      "category": "greyhound",
+      "race_id": "859a96e9-342e-47ef-9004-5c3f3b7b4ba1",
+      "category": "horse",
       "country": "AU",
-      "venue": "Warrnambool",
+      "venue": "Gosford",
       "race_number": 2,
-      "start_time": "2026-12-28T06:20:00Z"
+      "start_time": "2026-12-29T02:50:00Z"
     },
     {
-      "race_id": "ef49ad91-799a-483e-9378-c73cc1922b86",
-      "category": "greyhound",
+      "race_id": "9650e881-9e0e-4df4-b592-b2ef1d138c8b",
+      "category": "horse",
       "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 10,
-      "start_time": "2026-12-28T06:23:00Z"
-    },
-    {
-      "race_id": "d38ee817-f12c-44ef-9252-76dba466bb04",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 7,
-      "start_time": "2026-12-28T06:37:00Z"
-    },
-    {
-      "race_id": "ecd27bdf-4b59-4a30-a2b0-f3af4b40c923",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 3,
-      "start_time": "2026-12-28T06:41:00Z"
-    },
-    {
-      "race_id": "c5d617f5-56c4-44f5-8b17-8cdd22fd40ac",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 11,
-      "start_time": "2026-12-28T06:47:00Z"
-    },
-    {
-      "race_id": "12904488-0fb3-49ab-b0f6-41b4f2b2255c",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 8,
-      "start_time": "2026-12-28T06:57:00Z"
-    },
-    {
-      "race_id": "100d2b05-e6a8-466f-8c47-f6847b0ce7ed",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 4,
-      "start_time": "2026-12-28T07:00:00Z"
-    },
-    {
-      "race_id": "e877b816-7b98-4666-85ff-423a4bc3a817",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat",
-      "race_number": 12,
-      "start_time": "2026-12-28T07:07:00Z"
-    },
-    {
-      "race_id": "48f58c6e-421d-4132-ac19-5e32c6b8dd3a",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 9,
-      "start_time": "2026-12-28T07:15:00Z"
-    },
-    {
-      "race_id": "eae3c465-c9af-4ef0-9533-e5bd588ece31",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Dubbo",
+      "venue": "Bowraville",
       "race_number": 1,
-      "start_time": "2026-12-28T07:19:00Z"
+      "start_time": "2026-12-29T02:57:00Z"
     },
     {
-      "race_id": "bbf86537-4b2c-496d-8751-01de579bca62",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 5,
-      "start_time": "2026-12-28T07:22:00Z"
-    },
-    {
-      "race_id": "626ed348-d71f-4c4b-8790-fd48dabc90c2",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Ballarat Extra",
-      "race_number": 1,
-      "start_time": "2026-12-28T07:26:00Z"
-    },
-    {
-      "race_id": "7bbd4505-bfa6-4d6e-838b-ccbbb2cf56e4",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 10,
-      "start_time": "2026-12-28T07:30:00Z"
-    },
-    {
-      "race_id": "dee9a202-2b17-4334-8f57-368a4ddc4e02",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Dubbo",
-      "race_number": 2,
-      "start_time": "2026-12-28T07:37:00Z"
-    },
-    {
-      "race_id": "bae9942b-0c32-4c3e-99a1-6464abefbec2",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
+      "race_id": "7b4a3c61-12dc-4e78-a029-34406b8b5c18",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Taupo",
       "race_number": 6,
-      "start_time": "2026-12-28T07:40:00Z"
+      "start_time": "2026-12-29T02:58:00Z"
     },
     {
-      "race_id": "0129730a-3f74-4355-9182-7e3737ef6e3a",
-      "category": "greyhound",
+      "race_id": "61d8e988-6e61-4580-bd49-59cdb58dec4e",
+      "category": "horse",
       "country": "AU",
-      "venue": "Ballarat Extra",
+      "venue": "Yarra Valley",
       "race_number": 2,
-      "start_time": "2026-12-28T07:43:00Z"
+      "start_time": "2026-12-29T03:00:00Z"
     },
     {
-      "race_id": "a6482803-50e2-4a67-8722-7d2d37449960",
-      "category": "greyhound",
+      "race_id": "0d6ea37d-d41f-417f-ab05-fececc234aca",
+      "category": "horse",
       "country": "AU",
-      "venue": "Maitland",
-      "race_number": 1,
-      "start_time": "2026-12-28T07:46:00Z"
-    },
-    {
-      "race_id": "b1509a9a-f31c-4ebe-8280-92f1f0e8e310",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 11,
-      "start_time": "2026-12-28T07:53:00Z"
-    },
-    {
-      "race_id": "6c5aa2fe-75a7-4635-b483-db58c32066fc",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Sandown Park",
-      "race_number": 1,
-      "start_time": "2026-12-28T07:56:00Z"
-    },
-    {
-      "race_id": "b8b2eecb-b394-4c9c-951e-80e25c248869",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
+      "venue": "Corowa",
       "race_number": 7,
-      "start_time": "2026-12-28T07:59:00Z"
+      "start_time": "2026-12-29T03:10:00Z"
     },
     {
-      "race_id": "15fe0426-9593-4e07-b831-87bbfe735c60",
-      "category": "greyhound",
+      "race_id": "ce4af665-71fc-4924-90a3-f0fc5ae53be1",
+      "category": "horse",
       "country": "AU",
-      "venue": "Dubbo",
-      "race_number": 3,
-      "start_time": "2026-12-28T08:02:00Z"
-    },
-    {
-      "race_id": "9aee64b9-c4ee-4dfd-8255-8c8ae993f9da",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q Straight",
+      "venue": "Corowa",
       "race_number": 1,
-      "start_time": "2026-12-28T08:05:00Z"
+      "start_time": "2026-12-29T03:10:00Z"
     },
     {
-      "race_id": "3b5d58c1-b025-4128-89cd-de160724f79d",
-      "category": "greyhound",
+      "race_id": "b93fe060-fd5b-4b11-ba11-bff9666e3c8c",
+      "category": "horse",
       "country": "AU",
-      "venue": "Maitland",
+      "venue": "Gosford",
+      "race_number": 3,
+      "start_time": "2026-12-29T03:25:00Z"
+    },
+    {
+      "race_id": "6ec5e15d-7dcc-4844-be40-07ac874b3bd1",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 3,
+      "start_time": "2026-12-29T03:30:00Z"
+    },
+    {
+      "race_id": "7be30391-edb3-4e46-9122-3d7f1759df4e",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Bowraville",
       "race_number": 2,
-      "start_time": "2026-12-28T08:08:00Z"
+      "start_time": "2026-12-29T03:34:00Z"
     },
     {
-      "race_id": "6091af8c-c047-45b0-bbff-6b3c1ecf447d",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 8,
-      "start_time": "2026-12-28T08:15:00Z"
+      "race_id": "c3add742-0827-47e0-bef6-fc9a075b61e8",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Taupo",
+      "race_number": 7,
+      "start_time": "2026-12-29T03:38:00Z"
     },
     {
-      "race_id": "2141ef0a-294d-432c-96f2-3a4dc1a646e5",
-      "category": "greyhound",
+      "race_id": "95b839ea-06c7-412e-9e71-867ad6545442",
+      "category": "horse",
       "country": "AU",
-      "venue": "Sandown Park",
+      "venue": "Corowa",
       "race_number": 2,
-      "start_time": "2026-12-28T08:18:00Z"
+      "start_time": "2026-12-29T03:45:00Z"
     },
     {
-      "race_id": "4d1e0176-31e1-444e-a032-0cac5ea1caaa",
-      "category": "greyhound",
+      "race_id": "9b85c4e2-879a-4502-9572-279792eeef7e",
+      "category": "horse",
       "country": "AU",
-      "venue": "Dubbo",
+      "venue": "Yarra Valley",
       "race_number": 4,
-      "start_time": "2026-12-28T08:21:00Z"
+      "start_time": "2026-12-29T04:00:00Z"
     },
     {
-      "race_id": "a713ca11-58c9-4ed4-a3a8-2b723f14d9f2",
-      "category": "greyhound",
+      "race_id": "0d0bb6ef-f30b-403a-81af-391ae86b397f",
+      "category": "horse",
       "country": "AU",
-      "venue": "Q Straight",
-      "race_number": 2,
-      "start_time": "2026-12-28T08:28:00Z"
+      "venue": "Gosford",
+      "race_number": 4,
+      "start_time": "2026-12-29T04:05:00Z"
     },
     {
-      "race_id": "cc292fb7-76a2-46c7-a633-3312a5862317",
-      "category": "greyhound",
+      "race_id": "959ecbd1-55cb-4ffd-8fea-b460d4f8fdb9",
+      "category": "horse",
       "country": "AU",
-      "venue": "Launceston",
-      "race_number": 1,
-      "start_time": "2026-12-28T08:31:00Z"
-    },
-    {
-      "race_id": "95ae288f-7f85-4f18-8a6a-ff8fc51d7067",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Maitland",
+      "venue": "Bowraville",
       "race_number": 3,
-      "start_time": "2026-12-28T08:34:00Z"
+      "start_time": "2026-12-29T04:12:00Z"
     },
     {
-      "race_id": "325602c5-ed13-4111-999d-88a40b0aa558",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 9,
-      "start_time": "2026-12-28T08:37:00Z"
+      "race_id": "4547db1c-52ac-4801-8a0f-7d65077f1d6b",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Taupo",
+      "race_number": 8,
+      "start_time": "2026-12-29T04:15:00Z"
     },
     {
-      "race_id": "cb242b42-bc87-4540-95eb-822416acd125",
-      "category": "greyhound",
+      "race_id": "46d74969-cb11-44f0-99ff-2db3bf53d98f",
+      "category": "horse",
       "country": "AU",
-      "venue": "Sandown Park",
+      "venue": "Corowa",
       "race_number": 3,
-      "start_time": "2026-12-28T08:40:00Z"
+      "start_time": "2026-12-29T04:25:00Z"
     },
     {
-      "race_id": "a292b3ba-5e64-4ea5-971f-64ba279878c4",
-      "category": "greyhound",
+      "race_id": "81296b1b-01c3-45b7-b151-c9c4cc5db019",
+      "category": "horse",
       "country": "AU",
-      "venue": "Dubbo",
+      "venue": "Yarra Valley",
       "race_number": 5,
-      "start_time": "2026-12-28T08:43:00Z"
+      "start_time": "2026-12-29T04:30:00Z"
     },
     {
-      "race_id": "a1b28976-6d2d-4a14-ae50-a778ec41e1f7",
-      "category": "greyhound",
+      "race_id": "48bb090b-9690-4bda-8cc5-7f9334ff6fe9",
+      "category": "horse",
       "country": "AU",
-      "venue": "Q Straight",
-      "race_number": 3,
-      "start_time": "2026-12-28T08:50:00Z"
+      "venue": "Gosford",
+      "race_number": 5,
+      "start_time": "2026-12-29T04:40:00Z"
+    },
+    {
+      "race_id": "5b75aaec-7c7f-4b0d-98da-9f8227db3f50",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Bowraville",
+      "race_number": 4,
+      "start_time": "2026-12-29T04:47:00Z"
+    },
+    {
+      "race_id": "2e884a47-fe46-4187-b4e7-32f58335d69d",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 6,
+      "start_time": "2026-12-29T05:00:00Z"
+    },
+    {
+      "race_id": "8266f6bd-8643-4e81-a978-c332c26eb72a",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 4,
+      "start_time": "2026-12-29T05:05:00Z"
+    },
+    {
+      "race_id": "b6054c01-c870-4b18-9c16-17f0c1fc0a17",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gosford",
+      "race_number": 6,
+      "start_time": "2026-12-29T05:20:00Z"
+    },
+    {
+      "race_id": "5515ff24-2bb1-42c7-8992-2c9155d857c2",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Bowraville",
+      "race_number": 5,
+      "start_time": "2026-12-29T05:27:00Z"
+    },
+    {
+      "race_id": "144df979-cc79-40e3-bb42-1915162bdad5",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 7,
+      "start_time": "2026-12-29T05:30:00Z"
+    },
+    {
+      "race_id": "19b5a184-026a-4586-b4a8-f7c69c3d86b6",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 5,
+      "start_time": "2026-12-29T05:40:00Z"
+    },
+    {
+      "race_id": "dca8d2c8-1c2b-4109-93ae-36c2320b1397",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gosford",
+      "race_number": 7,
+      "start_time": "2026-12-29T05:55:00Z"
+    },
+    {
+      "race_id": "9e92c821-9720-47d8-872c-926a3a81a277",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Yarra Valley",
+      "race_number": 8,
+      "start_time": "2026-12-29T06:00:00Z"
+    },
+    {
+      "race_id": "07aff292-0c5f-4a5a-bcb5-4253af9ad2f7",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 6,
+      "start_time": "2026-12-29T06:15:00Z"
+    },
+    {
+      "race_id": "5a266053-64c5-41c2-b397-a03e61f81424",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gosford",
+      "race_number": 8,
+      "start_time": "2026-12-29T06:30:00Z"
+    },
+    {
+      "race_id": "937c73b8-40ee-4d3f-b1af-7bc047cde218",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Corowa",
+      "race_number": 7,
+      "start_time": "2026-12-29T06:50:00Z"
     },
     {
       "race_id": "1ae4ac8a-9e6e-4703-8190-2cd4235fb5be",
@@ -1243,14 +947,6 @@
       "country": "AU",
       "venue": "Warrnambool",
       "race_number": 10,
-      "start_time": "2026-12-28T08:52:00Z"
-    },
-    {
-      "race_id": "991c63c0-87f5-4f7a-ace5-139b058c0d7a",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Launceston",
-      "race_number": 2,
       "start_time": "2026-12-28T08:53:00Z"
     },
     {
@@ -1299,14 +995,6 @@
       "country": "AU",
       "venue": "Warrnambool",
       "race_number": 11,
-      "start_time": "2026-12-28T09:13:00Z"
-    },
-    {
-      "race_id": "b5ccd9da-962e-4d7a-a47a-a2dc93560f98",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Launceston",
-      "race_number": 3,
       "start_time": "2026-12-28T09:15:00Z"
     },
     {
@@ -1342,14 +1030,6 @@
       "start_time": "2026-12-28T09:31:00Z"
     },
     {
-      "race_id": "c6904bfe-484f-4c1c-8c8c-3b55b32cd508",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Warrnambool",
-      "race_number": 12,
-      "start_time": "2026-12-28T09:35:00Z"
-    },
-    {
       "race_id": "9ba8f25b-c9c2-4506-aa3a-adabbac6884a",
       "category": "greyhound",
       "country": "AU",
@@ -1358,11 +1038,11 @@
       "start_time": "2026-12-28T09:38:00Z"
     },
     {
-      "race_id": "556e0f64-d2e7-4482-a024-15a9f15574bd",
+      "race_id": "c6904bfe-484f-4c1c-8c8c-3b55b32cd508",
       "category": "greyhound",
       "country": "AU",
-      "venue": "Launceston",
-      "race_number": 4,
+      "venue": "Warrnambool",
+      "race_number": 12,
       "start_time": "2026-12-28T09:41:00Z"
     },
     {
@@ -1406,20 +1086,12 @@
       "start_time": "2026-12-28T09:56:00Z"
     },
     {
-      "race_id": "5165ca12-42e1-4c50-9d71-dd18181b867a",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Launceston",
-      "race_number": 5,
-      "start_time": "2026-12-28T09:59:00Z"
-    },
-    {
       "race_id": "3f2be0d8-4020-493c-9e93-73c8af681ca8",
       "category": "greyhound",
       "country": "AU",
       "venue": "Warrnambool Extra",
       "race_number": 1,
-      "start_time": "2026-12-28T10:00:00Z"
+      "start_time": "2026-12-28T09:59:00Z"
     },
     {
       "race_id": "63e90ecc-daec-440c-933b-95d33c76da76",
@@ -1462,14 +1134,6 @@
       "start_time": "2026-12-28T10:18:00Z"
     },
     {
-      "race_id": "5584a7f7-181c-4785-9f67-621eacfa805b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Launceston",
-      "race_number": 6,
-      "start_time": "2026-12-28T10:21:00Z"
-    },
-    {
       "race_id": "5c4e46bb-7ce5-4017-a2b0-45398e04bfb9",
       "category": "greyhound",
       "country": "AU",
@@ -1508,14 +1172,6 @@
       "venue": "Angle Park",
       "race_number": 6,
       "start_time": "2026-12-28T10:43:00Z"
-    },
-    {
-      "race_id": "26a5e276-021f-4bef-98b4-acbd0d3dadbc",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Launceston",
-      "race_number": 7,
-      "start_time": "2026-12-28T10:46:00Z"
     },
     {
       "race_id": "9aff6e7e-e251-4b0a-968b-f953a117b6e5",
@@ -1628,23 +1284,133 @@
       "venue": "Q Straight Extra",
       "race_number": 2,
       "start_time": "2026-12-28T12:23:00Z"
+    },
+    {
+      "race_id": "cb03e80b-3e39-45b9-9bac-da0109b6505f",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Dunstall Park",
+      "race_number": 10,
+      "start_time": "2026-12-28T13:33:00Z"
+    },
+    {
+      "race_id": "4501b397-d3f9-420a-9a3b-63a40b316f4f",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Dunstall Park",
+      "race_number": 11,
+      "start_time": "2026-12-28T13:51:00Z"
+    },
+    {
+      "race_id": "47657d8a-a173-4d5b-9a25-49840462f1c4",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Dunstall Park",
+      "race_number": 12,
+      "start_time": "2026-12-28T14:07:00Z"
+    },
+    {
+      "race_id": "89ba6a04-46e2-4ece-b339-cb35e174e13b",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 1,
+      "start_time": "2026-12-28T21:36:00Z"
+    },
+    {
+      "race_id": "7d9dfdc7-11b1-48e2-8e50-3cbd1eebba6b",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 2,
+      "start_time": "2026-12-28T21:53:00Z"
+    },
+    {
+      "race_id": "8e10f060-62cd-49ad-8300-a7bce19f9cc4",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 3,
+      "start_time": "2026-12-28T22:10:00Z"
+    },
+    {
+      "race_id": "92644dae-ffe2-481d-ac0e-769d3f3b2122",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 5,
+      "start_time": "2026-12-28T22:47:00Z"
+    },
+    {
+      "race_id": "51c1390e-18a9-4acf-96a3-e445c2b901b7",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 6,
+      "start_time": "2026-12-28T23:05:00Z"
+    },
+    {
+      "race_id": "b9753668-9d5f-4953-9757-14194e660e48",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 7,
+      "start_time": "2026-12-28T23:20:00Z"
+    },
+    {
+      "race_id": "442661b2-2606-4f22-888f-c0c6fbf808db",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 8,
+      "start_time": "2026-12-28T23:35:00Z"
+    },
+    {
+      "race_id": "df853308-2159-4ea3-8bb7-d6bb633e6815",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 9,
+      "start_time": "2026-12-28T23:50:00Z"
+    },
+    {
+      "race_id": "ca27db01-ff1d-4f35-bba7-754e9c870a73",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 10,
+      "start_time": "2026-12-29T00:07:00Z"
+    },
+    {
+      "race_id": "4c764646-ebc8-4b56-ae45-35d604b504d8",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Geelong",
+      "race_number": 11,
+      "start_time": "2026-12-29T00:22:00Z"
     }
   ],
   "errors": [],
-  "credits_remaining": "682",
+  "credits_remaining": "672",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
       "country": "AU",
       "category": "horse",
-      "races": 38,
+      "races": 40,
+      "status": "queried"
+    },
+    {
+      "country": "FR",
+      "category": "horse",
+      "races": 8,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 28,
+      "races": 29,
       "status": "queried"
     },
     {
@@ -1654,9 +1420,21 @@
       "status": "queried"
     },
     {
+      "country": "JP",
+      "category": "horse",
+      "races": 4,
+      "status": "queried"
+    },
+    {
       "country": "NZ",
       "category": "horse",
-      "races": 9,
+      "races": 8,
+      "status": "queried"
+    },
+    {
+      "country": "UNKNOWN",
+      "category": "horse",
+      "races": 4,
       "status": "queried"
     },
     {
@@ -1668,18 +1446,24 @@
     {
       "country": "AU",
       "category": "greyhound",
-      "races": 104,
+      "races": 53,
+      "status": "queried"
+    },
+    {
+      "country": "GB",
+      "category": "greyhound",
+      "races": 3,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 202,
-    "valid_place_candidates": 2,
+    "races_checked": 172,
+    "valid_place_candidates": 4,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 2,
-  "new_settlements": 0,
+  "verified_place_candidates": 4,
+  "new_settlements": 1,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -2300,15 +2084,30 @@
     {
       "key": "PLACE:greyhound:0ec77ca8-7843-4264-b535-7739f521fc70:6",
       "runner_name": "Special Envoy",
+      "reason": "赛果字段或参赛者身份无法安全匹配"
+    },
+    {
+      "key": "PLACE:greyhound:1ae4ac8a-9e6e-4703-8190-2cd4235fb5be:1",
+      "runner_name": "Kensington Girl",
       "reason": "赛果接口未返回该赛事"
     },
     {
-      "key": "PLACE:greyhound:f1f8257f-41f0-497d-b692-a6d430c93f7a:1",
-      "runner_name": "Prancing Pat",
+      "key": "PLACE:greyhound:efe859f7-abf1-47a0-a5a1-acc21d86029c:4",
+      "runner_name": "Zipping Herbert",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:greyhound:f81dbb1f-6a5c-4894-9517-c1909b0c0e13:5",
+      "runner_name": "Sweet Sinner",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:greyhound:48008bb3-8b09-48f1-8b5a-65e005945614:4",
+      "runner_name": "Aston Author",
       "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-28T01:40:21.415007+00:00",
+  "settlement_checked_at": "2026-12-28T08:51:27.495994+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -2347,9 +2146,9 @@
     {
       "category": "greyhound",
       "band": "1.50–1.79",
-      "bets": 28,
+      "bets": 29,
       "settled": 11,
-      "open": 14,
+      "open": 15,
       "wins": 7,
       "hit_rate_pct": 63.64,
       "profit_aud": "-0.25",
@@ -2378,85 +2177,11 @@
       "roi_pct": null
     }
   ],
-  "wins": 162,
+  "wins": 163,
   "losses": 31,
-  "paper_bets_open": 125,
-  "new_paper_bets": 2,
+  "paper_bets_open": 128,
+  "new_paper_bets": 4,
   "recent_paper_bets": [
-    {
-      "key": "PLACE:greyhound:9b265c91-dcad-48f8-9573-502321ddd548:3",
-      "race_id": "9b265c91-dcad-48f8-9573-502321ddd548",
-      "category": "greyhound",
-      "runner_id": "3",
-      "runner_name": "Good Different",
-      "market": "PLACE",
-      "win_odds": "2.6",
-      "odds": "1.26",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-26T11:27:36.662895+00:00",
-      "start_time": "2026-12-26T11:39:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
-    {
-      "key": "PLACE:greyhound:0d1be6a8-df64-42f0-9fcf-8a86f7639440:4",
-      "race_id": "0d1be6a8-df64-42f0-9fcf-8a86f7639440",
-      "category": "greyhound",
-      "runner_id": "4",
-      "runner_name": "Yuki",
-      "market": "PLACE",
-      "win_odds": "1.4",
-      "odds": "1.1",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-26T11:27:36.662937+00:00",
-      "start_time": "2026-12-26T11:47:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
-    {
-      "key": "PLACE:horse:7ccf0a3e-2b99-49ab-8ae5-b836a3c2a094:6",
-      "race_id": "7ccf0a3e-2b99-49ab-8ae5-b836a3c2a094",
-      "category": "horse",
-      "runner_id": "6",
-      "runner_name": "Woodline",
-      "market": "PLACE",
-      "win_odds": "2.2",
-      "odds": "1.4",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-26T16:56:57.904413+00:00",
-      "start_time": "2026-12-26T17:00:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
-    {
-      "key": "PLACE:horse:7b66a1fc-fd1d-4f60-af9b-4fe20390de94:6",
-      "race_id": "7b66a1fc-fd1d-4f60-af9b-4fe20390de94",
-      "category": "horse",
-      "runner_id": "6",
-      "runner_name": "Odenkirk",
-      "market": "PLACE",
-      "win_odds": "1.8",
-      "odds": "1.26",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-26T16:56:57.904525+00:00",
-      "start_time": "2026-12-26T17:10:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 2,
-        "payout_aud": "1.26",
-        "profit_aud": "0.26",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-26T20:38:19.227409+00:00"
-      }
-    },
     {
       "key": "PLACE:horse:76f0c819-9d8a-4405-afcf-86ceb643fe8f:6",
       "race_id": "76f0c819-9d8a-4405-afcf-86ceb643fe8f",
@@ -2677,6 +2402,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-28T01:40:21.414520+00:00",
       "start_time": "2026-12-28T02:02:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-28T08:51:22.812484+00:00"
+      }
+    },
+    {
+      "key": "PLACE:greyhound:1ae4ac8a-9e6e-4703-8190-2cd4235fb5be:1",
+      "race_id": "1ae4ac8a-9e6e-4703-8190-2cd4235fb5be",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Kensington Girl",
+      "market": "PLACE",
+      "win_odds": "3.3",
+      "odds": "1.65",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495395+00:00",
+      "start_time": "2026-12-28T08:53:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:efe859f7-abf1-47a0-a5a1-acc21d86029c:4",
+      "race_id": "efe859f7-abf1-47a0-a5a1-acc21d86029c",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Zipping Herbert",
+      "market": "PLACE",
+      "win_odds": "2.15",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495527+00:00",
+      "start_time": "2026-12-28T08:56:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:f81dbb1f-6a5c-4894-9517-c1909b0c0e13:5",
+      "race_id": "f81dbb1f-6a5c-4894-9517-c1909b0c0e13",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Sweet Sinner",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495612+00:00",
+      "start_time": "2026-12-28T09:12:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:48008bb3-8b09-48f1-8b5a-65e005945614:4",
+      "race_id": "48008bb3-8b09-48f1-8b5a-65e005945614",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Aston Author",
+      "market": "PLACE",
+      "win_odds": "1.65",
+      "odds": "1.25",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T08:51:27.495667+00:00",
+      "start_time": "2026-12-28T09:15:00Z",
       "status": "OPEN",
       "settlement": null
     }
