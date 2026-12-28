@@ -1,5 +1,5 @@
 {
-  "cash_aud": "890.41",
+  "cash_aud": "888.41",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7032,6 +7032,40 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-27T21:36:35.336761+00:00",
       "start_time": "2026-12-27T21:40:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:0ec77ca8-7843-4264-b535-7739f521fc70:6",
+      "race_id": "0ec77ca8-7843-4264-b535-7739f521fc70",
+      "category": "greyhound",
+      "runner_id": "6",
+      "runner_name": "Special Envoy",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.35",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T01:40:21.414373+00:00",
+      "start_time": "2026-12-28T01:47:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:f1f8257f-41f0-497d-b692-a6d430c93f7a:1",
+      "race_id": "f1f8257f-41f0-497d-b692-a6d430c93f7a",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Prancing Pat",
+      "market": "PLACE",
+      "win_odds": "1.95",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-28T01:40:21.414520+00:00",
+      "start_time": "2026-12-28T02:02:00Z",
       "status": "OPEN",
       "settlement": null
     }
