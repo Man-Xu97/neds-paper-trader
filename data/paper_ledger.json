@@ -1,5 +1,5 @@
 {
-  "cash_aud": "884.57",
+  "cash_aud": "880.57",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7157,6 +7157,80 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-28T19:29:50.581593+00:00",
       "start_time": "2026-12-28T19:35:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-29T02:34:18.380281+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:b1e5230a-c308-4352-96a4-9f5f887713ac:8",
+      "race_id": "b1e5230a-c308-4352-96a4-9f5f887713ac",
+      "category": "horse",
+      "runner_id": "8",
+      "runner_name": "Stronghold",
+      "market": "PLACE",
+      "win_odds": "2.3",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T02:34:21.403254+00:00",
+      "start_time": "2026-12-29T02:55:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:7b4a3c61-12dc-4e78-a029-34406b8b5c18:7",
+      "race_id": "7b4a3c61-12dc-4e78-a029-34406b8b5c18",
+      "category": "horse",
+      "runner_id": "7",
+      "runner_name": "Teremana Express",
+      "market": "PLACE",
+      "win_odds": "3.7",
+      "odds": "1.55",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T02:34:21.403423+00:00",
+      "start_time": "2026-12-29T02:59:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:9650e881-9e0e-4df4-b592-b2ef1d138c8b:5",
+      "race_id": "9650e881-9e0e-4df4-b592-b2ef1d138c8b",
+      "category": "horse",
+      "runner_id": "5",
+      "runner_name": "Taverna",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.3",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T02:34:21.403487+00:00",
+      "start_time": "2026-12-29T03:03:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:eabf5382-fb00-42e9-a96a-e93f28ae074f:3",
+      "race_id": "eabf5382-fb00-42e9-a96a-e93f28ae074f",
+      "category": "greyhound",
+      "runner_id": "3",
+      "runner_name": "Brindle Benny",
+      "market": "PLACE",
+      "win_odds": "2.9",
+      "odds": "1.6",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T02:34:24.818921+00:00",
+      "start_time": "2026-12-29T02:36:00Z",
       "status": "OPEN",
       "settlement": null
     }
