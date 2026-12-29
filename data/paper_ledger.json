@@ -1,5 +1,5 @@
 {
-  "cash_aud": "882.27",
+  "cash_aud": "878.27",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7383,6 +7383,74 @@
         "source": "PuntersEdge final results",
         "settled_at": "2026-12-29T17:45:34.740695+00:00"
       }
+    },
+    {
+      "key": "PLACE:greyhound:610ea444-4c7f-4e13-93fa-de3728235ca1:2",
+      "race_id": "610ea444-4c7f-4e13-93fa-de3728235ca1",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Chasing Unicorns",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T22:52:17.640316+00:00",
+      "start_time": "2026-12-30T00:06:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:f606e7b3-4ca1-467b-bfb7-7dde3cbf5fa9:2",
+      "race_id": "f606e7b3-4ca1-467b-bfb7-7dde3cbf5fa9",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Bellezza Nera",
+      "market": "PLACE",
+      "win_odds": "1.6",
+      "odds": "1.16",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T22:52:17.640425+00:00",
+      "start_time": "2026-12-30T00:36:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:bb69fe59-b806-4250-939f-0d52ac79dbe9:4",
+      "race_id": "bb69fe59-b806-4250-939f-0d52ac79dbe9",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Two Star Mikado",
+      "market": "PLACE",
+      "win_odds": "1.55",
+      "odds": "1.09",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T22:52:17.640476+00:00",
+      "start_time": "2026-12-30T00:42:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:8c963d2f-faeb-4a6d-b922-e42f96275802:5",
+      "race_id": "8c963d2f-faeb-4a6d-b922-e42f96275802",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Galloping Jessie",
+      "market": "PLACE",
+      "win_odds": "1.8",
+      "odds": "1.14",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T22:52:17.640544+00:00",
+      "start_time": "2026-12-30T01:43:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
