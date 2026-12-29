@@ -1,5 +1,5 @@
 {
-  "cash_aud": "880.57",
+  "cash_aud": "876.12",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7197,8 +7197,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-29T02:34:21.403423+00:00",
       "start_time": "2026-12-29T02:59:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "1.55",
+        "profit_aud": "0.55",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-29T09:57:59.091745+00:00"
+      }
     },
     {
       "key": "PLACE:horse:9650e881-9e0e-4df4-b592-b2ef1d138c8b:5",
@@ -7214,8 +7220,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-29T02:34:21.403487+00:00",
       "start_time": "2026-12-29T03:03:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-29T09:57:59.091782+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:eabf5382-fb00-42e9-a96a-e93f28ae074f:3",
@@ -7231,6 +7243,108 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-29T02:34:24.818921+00:00",
       "start_time": "2026-12-29T02:36:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:b3a75d35-fd50-4524-acf3-5d9256578d07:4",
+      "race_id": "b3a75d35-fd50-4524-acf3-5d9256578d07",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Control Bubba",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.26",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158129+00:00",
+      "start_time": "2026-12-29T10:01:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:8154b2e4-2553-4397-aa93-7dc68937f341:2",
+      "race_id": "8154b2e4-2553-4397-aa93-7dc68937f341",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Irish Teddy",
+      "market": "PLACE",
+      "win_odds": "1.8",
+      "odds": "1.25",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158252+00:00",
+      "start_time": "2026-12-29T10:07:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:03e174da-5851-487c-94ba-9812f841d442:7",
+      "race_id": "03e174da-5851-487c-94ba-9812f841d442",
+      "category": "greyhound",
+      "runner_id": "7",
+      "runner_name": "Cawbourne Jemma",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.3",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158303+00:00",
+      "start_time": "2026-12-29T10:10:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:5ef75311-b5fe-4e8e-94b7-2679dccc4833:4",
+      "race_id": "5ef75311-b5fe-4e8e-94b7-2679dccc4833",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Don't Look",
+      "market": "PLACE",
+      "win_odds": "2.05",
+      "odds": "1.2",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158352+00:00",
+      "start_time": "2026-12-29T10:16:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:7cfe4c13-018c-4b60-bf17-4d0423b52559:1",
+      "race_id": "7cfe4c13-018c-4b60-bf17-4d0423b52559",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Slick Chance",
+      "market": "PLACE",
+      "win_odds": "1.45",
+      "odds": "1.14",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158384+00:00",
+      "start_time": "2026-12-29T10:20:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:17b4a57a-4bf5-4196-8307-451ed0608252:1",
+      "race_id": "17b4a57a-4bf5-4196-8307-451ed0608252",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Zipping Nick",
+      "market": "PLACE",
+      "win_odds": "1.75",
+      "odds": "1.2",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-29T09:58:08.158454+00:00",
+      "start_time": "2026-12-29T11:21:00Z",
       "status": "OPEN",
       "settlement": null
     }
