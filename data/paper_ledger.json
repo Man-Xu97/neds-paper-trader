@@ -1,5 +1,5 @@
 {
-  "cash_aud": "882.54",
+  "cash_aud": "880.54",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7777,6 +7777,40 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-30T17:58:57.588543+00:00",
       "start_time": "2026-12-30T17:59:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:184739cd-3725-4334-b284-f7314b346f5c:5",
+      "race_id": "184739cd-3725-4334-b284-f7314b346f5c",
+      "category": "greyhound",
+      "runner_id": "5",
+      "runner_name": "Thermal Fire",
+      "market": "PLACE",
+      "win_odds": "1.5",
+      "odds": "1.16",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-30T23:25:07.317618+00:00",
+      "start_time": "2026-12-30T23:31:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:885487fe-2282-419b-84e6-477802bddcf4:4",
+      "race_id": "885487fe-2282-419b-84e6-477802bddcf4",
+      "category": "greyhound",
+      "runner_id": "4",
+      "runner_name": "Suta's Delight",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-30T23:25:07.317745+00:00",
+      "start_time": "2026-12-30T23:47:00Z",
       "status": "OPEN",
       "settlement": null
     }
