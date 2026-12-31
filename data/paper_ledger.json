@@ -1,5 +1,5 @@
 {
-  "cash_aud": "876.12",
+  "cash_aud": "876.28",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7966,8 +7966,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-31T11:39:31.190432+00:00",
       "start_time": "2026-12-31T11:44:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T19:00:24.945089+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:f255ed92-2bd2-4324-97de-859c52188ff8:1",
@@ -8000,6 +8006,29 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-31T11:39:31.190656+00:00",
       "start_time": "2026-12-31T11:58:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T19:00:24.945128+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:c8d1244c-4a94-4abf-b0d9-1c6ce6570643:4",
+      "race_id": "c8d1244c-4a94-4abf-b0d9-1c6ce6570643",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Old Time Rocknroll",
+      "market": "PLACE",
+      "win_odds": "2.8",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T19:00:28.350252+00:00",
+      "start_time": "2026-12-31T19:08:00Z",
       "status": "OPEN",
       "settlement": null
     }

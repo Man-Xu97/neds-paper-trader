@@ -1,369 +1,209 @@
 {
-  "updated_at": "2026-12-31T11:39:26.560259+00:00",
+  "updated_at": "2026-12-31T19:00:24.949428+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "876.12",
+  "bankroll_aud": "876.28",
   "stake_aud": 1,
-  "settled_bets": 224,
-  "profit_aud": "14.12",
-  "place_bets": 386,
+  "settled_bets": 226,
+  "profit_aud": "13.28",
+  "place_bets": 387,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 13423,
-  "new_races": 64,
+  "races_seen_total": 13513,
+  "new_races": 90,
   "observations": [
     {
-      "race_id": "686acafe-7870-45fb-9639-e066c8813d7b",
+      "race_id": "c8d1244c-4a94-4abf-b0d9-1c6ce6570643",
       "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 2,
-      "start_time": "2026-12-31T11:40:00Z"
-    },
-    {
-      "race_id": "8417242e-ec9c-4b65-8bb2-2ca5a91619d5",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
-      "race_number": 4,
-      "start_time": "2026-12-31T11:50:00Z"
-    },
-    {
-      "race_id": "f0bd02e6-a0cf-4f83-9570-b07e72a9b4f0",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 1,
-      "start_time": "2026-12-31T11:55:00Z"
-    },
-    {
-      "race_id": "44b8cac6-3c3e-4fb6-bb44-163fefa31c52",
-      "category": "horse",
-      "country": "TR",
-      "venue": "Izmir",
-      "race_number": 2,
-      "start_time": "2026-12-31T12:00:00Z"
-    },
-    {
-      "race_id": "8e7fb39c-cbe9-41ee-bd8c-1373f146682a",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 1,
-      "start_time": "2026-12-31T12:05:00Z"
-    },
-    {
-      "race_id": "b3316c82-d3cb-4bb8-af8a-6f90923f409c",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 1,
-      "start_time": "2026-12-31T12:05:00Z"
-    },
-    {
-      "race_id": "4d98bd3f-6991-41b0-97d9-794bee3ab961",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 3,
-      "start_time": "2026-12-31T12:15:00Z"
-    },
-    {
-      "race_id": "2e2f4400-7926-46ff-8fe5-1250ca7c3fe1",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 1,
-      "start_time": "2026-12-31T12:21:00Z"
-    },
-    {
-      "race_id": "8d21f17e-9b30-426a-949b-8809392fbdc5",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
-      "race_number": 5,
-      "start_time": "2026-12-31T12:25:00Z"
-    },
-    {
-      "race_id": "ae2925f6-54e8-46c3-b099-8efeaa81e016",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 2,
-      "start_time": "2026-12-31T12:30:00Z"
-    },
-    {
-      "race_id": "b6810e57-f57e-4cc7-a54b-faeb82626c9b",
-      "category": "horse",
-      "country": "TR",
-      "venue": "Izmir",
-      "race_number": 3,
-      "start_time": "2026-12-31T12:30:00Z"
-    },
-    {
-      "race_id": "4e08ea06-0b21-4ea8-bdf6-436bce51dee1",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 2,
-      "start_time": "2026-12-31T12:40:00Z"
-    },
-    {
-      "race_id": "84f1cf76-4bb7-4978-a9cc-6cd7f5529e85",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 2,
-      "start_time": "2026-12-31T12:40:00Z"
-    },
-    {
-      "race_id": "05567b73-9204-4eda-a488-537aa220bb95",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 4,
-      "start_time": "2026-12-31T12:50:00Z"
-    },
-    {
-      "race_id": "a3eed419-4157-4467-9929-580355abbd33",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 2,
-      "start_time": "2026-12-31T12:56:00Z"
-    },
-    {
-      "race_id": "00c35f4f-55cf-44b2-b5c2-33978be5b8c4",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
+      "country": "US",
+      "venue": "Belmont Park",
       "race_number": 6,
-      "start_time": "2026-12-31T13:00:00Z"
+      "start_time": "2026-12-31T19:08:00Z"
     },
     {
-      "race_id": "47058db3-f266-4d9a-bf32-e174e20ce6c1",
+      "race_id": "be994125-441d-4394-8009-fca2af7346e7",
       "category": "horse",
-      "country": "TR",
-      "venue": "Izmir",
-      "race_number": 4,
-      "start_time": "2026-12-31T13:00:00Z"
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 2,
+      "start_time": "2026-12-31T19:15:00Z"
     },
     {
-      "race_id": "ca0ac080-d4ec-4f7e-a91f-d529f9254be3",
+      "race_id": "dd3ecbba-8e96-4f66-b4e1-269abc906e4a",
       "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 3,
-      "start_time": "2026-12-31T13:05:00Z"
-    },
-    {
-      "race_id": "63a9814c-f715-4a5a-af1f-8634050f4c16",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 3,
-      "start_time": "2026-12-31T13:15:00Z"
-    },
-    {
-      "race_id": "e9d055d6-9734-497a-9389-d2474bca3437",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 3,
-      "start_time": "2026-12-31T13:15:00Z"
-    },
-    {
-      "race_id": "c34b53fd-f891-45a3-b1e1-bc51c4674af5",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
+      "country": "US",
+      "venue": "Gulfstream",
       "race_number": 5,
-      "start_time": "2026-12-31T13:25:00Z"
+      "start_time": "2026-12-31T19:17:00Z"
     },
     {
-      "race_id": "35bac529-b047-4901-a075-53eddfc74856",
+      "race_id": "1eb67c83-18b5-4b1d-b775-1e673388e512",
       "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 3,
-      "start_time": "2026-12-31T13:31:00Z"
+      "country": "US",
+      "venue": "Parx Racing",
+      "race_number": 6,
+      "start_time": "2026-12-31T19:20:00Z"
     },
     {
-      "race_id": "164665c9-79b8-42f5-9100-b9bc295277e1",
+      "race_id": "08e9829a-d2aa-4d02-8de6-068b996ed514",
       "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
+      "country": "US",
+      "venue": "Belmont Park",
       "race_number": 7,
-      "start_time": "2026-12-31T13:35:00Z"
+      "start_time": "2026-12-31T19:38:00Z"
     },
     {
-      "race_id": "df6fe1a2-231b-40a8-a60e-df6b5f47df83",
+      "race_id": "7c6133ae-6b1c-4a58-9b90-d28b2468360a",
       "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 4,
-      "start_time": "2026-12-31T13:40:00Z"
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 3,
+      "start_time": "2026-12-31T19:45:00Z"
     },
     {
-      "race_id": "791a5579-3d16-4894-809e-073646f0aed0",
+      "race_id": "cd6d5e31-2bc1-4c46-b7a4-649fe5dda077",
       "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 4,
-      "start_time": "2026-12-31T13:50:00Z"
+      "country": "US",
+      "venue": "Philadelphia",
+      "race_number": 7,
+      "start_time": "2026-12-31T19:47:00Z"
     },
     {
-      "race_id": "89ede18b-b0b3-42af-bb2d-6e5748db5fe0",
+      "race_id": "efca8766-5c8d-4fed-8ac9-ef94966bd0d5",
       "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 4,
-      "start_time": "2026-12-31T13:50:00Z"
-    },
-    {
-      "race_id": "0015ca1c-84cd-4691-a502-aed75810ea9a",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
+      "country": "US",
+      "venue": "Gulfstream",
       "race_number": 6,
-      "start_time": "2026-12-31T14:00:00Z"
+      "start_time": "2026-12-31T19:47:00Z"
     },
     {
-      "race_id": "a2b840e1-0d49-41d2-a438-2f5ec8a28df8",
+      "race_id": "a5ff1699-8708-4219-b394-b4f6e2d34b42",
       "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 4,
-      "start_time": "2026-12-31T14:06:00Z"
-    },
-    {
-      "race_id": "30572901-186b-41e9-a462-2160bb2879cc",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
+      "country": "US",
+      "venue": "Belmont Park",
       "race_number": 8,
-      "start_time": "2026-12-31T14:10:00Z"
+      "start_time": "2026-12-31T20:09:00Z"
     },
     {
-      "race_id": "da762c77-cffd-4f89-8559-86ef4a8fb2b2",
+      "race_id": "42adc51a-33b4-4b2b-93c8-319bb81752d6",
       "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 5,
-      "start_time": "2026-12-31T14:15:00Z"
-    },
-    {
-      "race_id": "c75b0ced-8f9c-4896-bf25-3d40c6bbe259",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 5,
-      "start_time": "2026-12-31T14:25:00Z"
-    },
-    {
-      "race_id": "f0b73c67-ee10-40e8-9aeb-d6e5d87a6608",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 5,
-      "start_time": "2026-12-31T14:32:00Z"
-    },
-    {
-      "race_id": "5bd252af-6c05-4f32-859b-16b338c3f4db",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
-      "race_number": 7,
-      "start_time": "2026-12-31T14:35:00Z"
-    },
-    {
-      "race_id": "23189c52-bbf7-4a8f-b2e7-c9ed0bb17a97",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 5,
-      "start_time": "2026-12-31T14:41:00Z"
-    },
-    {
-      "race_id": "d8b2b7c2-eda5-4b38-8001-7392d34b20bf",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Turffontein",
-      "race_number": 9,
-      "start_time": "2026-12-31T14:45:00Z"
-    },
-    {
-      "race_id": "6415d607-22a2-4c8e-9e81-26ee4b6980f8",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
-      "race_number": 6,
-      "start_time": "2026-12-31T14:50:00Z"
-    },
-    {
-      "race_id": "4dbf352b-c2df-4985-9aed-b1670d048db2",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 6,
-      "start_time": "2026-12-31T15:00:00Z"
-    },
-    {
-      "race_id": "458c3901-ee5d-4f02-9330-1854eafc6695",
-      "category": "horse",
-      "country": "FR",
-      "venue": "Cagnes Sur Mer",
-      "race_number": 6,
-      "start_time": "2026-12-31T15:07:00Z"
-    },
-    {
-      "race_id": "7476d0bc-c41d-4f2d-bf5b-a00eb6b05a0c",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
+      "country": "US",
+      "venue": "Philadelphia",
       "race_number": 8,
-      "start_time": "2026-12-31T15:10:00Z"
+      "start_time": "2026-12-31T20:14:00Z"
     },
     {
-      "race_id": "4a7e7ffe-c576-4c2b-92c7-77bdc0ca845d",
+      "race_id": "d65b5c85-f932-4e5c-90ce-d682abf25a5d",
       "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
-      "race_number": 6,
-      "start_time": "2026-12-31T15:16:00Z"
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 4,
+      "start_time": "2026-12-31T20:15:00Z"
     },
     {
-      "race_id": "178a4ee9-3905-477b-a392-e9aaf9385a44",
+      "race_id": "9279d518-f2fa-49bc-8552-1fc060cf8921",
       "category": "horse",
-      "country": "GB",
-      "venue": "Uttoxeter",
+      "country": "US",
+      "venue": "Gulfstream",
       "race_number": 7,
-      "start_time": "2026-12-31T15:25:00Z"
+      "start_time": "2026-12-31T20:18:00Z"
     },
     {
-      "race_id": "704041e1-7d69-4471-b137-c3687f9b392d",
+      "race_id": "aada46ac-e290-4a97-89d0-0efdac4cb9d0",
       "category": "horse",
-      "country": "GB",
-      "venue": "Warwick",
-      "race_number": 7,
-      "start_time": "2026-12-31T15:35:00Z"
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2026-12-31T20:40:00Z"
     },
     {
-      "race_id": "c7814f83-7c66-49b4-89fd-0f410b425418",
+      "race_id": "c28a1b3d-4f8a-4fc6-b9a1-c87c8992359b",
       "category": "horse",
-      "country": "GB",
-      "venue": "Lingfield",
+      "country": "US",
+      "venue": "Philadelphia",
       "race_number": 9,
-      "start_time": "2026-12-31T15:40:00Z"
+      "start_time": "2026-12-31T20:41:00Z"
     },
     {
-      "race_id": "9cb0019a-695c-4955-b6ff-53dbdd4e263d",
+      "race_id": "9c8a385b-a008-4944-89fd-2aef98e7ca13",
       "category": "horse",
-      "country": "IE",
-      "venue": "Punchestown",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 5,
+      "start_time": "2026-12-31T20:45:00Z"
+    },
+    {
+      "race_id": "d1e645c9-68a9-4653-8199-43e259034db1",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 8,
+      "start_time": "2026-12-31T20:49:00Z"
+    },
+    {
+      "race_id": "b5a88812-84f6-47aa-958b-6e380301b9d9",
+      "category": "horse",
+      "country": "US",
+      "venue": "Parx Racing",
+      "race_number": 10,
+      "start_time": "2026-12-31T21:08:00Z"
+    },
+    {
+      "race_id": "3c0a7e2e-62e9-4b52-b1a6-ea1844951b3d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2026-12-31T21:10:00Z"
+    },
+    {
+      "race_id": "6b5a8ec8-d265-4d64-81fa-ba6675a0d146",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 6,
+      "start_time": "2026-12-31T21:15:00Z"
+    },
+    {
+      "race_id": "dd8b3e40-f72d-4375-9f1f-0839ce9debcd",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 9,
+      "start_time": "2026-12-31T21:19:00Z"
+    },
+    {
+      "race_id": "8733b609-c2a0-470c-b06d-4cca26d9c52d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
       "race_number": 7,
-      "start_time": "2026-12-31T15:46:00Z"
+      "start_time": "2026-12-31T21:45:00Z"
+    },
+    {
+      "race_id": "4ee1d909-ca56-4876-a87f-8c35d0bac674",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 10,
+      "start_time": "2026-12-31T21:49:00Z"
+    },
+    {
+      "race_id": "e1588e6d-b3d1-4688-8a53-54eeed62df8d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 8,
+      "start_time": "2026-12-31T22:15:00Z"
+    },
+    {
+      "race_id": "b999df65-ebf8-48d2-8b57-ec0771a2c81c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": 9,
+      "start_time": "2026-12-31T22:45:00Z"
     },
     {
       "race_id": "1f174fcb-bc74-429e-a8c1-e19e307fa6fa",
@@ -454,6 +294,14 @@
       "start_time": "2027-01-01T01:59:00Z"
     },
     {
+      "race_id": "afecc917-b8fa-4f65-8c4a-4dc28e03a036",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 1,
+      "start_time": "2027-01-01T02:03:00Z"
+    },
+    {
       "race_id": "e7f85638-f110-41ef-8c50-9610266f161d",
       "category": "horse",
       "country": "AU",
@@ -508,6 +356,14 @@
       "venue": "Hanging Rock",
       "race_number": 2,
       "start_time": "2027-01-01T02:34:00Z"
+    },
+    {
+      "race_id": "33afe5bd-9171-4509-9f20-0a669f145f60",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 2,
+      "start_time": "2027-01-01T02:38:00Z"
     },
     {
       "race_id": "818e071e-c038-4cd1-97dd-afb1cbd69030",
@@ -574,6 +430,14 @@
       "start_time": "2027-01-01T03:09:00Z"
     },
     {
+      "race_id": "301e98b7-07bf-4493-887c-77e579ffaa59",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 3,
+      "start_time": "2027-01-01T03:13:00Z"
+    },
+    {
       "race_id": "e7e3c0af-b515-43d1-a414-8eec1cc5b39b",
       "category": "horse",
       "country": "AU",
@@ -598,19 +462,19 @@
       "start_time": "2027-01-01T03:24:00Z"
     },
     {
-      "race_id": "94117985-fdfd-4bd4-a93c-651b5cf99472",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Longford",
-      "race_number": 2,
-      "start_time": "2027-01-01T03:28:00Z"
-    },
-    {
       "race_id": "4e4cfff4-d9e2-4928-bbd9-4021afebdecc",
       "category": "horse",
       "country": "NZ",
       "venue": "Riverton",
       "race_number": 7,
+      "start_time": "2027-01-01T03:28:00Z"
+    },
+    {
+      "race_id": "94117985-fdfd-4bd4-a93c-651b5cf99472",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Longford",
+      "race_number": 2,
       "start_time": "2027-01-01T03:28:00Z"
     },
     {
@@ -654,6 +518,14 @@
       "start_time": "2027-01-01T03:48:00Z"
     },
     {
+      "race_id": "d2e3608f-2228-47c3-bae0-e7c201ecc1f0",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 4,
+      "start_time": "2027-01-01T03:52:00Z"
+    },
+    {
       "race_id": "5a08b78f-2b16-48f5-b8a7-5a2d0da4b066",
       "category": "horse",
       "country": "AU",
@@ -678,19 +550,19 @@
       "start_time": "2027-01-01T04:04:00Z"
     },
     {
-      "race_id": "5cfbb38a-84d5-4bb9-8f42-3f8ff840c6f2",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Longford",
-      "race_number": 3,
-      "start_time": "2027-01-01T04:08:00Z"
-    },
-    {
       "race_id": "034d3d50-6057-4ffe-9863-440b6420b706",
       "category": "horse",
       "country": "NZ",
       "venue": "Riverton",
       "race_number": 8,
+      "start_time": "2027-01-01T04:08:00Z"
+    },
+    {
+      "race_id": "5cfbb38a-84d5-4bb9-8f42-3f8ff840c6f2",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Longford",
+      "race_number": 3,
       "start_time": "2027-01-01T04:08:00Z"
     },
     {
@@ -732,6 +604,14 @@
       "venue": "Ellerslie",
       "race_number": 9,
       "start_time": "2027-01-01T04:28:00Z"
+    },
+    {
+      "race_id": "3a6fd129-3cf2-49ed-9942-624dd682af5b",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 5,
+      "start_time": "2027-01-01T04:32:00Z"
     },
     {
       "race_id": "52ee8dcd-4a8c-4c0d-91d9-4d7c8ffa826a",
@@ -806,6 +686,14 @@
       "start_time": "2027-01-01T05:08:00Z"
     },
     {
+      "race_id": "decec89d-6c71-433c-8f4c-c7d724f27307",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 6,
+      "start_time": "2027-01-01T05:12:00Z"
+    },
+    {
       "race_id": "2c157552-cfc3-4945-9247-2df480a48625",
       "category": "horse",
       "country": "AU",
@@ -870,6 +758,14 @@
       "start_time": "2027-01-01T05:44:00Z"
     },
     {
+      "race_id": "6d808c46-872d-41f4-839f-962b0938d278",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 7,
+      "start_time": "2027-01-01T05:52:00Z"
+    },
+    {
       "race_id": "7836526c-601c-4507-9050-af0f660b694a",
       "category": "horse",
       "country": "AU",
@@ -924,6 +820,14 @@
       "venue": "Canterbury",
       "race_number": 5,
       "start_time": "2027-01-01T06:20:00Z"
+    },
+    {
+      "race_id": "588a2a6d-fd56-494c-bbd1-a5d7a1f5434d",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gatton",
+      "race_number": 8,
+      "start_time": "2027-01-01T06:32:00Z"
     },
     {
       "race_id": "71811347-53ea-4f67-bf68-d5471b0ee052",
@@ -990,6 +894,14 @@
       "start_time": "2027-01-01T08:00:00Z"
     },
     {
+      "race_id": "fd21c011-b3b5-4c31-8848-abcd77c60722",
+      "category": "horse",
+      "country": "HK",
+      "venue": "Sha Tin",
+      "race_number": 8,
+      "start_time": "2027-01-01T08:05:00Z"
+    },
+    {
       "race_id": "0d138ad5-2f19-4cea-9b2a-2c41235b906e",
       "category": "horse",
       "country": "ZA",
@@ -1006,177 +918,489 @@
       "start_time": "2027-01-01T11:15:00Z"
     },
     {
-      "race_id": "55d4d899-a608-4e6b-bb51-4bd9ea6ebb40",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q2 Parklands",
-      "race_number": 6,
-      "start_time": "2026-12-31T11:41:00Z"
-    },
-    {
-      "race_id": "af8d175b-61b1-406a-bbf1-3bae31e6f104",
-      "category": "greyhound",
+      "race_id": "898aa29b-e07f-4b0d-9db7-c69f62b21763",
+      "category": "horse",
       "country": "GB",
-      "venue": "Nottingham",
+      "venue": "Exeter",
+      "race_number": 1,
+      "start_time": "2027-01-01T11:45:00Z"
+    },
+    {
+      "race_id": "f064196b-df7a-4b7e-b3a7-4c46c52c38d2",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
       "race_number": 3,
-      "start_time": "2026-12-31T11:41:00Z"
+      "start_time": "2027-01-01T11:50:00Z"
     },
     {
-      "race_id": "5d0c6c22-eda2-4caa-82df-6f35d28d6530",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Hobart",
-      "race_number": 12,
-      "start_time": "2026-12-31T11:44:00Z"
+      "race_id": "aab001f2-03c0-437c-9df3-1612ba40a140",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Windsor",
+      "race_number": 1,
+      "start_time": "2027-01-01T11:55:00Z"
     },
     {
-      "race_id": "29bc144d-8555-42a4-8df7-bd3348413717",
-      "category": "greyhound",
+      "race_id": "ddd49948-5c96-411d-a70f-84163fbe596e",
+      "category": "horse",
       "country": "IE",
-      "venue": "Waterford",
-      "race_number": 7,
-      "start_time": "2026-12-31T11:45:00Z"
+      "venue": "Tramore",
+      "race_number": 1,
+      "start_time": "2027-01-01T12:02:00Z"
     },
     {
-      "race_id": "fcc79c0a-acc5-46e4-8a3b-6a9561a2fe09",
-      "category": "greyhound",
+      "race_id": "2999e548-4794-49ff-adbe-11f601757684",
+      "category": "horse",
       "country": "GB",
-      "venue": "Kinsley",
+      "venue": "Cheltenham",
+      "race_number": 1,
+      "start_time": "2027-01-01T12:10:00Z"
+    },
+    {
+      "race_id": "9176f5b0-4e79-4055-8dfc-ee095b8c8772",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick",
+      "race_number": 1,
+      "start_time": "2027-01-01T12:15:00Z"
+    },
+    {
+      "race_id": "da5c5417-c903-46b0-b9fa-b8b65ffd4383",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
+      "race_number": 2,
+      "start_time": "2027-01-01T12:20:00Z"
+    },
+    {
+      "race_id": "758ce0ce-e15f-4265-a208-860af3d6d100",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
+      "race_number": 4,
+      "start_time": "2027-01-01T12:24:00Z"
+    },
+    {
+      "race_id": "93003198-a3c8-4c74-aded-2335e35d6da8",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 1,
+      "start_time": "2027-01-01T12:25:00Z"
+    },
+    {
+      "race_id": "66a80d6b-a118-4404-afff-c8c80b675407",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Windsor",
+      "race_number": 2,
+      "start_time": "2027-01-01T12:30:00Z"
+    },
+    {
+      "race_id": "5bc64188-aad1-4222-b7c6-9c8d89444b8e",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Tramore",
+      "race_number": 2,
+      "start_time": "2027-01-01T12:37:00Z"
+    },
+    {
+      "race_id": "e82dfdf4-2667-439d-b7fd-e54c4fc2871a",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 2,
+      "start_time": "2027-01-01T12:45:00Z"
+    },
+    {
+      "race_id": "25b2d4c0-de70-424d-a404-de4a2029ec41",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick",
+      "race_number": 2,
+      "start_time": "2027-01-01T12:50:00Z"
+    },
+    {
+      "race_id": "9f9d75f1-80a5-46ba-acb7-976b8d864ded",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
       "race_number": 3,
-      "start_time": "2026-12-31T11:46:00Z"
+      "start_time": "2027-01-01T12:55:00Z"
     },
     {
-      "race_id": "f255ed92-2bd2-4324-97de-859c52188ff8",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Sandown Park",
-      "race_number": 12,
-      "start_time": "2026-12-31T11:47:00Z"
+      "race_id": "edcd9427-5dbe-4e5d-a31f-b7d513f104e8",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
+      "race_number": 5,
+      "start_time": "2027-01-01T12:59:00Z"
     },
     {
-      "race_id": "e9e27b0d-61d8-4372-847d-f8c52ba3339f",
-      "category": "greyhound",
+      "race_id": "d88c41af-6225-4046-8d38-cf58ac86c326",
+      "category": "horse",
       "country": "GB",
-      "venue": "Sheffield",
-      "race_number": 4,
-      "start_time": "2026-12-31T11:52:00Z"
+      "venue": "Musselburgh",
+      "race_number": 2,
+      "start_time": "2027-01-01T13:00:00Z"
     },
     {
-      "race_id": "3acbde67-1072-4783-96bd-2d6b0609211e",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Angle Park",
-      "race_number": 12,
-      "start_time": "2026-12-31T11:55:00Z"
-    },
-    {
-      "race_id": "227a52a6-1ddb-481c-8a03-f5f6ade9480e",
-      "category": "greyhound",
+      "race_id": "231b229b-e19a-4fc3-83f6-6b795fa83ad4",
+      "category": "horse",
       "country": "GB",
-      "venue": "Nottingham",
-      "race_number": 4,
-      "start_time": "2026-12-31T11:58:00Z"
+      "venue": "Windsor",
+      "race_number": 3,
+      "start_time": "2027-01-01T13:05:00Z"
     },
     {
-      "race_id": "1aa05296-4101-4e42-bdec-f15ef205db38",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
-      "race_number": 8,
-      "start_time": "2026-12-31T11:58:00Z"
+      "race_id": "e11cf0d5-1e51-494b-967d-0a469539cbdb",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Tramore",
+      "race_number": 3,
+      "start_time": "2027-01-01T13:10:00Z"
     },
     {
-      "race_id": "ac051678-2354-426e-8f14-8d83dfb0d353",
-      "category": "greyhound",
+      "race_id": "99c08633-35fa-4408-9537-810a1805fd75",
+      "category": "horse",
       "country": "GB",
-      "venue": "Kinsley",
-      "race_number": 4,
-      "start_time": "2026-12-31T12:03:00Z"
+      "venue": "Southwell",
+      "race_number": 1,
+      "start_time": "2027-01-01T13:15:00Z"
     },
     {
-      "race_id": "3a60c6b2-18cc-4896-9f8d-b40c24645b28",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q2 Parklands",
+      "race_id": "f009128d-88f2-411b-a469-434b37025706",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 3,
+      "start_time": "2027-01-01T13:20:00Z"
+    },
+    {
+      "race_id": "ab1ce24b-113d-46a8-8058-d2a965cbae8b",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick",
+      "race_number": 3,
+      "start_time": "2027-01-01T13:25:00Z"
+    },
+    {
+      "race_id": "3abf9fe3-19e1-4b57-a448-c713915d78bc",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
+      "race_number": 4,
+      "start_time": "2027-01-01T13:30:00Z"
+    },
+    {
+      "race_id": "18dc0955-eaf4-4425-aab0-cae2230b861a",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
+      "race_number": 6,
+      "start_time": "2027-01-01T13:34:00Z"
+    },
+    {
+      "race_id": "6fb99518-2d5e-4b90-9430-7c183d3a063c",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 3,
+      "start_time": "2027-01-01T13:35:00Z"
+    },
+    {
+      "race_id": "4e8e169a-7576-445d-b0dc-97b8f36e1468",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Windsor",
+      "race_number": 4,
+      "start_time": "2027-01-01T13:38:00Z"
+    },
+    {
+      "race_id": "e17df681-767f-4f68-9a7a-c1e690089712",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 1,
+      "start_time": "2027-01-01T13:44:00Z"
+    },
+    {
+      "race_id": "93dc3302-1c25-43cb-a0b3-20aea580663f",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Tramore",
+      "race_number": 4,
+      "start_time": "2027-01-01T13:45:00Z"
+    },
+    {
+      "race_id": "d85e8922-2a31-4309-b335-9ec05a25a07a",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 2,
+      "start_time": "2027-01-01T13:50:00Z"
+    },
+    {
+      "race_id": "c7bffd9b-1432-4677-8066-a02b5bc8bcc4",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 4,
+      "start_time": "2027-01-01T13:55:00Z"
+    },
+    {
+      "race_id": "86f6355e-9ee7-4ecb-89f9-cb2b4fdd3c53",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick Br",
+      "race_number": 4,
+      "start_time": "2027-01-01T14:00:00Z"
+    },
+    {
+      "race_id": "4241c0d0-8f1d-4505-b27a-83c3a8f794ed",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
+      "race_number": 5,
+      "start_time": "2027-01-01T14:05:00Z"
+    },
+    {
+      "race_id": "5c751432-b2fb-47fc-a294-2e05a5dd754b",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
       "race_number": 7,
-      "start_time": "2026-12-31T12:06:00Z"
+      "start_time": "2027-01-01T14:09:00Z"
     },
     {
-      "race_id": "a18dc4b3-2028-4287-b2bc-15362ee48ecd",
-      "category": "greyhound",
+      "race_id": "c9379442-9037-481c-9e68-3596a4b0be31",
+      "category": "horse",
       "country": "GB",
-      "venue": "Sheffield",
-      "race_number": 5,
-      "start_time": "2026-12-31T12:09:00Z"
+      "venue": "Musselburgh",
+      "race_number": 4,
+      "start_time": "2027-01-01T14:10:00Z"
     },
     {
-      "race_id": "29c771cf-9851-489b-a1a4-f062386d5aa8",
-      "category": "greyhound",
+      "race_id": "28eaf25b-cb18-494c-857d-436000e5ae2d",
+      "category": "horse",
       "country": "GB",
-      "venue": "Nottingham",
+      "venue": "Windsor",
       "race_number": 5,
-      "start_time": "2026-12-31T12:14:00Z"
+      "start_time": "2027-01-01T14:13:00Z"
     },
     {
-      "race_id": "27b08af8-eaf5-4de5-a6af-44e37f4324a4",
+      "race_id": "5c900113-01c7-47f7-b636-745457ac1945",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 2,
+      "start_time": "2027-01-01T14:19:00Z"
+    },
+    {
+      "race_id": "50bef626-7ee6-4bd3-bccc-d8871a949fdc",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 3,
+      "start_time": "2027-01-01T14:25:00Z"
+    },
+    {
+      "race_id": "57da1019-97d1-465a-a3de-054093982855",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 5,
+      "start_time": "2027-01-01T14:30:00Z"
+    },
+    {
+      "race_id": "df30d0eb-96c0-480f-a3da-ce242a393e57",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick Br",
+      "race_number": 5,
+      "start_time": "2027-01-01T14:35:00Z"
+    },
+    {
+      "race_id": "acd66c9d-ee6c-4ff6-bdfe-97c96485dbc6",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
+      "race_number": 6,
+      "start_time": "2027-01-01T14:40:00Z"
+    },
+    {
+      "race_id": "14b1b641-4e55-4e32-ab17-72915c6a74cf",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Fairview",
+      "race_number": 8,
+      "start_time": "2027-01-01T14:45:00Z"
+    },
+    {
+      "race_id": "8317f1d2-9568-4f55-a8a0-dd6fdbecbf56",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 5,
+      "start_time": "2027-01-01T14:46:00Z"
+    },
+    {
+      "race_id": "ec826f33-2515-43bc-b26a-cd91c4840817",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Windsor",
+      "race_number": 6,
+      "start_time": "2027-01-01T14:48:00Z"
+    },
+    {
+      "race_id": "fccf66d7-9f1b-43b5-8649-250fba4ac970",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 3,
+      "start_time": "2027-01-01T14:53:00Z"
+    },
+    {
+      "race_id": "d89f1fac-7dd3-4aea-b8e4-7d8647d88028",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 4,
+      "start_time": "2027-01-01T15:00:00Z"
+    },
+    {
+      "race_id": "994f10f6-365e-4e04-b70c-990f331a5e4e",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 6,
+      "start_time": "2027-01-01T15:05:00Z"
+    },
+    {
+      "race_id": "9fefdb99-5ffc-4075-b24f-f5aa6ee92289",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Catterick Br",
+      "race_number": 6,
+      "start_time": "2027-01-01T15:10:00Z"
+    },
+    {
+      "race_id": "4fbe7c68-43a7-4a54-b1d4-54840c620b9f",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Exeter",
+      "race_number": 7,
+      "start_time": "2027-01-01T15:15:00Z"
+    },
+    {
+      "race_id": "08fe630d-23bc-42fe-9f04-e5ae62409544",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Musselburgh",
+      "race_number": 6,
+      "start_time": "2027-01-01T15:20:00Z"
+    },
+    {
+      "race_id": "ad3887f8-eb94-432d-bfc0-6cbb2c9dea47",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Windsor",
+      "race_number": 7,
+      "start_time": "2027-01-01T15:23:00Z"
+    },
+    {
+      "race_id": "9f85838d-de88-4f91-b689-872322c74a73",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 4,
+      "start_time": "2027-01-01T15:29:00Z"
+    },
+    {
+      "race_id": "7ca607ef-b5c9-41f4-8208-e0a7174e32ee",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Cheltenham",
+      "race_number": 7,
+      "start_time": "2027-01-01T15:35:00Z"
+    },
+    {
+      "race_id": "75d4100e-9588-4366-a407-9c2e83664e07",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 5,
+      "start_time": "2027-01-01T15:39:00Z"
+    },
+    {
+      "race_id": "a01321c6-a838-4e61-9fd2-8fb47dc473e9",
       "category": "greyhound",
       "country": "AU",
       "venue": "Mandurah",
-      "race_number": 9,
-      "start_time": "2026-12-31T12:16:00Z"
+      "race_number": 3,
+      "start_time": "2027-01-01T11:57:00Z"
     },
     {
-      "race_id": "89cb1ec6-6fe5-4547-8ec6-02538be58b70",
+      "race_id": "de92b3d8-d59c-45a6-aebb-cc200be4eea6",
       "category": "greyhound",
       "country": "AU",
       "venue": "Mandurah",
-      "race_number": 10,
-      "start_time": "2026-12-31T12:35:00Z"
+      "race_number": 4,
+      "start_time": "2027-01-01T12:18:00Z"
     },
     {
-      "race_id": "15fcb522-1a1b-4cd8-a811-41b4940c8b6c",
+      "race_id": "27323623-5371-4810-b629-7d7c7af028db",
       "category": "greyhound",
       "country": "AU",
       "venue": "Mandurah",
-      "race_number": 11,
-      "start_time": "2026-12-31T12:57:00Z"
+      "race_number": 5,
+      "start_time": "2027-01-01T12:35:00Z"
     },
     {
-      "race_id": "973b3f87-8af0-4bed-9ec0-f9d5a834c45e",
+      "race_id": "b8cf4231-ac25-4f86-bbc0-1f070ae2631f",
       "category": "greyhound",
       "country": "AU",
       "venue": "Mandurah",
-      "race_number": 12,
-      "start_time": "2026-12-31T13:14:00Z"
+      "race_number": 6,
+      "start_time": "2027-01-01T12:53:00Z"
+    },
+    {
+      "race_id": "bbf10859-b624-4d70-bea1-76d58a25e5c1",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Mandurah",
+      "race_number": 7,
+      "start_time": "2027-01-01T13:13:00Z"
     }
   ],
   "errors": [],
-  "credits_remaining": "562",
+  "credits_remaining": "552",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
       "country": "AU",
       "category": "horse",
-      "races": 60,
-      "status": "queried"
-    },
-    {
-      "country": "FR",
-      "category": "horse",
-      "races": 6,
+      "races": 68,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 22,
+      "races": 42,
+      "status": "queried"
+    },
+    {
+      "country": "HK",
+      "category": "horse",
+      "races": 1,
       "status": "queried"
     },
     {
       "country": "IE",
       "category": "horse",
-      "races": 7,
+      "races": 4,
       "status": "queried"
     },
     {
@@ -1186,9 +1410,9 @@
       "status": "queried"
     },
     {
-      "country": "TR",
+      "country": "US",
       "category": "horse",
-      "races": 3,
+      "races": 24,
       "status": "queried"
     },
     {
@@ -1200,30 +1424,18 @@
     {
       "country": "AU",
       "category": "greyhound",
-      "races": 10,
-      "status": "queried"
-    },
-    {
-      "country": "GB",
-      "category": "greyhound",
-      "races": 7,
-      "status": "queried"
-    },
-    {
-      "country": "IE",
-      "category": "greyhound",
-      "races": 1,
+      "races": 5,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 142,
-    "valid_place_candidates": 3,
+    "races_checked": 170,
+    "valid_place_candidates": 1,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 3,
-  "new_settlements": 4,
+  "verified_place_candidates": 1,
+  "new_settlements": 2,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -1894,30 +2106,25 @@
     {
       "key": "PLACE:horse:179ab53e-f35c-4cfd-aa6c-12ec3f46bc73:5",
       "runner_name": "Glastonbury Girl",
-      "reason": "赛果字段或参赛者身份无法安全匹配"
+      "reason": "赛果接口未返回该赛事"
     },
     {
       "key": "PLACE:greyhound:28629c0e-8b3e-476f-ac82-32131f42f86f:8",
       "runner_name": "Kingsbrae Arlo",
-      "reason": "赛果字段或参赛者身份无法安全匹配"
-    },
-    {
-      "key": "PLACE:greyhound:5d0c6c22-eda2-4caa-82df-6f35d28d6530:7",
-      "runner_name": "Night Night",
       "reason": "赛果接口未返回该赛事"
     },
     {
       "key": "PLACE:greyhound:f255ed92-2bd2-4324-97de-859c52188ff8:1",
       "runner_name": "Where's Pablo",
-      "reason": "赛果接口未返回该赛事"
+      "reason": "赛果字段或参赛者身份无法安全匹配"
     },
     {
-      "key": "PLACE:greyhound:1aa05296-4101-4e42-bdec-f15ef205db38:1",
-      "runner_name": "Mr Flame",
+      "key": "PLACE:horse:c8d1244c-4a94-4abf-b0d9-1c6ce6570643:4",
+      "runner_name": "Old Time Rocknroll",
       "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2026-12-31T11:39:31.190913+00:00",
+  "settlement_checked_at": "2026-12-31T19:00:29.088595+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -1957,12 +2164,12 @@
       "category": "greyhound",
       "band": "1.50–1.79",
       "bets": 33,
-      "settled": 13,
-      "open": 17,
+      "settled": 14,
+      "open": 16,
       "wins": 8,
-      "hit_rate_pct": 61.54,
-      "profit_aud": "-0.65",
-      "roi_pct": -5.0
+      "hit_rate_pct": 57.14,
+      "profit_aud": "-1.65",
+      "roi_pct": -11.79
     },
     {
       "category": "greyhound",
@@ -1987,34 +2194,11 @@
       "roi_pct": null
     }
   ],
-  "wins": 188,
-  "losses": 36,
-  "paper_bets_open": 138,
-  "new_paper_bets": 3,
+  "wins": 189,
+  "losses": 37,
+  "paper_bets_open": 137,
+  "new_paper_bets": 1,
   "recent_paper_bets": [
-    {
-      "key": "PLACE:greyhound:27f2ee0a-2803-41ac-b813-d66229727ef9:1",
-      "race_id": "27f2ee0a-2803-41ac-b813-d66229727ef9",
-      "category": "greyhound",
-      "runner_id": "1",
-      "runner_name": "Intense Opal",
-      "market": "PLACE",
-      "win_odds": "1.07",
-      "odds": "1.02",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-30T10:35:58.002840+00:00",
-      "start_time": "2026-12-30T10:56:00Z",
-      "status": "WON",
-      "settlement": {
-        "position": 1,
-        "payout_aud": "1.02",
-        "profit_aud": "0.02",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-30T17:58:55.357751+00:00"
-      }
-    },
     {
       "key": "PLACE:greyhound:805782ac-b4d0-4ec3-b685-9c65faab9057:1",
       "race_id": "805782ac-b4d0-4ec3-b685-9c65faab9057",
@@ -2264,8 +2448,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-31T11:39:31.190432+00:00",
       "start_time": "2026-12-31T11:44:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T19:00:24.945089+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:f255ed92-2bd2-4324-97de-859c52188ff8:1",
@@ -2298,6 +2488,29 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-31T11:39:31.190656+00:00",
       "start_time": "2026-12-31T11:58:00Z",
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T19:00:24.945128+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:c8d1244c-4a94-4abf-b0d9-1c6ce6570643:4",
+      "race_id": "c8d1244c-4a94-4abf-b0d9-1c6ce6570643",
+      "category": "horse",
+      "runner_id": "4",
+      "runner_name": "Old Time Rocknroll",
+      "market": "PLACE",
+      "win_odds": "2.8",
+      "odds": "1.4",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T19:00:28.350252+00:00",
+      "start_time": "2026-12-31T19:08:00Z",
       "status": "OPEN",
       "settlement": null
     }
