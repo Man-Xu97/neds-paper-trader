@@ -1,5 +1,5 @@
 {
-  "cash_aud": "880.54",
+  "cash_aud": "876.86",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -7794,8 +7794,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-30T23:25:07.317618+00:00",
       "start_time": "2026-12-30T23:31:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 2,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T03:46:56.514246+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:885487fe-2282-419b-84e6-477802bddcf4:4",
@@ -7811,6 +7817,114 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-30T23:25:07.317745+00:00",
       "start_time": "2026-12-30T23:47:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.16",
+        "profit_aud": "0.16",
+        "source": "PuntersEdge final results",
+        "settled_at": "2026-12-31T03:46:56.514281+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:3fe273dd-5326-4223-831a-a711084dfd19:9",
+      "race_id": "3fe273dd-5326-4223-831a-a711084dfd19",
+      "category": "horse",
+      "runner_id": "9",
+      "runner_name": "World Title",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.35",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:00.404117+00:00",
+      "start_time": "2026-12-31T03:50:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:e14af9d7-8c3e-4179-b37e-e52217109409:5",
+      "race_id": "e14af9d7-8c3e-4179-b37e-e52217109409",
+      "category": "horse",
+      "runner_id": "5",
+      "runner_name": "Lavender Rose",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.1",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:00.404270+00:00",
+      "start_time": "2026-12-31T04:05:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:179ab53e-f35c-4cfd-aa6c-12ec3f46bc73:5",
+      "race_id": "179ab53e-f35c-4cfd-aa6c-12ec3f46bc73",
+      "category": "horse",
+      "runner_id": "5",
+      "runner_name": "Glastonbury Girl",
+      "market": "PLACE",
+      "win_odds": "4.2",
+      "odds": "1.7",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:00.404355+00:00",
+      "start_time": "2026-12-31T05:05:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:dc1d037f-8fa4-4ab4-8326-8e65f368075d:7",
+      "race_id": "dc1d037f-8fa4-4ab4-8326-8e65f368075d",
+      "category": "greyhound",
+      "runner_id": "7",
+      "runner_name": "Jack's Doubled",
+      "market": "PLACE",
+      "win_odds": "2.5",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:07.745339+00:00",
+      "start_time": "2026-12-31T03:51:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:28629c0e-8b3e-476f-ac82-32131f42f86f:8",
+      "race_id": "28629c0e-8b3e-476f-ac82-32131f42f86f",
+      "category": "greyhound",
+      "runner_id": "8",
+      "runner_name": "Kingsbrae Arlo",
+      "market": "PLACE",
+      "win_odds": "2.4",
+      "odds": "1.24",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:07.745487+00:00",
+      "start_time": "2026-12-31T04:02:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:143b93e7-a70d-40f5-89cb-e54a94d0a0b8:2",
+      "race_id": "143b93e7-a70d-40f5-89cb-e54a94d0a0b8",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Ticket Man",
+      "market": "PLACE",
+      "win_odds": "1.55",
+      "odds": "1.16",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2026-12-31T03:47:07.745543+00:00",
+      "start_time": "2026-12-31T04:07:00Z",
       "status": "OPEN",
       "settlement": null
     }
