@@ -1,5 +1,5 @@
 {
-  "cash_aud": "875.68",
+  "cash_aud": "873.69",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -8052,8 +8052,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T00:13:25.945381+00:00",
       "start_time": "2027-01-01T00:25:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.75",
+        "profit_aud": "0.75",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T06:57:12.201834+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:33b2bb51-4033-49db-82b6-b124a120d9ee:6",
@@ -8069,6 +8075,97 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T00:13:28.374111+00:00",
       "start_time": "2027-01-01T00:32:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.26",
+        "profit_aud": "0.26",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T06:57:12.201867+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:93979cd4-0010-4650-96b6-33358f950f7c:8",
+      "race_id": "93979cd4-0010-4650-96b6-33358f950f7c",
+      "category": "horse",
+      "runner_id": "8",
+      "runner_name": "Dark Matter",
+      "market": "PLACE",
+      "win_odds": "2.7",
+      "odds": "1.28",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T06:57:15.715357+00:00",
+      "start_time": "2027-01-01T07:00:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:c1f3a592-aa4a-48f1-84f8-505c8373548b:1",
+      "race_id": "c1f3a592-aa4a-48f1-84f8-505c8373548b",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Send It Ace",
+      "market": "PLACE",
+      "win_odds": "1.65",
+      "odds": "1.12",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T06:57:18.919501+00:00",
+      "start_time": "2027-01-01T07:08:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:ec743f4d-b827-4a1a-bd4b-35af891e6128:1",
+      "race_id": "ec743f4d-b827-4a1a-bd4b-35af891e6128",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Torpedo Giblet",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.35",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T06:57:18.919598+00:00",
+      "start_time": "2027-01-01T07:16:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:522480b6-ada9-4f62-a4b9-857cd8f2c108:1",
+      "race_id": "522480b6-ada9-4f62-a4b9-857cd8f2c108",
+      "category": "greyhound",
+      "runner_id": "1",
+      "runner_name": "Typhoon Baylee",
+      "market": "PLACE",
+      "win_odds": "1.9",
+      "odds": "1.16",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T06:57:18.919642+00:00",
+      "start_time": "2027-01-01T07:19:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:3b65c8eb-8e21-4d50-9d83-727f04e13f35:2",
+      "race_id": "3b65c8eb-8e21-4d50-9d83-727f04e13f35",
+      "category": "greyhound",
+      "runner_id": "2",
+      "runner_name": "Outplayed",
+      "market": "PLACE",
+      "win_odds": "2.35",
+      "odds": "1.5",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T06:57:18.919680+00:00",
+      "start_time": "2027-01-01T07:27:00Z",
       "status": "OPEN",
       "settlement": null
     }
