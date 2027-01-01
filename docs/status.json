@@ -1,594 +1,18 @@
 {
-  "updated_at": "2027-01-01T06:57:12.206229+00:00",
+  "updated_at": "2027-01-01T15:36:27.131582+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "873.69",
+  "bankroll_aud": "877.44",
   "stake_aud": 1,
-  "settled_bets": 229,
-  "profit_aud": "14.69",
+  "settled_bets": 234,
+  "profit_aud": "13.44",
   "place_bets": 394,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 13730,
-  "new_races": 88,
+  "races_seen_total": 13850,
+  "new_races": 120,
   "observations": [
-    {
-      "race_id": "82682d85-4eab-47da-97b4-8e72a42d3a20",
-      "category": "horse",
-      "country": "JP",
-      "venue": "Kawasaki",
-      "race_number": 10,
-      "start_time": "2027-01-01T07:00:00Z"
-    },
-    {
-      "race_id": "93979cd4-0010-4650-96b6-33358f950f7c",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Canterbury",
-      "race_number": 6,
-      "start_time": "2027-01-01T07:00:00Z"
-    },
-    {
-      "race_id": "4a66614c-c466-40ef-a632-37a165fc209e",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 6,
-      "start_time": "2027-01-01T07:05:00Z"
-    },
-    {
-      "race_id": "39d8f654-7f14-41ed-b767-0815b7065661",
-      "category": "horse",
-      "country": "JP",
-      "venue": "Kochi",
-      "race_number": 7,
-      "start_time": "2027-01-01T07:10:00Z"
-    },
-    {
-      "race_id": "fa74adcc-fd4f-4c45-9661-683974474124",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Canterbury",
-      "race_number": 7,
-      "start_time": "2027-01-01T07:30:00Z"
-    },
-    {
-      "race_id": "97075646-c319-40dc-87f9-32873c90fd5c",
-      "category": "horse",
-      "country": "JP",
-      "venue": "Kawasaki",
-      "race_number": 11,
-      "start_time": "2027-01-01T07:35:00Z"
-    },
-    {
-      "race_id": "280402fa-31b6-4e18-b9ff-bf163952f83b",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 7,
-      "start_time": "2027-01-01T07:35:00Z"
-    },
-    {
-      "race_id": "e91b9283-5d32-4761-89c9-085400128733",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Canterbury",
-      "race_number": 8,
-      "start_time": "2027-01-01T08:00:00Z"
-    },
-    {
-      "race_id": "fd21c011-b3b5-4c31-8848-abcd77c60722",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 8,
-      "start_time": "2027-01-01T08:05:00Z"
-    },
-    {
-      "race_id": "cc9c04ae-6aa9-4126-9f07-dbf9362865fe",
-      "category": "horse",
-      "country": "JP",
-      "venue": "Kawasaki",
-      "race_number": 12,
-      "start_time": "2027-01-01T08:10:00Z"
-    },
-    {
-      "race_id": "eb06c9d3-2ce1-4e4f-912f-8bb2d22dc300",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 9,
-      "start_time": "2027-01-01T08:40:00Z"
-    },
-    {
-      "race_id": "af291cff-d1a2-4a6d-9292-3b175821ca8a",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 10,
-      "start_time": "2027-01-01T09:15:00Z"
-    },
-    {
-      "race_id": "87db26b7-92d0-4fb0-8498-05f22d9c2198",
-      "category": "horse",
-      "country": "HK",
-      "venue": "Sha Tin",
-      "race_number": 11,
-      "start_time": "2027-01-01T09:50:00Z"
-    },
-    {
-      "race_id": "0d138ad5-2f19-4cea-9b2a-2c41235b906e",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 1,
-      "start_time": "2027-01-01T10:40:00Z"
-    },
-    {
-      "race_id": "dcc8dd1d-9c7a-4977-a96d-f4fe13301765",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview Turftrack",
-      "race_number": 1,
-      "start_time": "2027-01-01T10:40:00Z"
-    },
-    {
-      "race_id": "ad013590-4994-4579-8651-f1f2a36943be",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 2,
-      "start_time": "2027-01-01T11:15:00Z"
-    },
-    {
-      "race_id": "898aa29b-e07f-4b0d-9db7-c69f62b21763",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 1,
-      "start_time": "2027-01-01T11:45:00Z"
-    },
-    {
-      "race_id": "f064196b-df7a-4b7e-b3a7-4c46c52c38d2",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 3,
-      "start_time": "2027-01-01T11:50:00Z"
-    },
-    {
-      "race_id": "aab001f2-03c0-437c-9df3-1612ba40a140",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 1,
-      "start_time": "2027-01-01T11:55:00Z"
-    },
-    {
-      "race_id": "ddd49948-5c96-411d-a70f-84163fbe596e",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 1,
-      "start_time": "2027-01-01T12:02:00Z"
-    },
-    {
-      "race_id": "2999e548-4794-49ff-adbe-11f601757684",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 1,
-      "start_time": "2027-01-01T12:10:00Z"
-    },
-    {
-      "race_id": "9176f5b0-4e79-4055-8dfc-ee095b8c8772",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick",
-      "race_number": 1,
-      "start_time": "2027-01-01T12:15:00Z"
-    },
-    {
-      "race_id": "3348dec0-8e23-44c5-bed7-d68bcd56f378",
-      "category": "horse",
-      "country": "AE",
-      "venue": "Meydan",
-      "race_number": 1,
-      "start_time": "2027-01-01T12:20:00Z"
-    },
-    {
-      "race_id": "da5c5417-c903-46b0-b9fa-b8b65ffd4383",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:20:00Z"
-    },
-    {
-      "race_id": "758ce0ce-e15f-4265-a208-860af3d6d100",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 4,
-      "start_time": "2027-01-01T12:24:00Z"
-    },
-    {
-      "race_id": "93003198-a3c8-4c74-aded-2335e35d6da8",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 1,
-      "start_time": "2027-01-01T12:25:00Z"
-    },
-    {
-      "race_id": "66a80d6b-a118-4404-afff-c8c80b675407",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:30:00Z"
-    },
-    {
-      "race_id": "5bc64188-aad1-4222-b7c6-9c8d89444b8e",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:37:00Z"
-    },
-    {
-      "race_id": "e82dfdf4-2667-439d-b7fd-e54c4fc2871a",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:45:00Z"
-    },
-    {
-      "race_id": "25b2d4c0-de70-424d-a404-de4a2029ec41",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:50:00Z"
-    },
-    {
-      "race_id": "9f9d75f1-80a5-46ba-acb7-976b8d864ded",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 3,
-      "start_time": "2027-01-01T12:55:00Z"
-    },
-    {
-      "race_id": "3e7e04d1-9af9-41f0-bdf1-7d91ef2ef41a",
-      "category": "horse",
-      "country": "AE",
-      "venue": "Meydan",
-      "race_number": 2,
-      "start_time": "2027-01-01T12:55:00Z"
-    },
-    {
-      "race_id": "edcd9427-5dbe-4e5d-a31f-b7d513f104e8",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 5,
-      "start_time": "2027-01-01T12:59:00Z"
-    },
-    {
-      "race_id": "d88c41af-6225-4046-8d38-cf58ac86c326",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 2,
-      "start_time": "2027-01-01T13:00:00Z"
-    },
-    {
-      "race_id": "231b229b-e19a-4fc3-83f6-6b795fa83ad4",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 3,
-      "start_time": "2027-01-01T13:05:00Z"
-    },
-    {
-      "race_id": "e11cf0d5-1e51-494b-967d-0a469539cbdb",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 3,
-      "start_time": "2027-01-01T13:10:00Z"
-    },
-    {
-      "race_id": "99c08633-35fa-4408-9537-810a1805fd75",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Southwell",
-      "race_number": 1,
-      "start_time": "2027-01-01T13:15:00Z"
-    },
-    {
-      "race_id": "f009128d-88f2-411b-a469-434b37025706",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 3,
-      "start_time": "2027-01-01T13:20:00Z"
-    },
-    {
-      "race_id": "ab1ce24b-113d-46a8-8058-d2a965cbae8b",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick",
-      "race_number": 3,
-      "start_time": "2027-01-01T13:25:00Z"
-    },
-    {
-      "race_id": "3abf9fe3-19e1-4b57-a448-c713915d78bc",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 4,
-      "start_time": "2027-01-01T13:30:00Z"
-    },
-    {
-      "race_id": "18dc0955-eaf4-4425-aab0-cae2230b861a",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 6,
-      "start_time": "2027-01-01T13:34:00Z"
-    },
-    {
-      "race_id": "6fb99518-2d5e-4b90-9430-7c183d3a063c",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 3,
-      "start_time": "2027-01-01T13:35:00Z"
-    },
-    {
-      "race_id": "4e8e169a-7576-445d-b0dc-97b8f36e1468",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 4,
-      "start_time": "2027-01-01T13:38:00Z"
-    },
-    {
-      "race_id": "e17df681-767f-4f68-9a7a-c1e690089712",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Newcastle",
-      "race_number": 1,
-      "start_time": "2027-01-01T13:44:00Z"
-    },
-    {
-      "race_id": "93dc3302-1c25-43cb-a0b3-20aea580663f",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 4,
-      "start_time": "2027-01-01T13:45:00Z"
-    },
-    {
-      "race_id": "d85e8922-2a31-4309-b335-9ec05a25a07a",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Southwell",
-      "race_number": 2,
-      "start_time": "2027-01-01T13:50:00Z"
-    },
-    {
-      "race_id": "c7bffd9b-1432-4677-8066-a02b5bc8bcc4",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 4,
-      "start_time": "2027-01-01T13:55:00Z"
-    },
-    {
-      "race_id": "86f6355e-9ee7-4ecb-89f9-cb2b4fdd3c53",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick Br",
-      "race_number": 4,
-      "start_time": "2027-01-01T14:00:00Z"
-    },
-    {
-      "race_id": "4241c0d0-8f1d-4505-b27a-83c3a8f794ed",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:05:00Z"
-    },
-    {
-      "race_id": "5c751432-b2fb-47fc-a294-2e05a5dd754b",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 7,
-      "start_time": "2027-01-01T14:09:00Z"
-    },
-    {
-      "race_id": "c9379442-9037-481c-9e68-3596a4b0be31",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 4,
-      "start_time": "2027-01-01T14:10:00Z"
-    },
-    {
-      "race_id": "28eaf25b-cb18-494c-857d-436000e5ae2d",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:13:00Z"
-    },
-    {
-      "race_id": "5c900113-01c7-47f7-b636-745457ac1945",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Newcastle",
-      "race_number": 2,
-      "start_time": "2027-01-01T14:19:00Z"
-    },
-    {
-      "race_id": "9699489b-3dd4-4fb7-9449-21c1ffe42faa",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:20:00Z"
-    },
-    {
-      "race_id": "50bef626-7ee6-4bd3-bccc-d8871a949fdc",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Southwell",
-      "race_number": 3,
-      "start_time": "2027-01-01T14:25:00Z"
-    },
-    {
-      "race_id": "57da1019-97d1-465a-a3de-054093982855",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:30:00Z"
-    },
-    {
-      "race_id": "df30d0eb-96c0-480f-a3da-ce242a393e57",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick Br",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:35:00Z"
-    },
-    {
-      "race_id": "acd66c9d-ee6c-4ff6-bdfe-97c96485dbc6",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 6,
-      "start_time": "2027-01-01T14:40:00Z"
-    },
-    {
-      "race_id": "14b1b641-4e55-4e32-ab17-72915c6a74cf",
-      "category": "horse",
-      "country": "ZA",
-      "venue": "Fairview",
-      "race_number": 8,
-      "start_time": "2027-01-01T14:45:00Z"
-    },
-    {
-      "race_id": "8317f1d2-9568-4f55-a8a0-dd6fdbecbf56",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 5,
-      "start_time": "2027-01-01T14:46:00Z"
-    },
-    {
-      "race_id": "ec826f33-2515-43bc-b26a-cd91c4840817",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 6,
-      "start_time": "2027-01-01T14:48:00Z"
-    },
-    {
-      "race_id": "fccf66d7-9f1b-43b5-8649-250fba4ac970",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Newcastle",
-      "race_number": 3,
-      "start_time": "2027-01-01T14:53:00Z"
-    },
-    {
-      "race_id": "f650d19e-379f-452c-9fa4-32b61414c0da",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 6,
-      "start_time": "2027-01-01T14:55:00Z"
-    },
-    {
-      "race_id": "d89f1fac-7dd3-4aea-b8e4-7d8647d88028",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Southwell",
-      "race_number": 4,
-      "start_time": "2027-01-01T15:00:00Z"
-    },
-    {
-      "race_id": "994f10f6-365e-4e04-b70c-990f331a5e4e",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 6,
-      "start_time": "2027-01-01T15:05:00Z"
-    },
-    {
-      "race_id": "9fefdb99-5ffc-4075-b24f-f5aa6ee92289",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Catterick Br",
-      "race_number": 6,
-      "start_time": "2027-01-01T15:10:00Z"
-    },
-    {
-      "race_id": "4fbe7c68-43a7-4a54-b1d4-54840c620b9f",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Exeter",
-      "race_number": 7,
-      "start_time": "2027-01-01T15:15:00Z"
-    },
-    {
-      "race_id": "08fe630d-23bc-42fe-9f04-e5ae62409544",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Musselburgh",
-      "race_number": 6,
-      "start_time": "2027-01-01T15:20:00Z"
-    },
-    {
-      "race_id": "ad3887f8-eb94-432d-bfc0-6cbb2c9dea47",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Windsor",
-      "race_number": 7,
-      "start_time": "2027-01-01T15:23:00Z"
-    },
-    {
-      "race_id": "9f85838d-de88-4f91-b689-872322c74a73",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Newcastle",
-      "race_number": 4,
-      "start_time": "2027-01-01T15:29:00Z"
-    },
-    {
-      "race_id": "5f53e27c-f8db-4a27-bb06-084d269969d3",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Tramore",
-      "race_number": 7,
-      "start_time": "2027-01-01T15:30:00Z"
-    },
-    {
-      "race_id": "7ca607ef-b5c9-41f4-8208-e0a7174e32ee",
-      "category": "horse",
-      "country": "GB",
-      "venue": "Cheltenham",
-      "race_number": 7,
-      "start_time": "2027-01-01T15:35:00Z"
-    },
     {
       "race_id": "75d4100e-9588-4366-a407-9c2e83664e07",
       "category": "horse",
@@ -596,6 +20,22 @@
       "venue": "Southwell",
       "race_number": 5,
       "start_time": "2027-01-01T15:39:00Z"
+    },
+    {
+      "race_id": "4a25a8bc-7934-43c0-9785-9cb356332851",
+      "category": "horse",
+      "country": "AE",
+      "venue": "Meydan",
+      "race_number": 7,
+      "start_time": "2027-01-01T15:50:00Z"
+    },
+    {
+      "race_id": "567a30f2-47fb-48a1-aaba-8f2b2ac5faaa",
+      "category": "horse",
+      "country": "TR",
+      "venue": "Izmir",
+      "race_number": 1,
+      "start_time": "2027-01-01T16:00:00Z"
     },
     {
       "race_id": "2e71fafb-5b47-4d0a-addb-08c7c18d6394",
@@ -614,12 +54,36 @@
       "start_time": "2027-01-01T16:10:00Z"
     },
     {
+      "race_id": "e817dfa5-0948-4efc-b428-5afe6e80d469",
+      "category": "horse",
+      "country": "AE",
+      "venue": "Meydan",
+      "race_number": 8,
+      "start_time": "2027-01-01T16:25:00Z"
+    },
+    {
+      "race_id": "f5716c41-a8c2-41fa-8f0d-616de29a25f8",
+      "category": "horse",
+      "country": "TR",
+      "venue": "Izmir",
+      "race_number": 2,
+      "start_time": "2027-01-01T16:30:00Z"
+    },
+    {
       "race_id": "f1eaaf1e-750b-4287-8abf-6c603146f5d5",
       "category": "horse",
       "country": "GB",
       "venue": "Newcastle",
       "race_number": 6,
       "start_time": "2027-01-01T16:30:00Z"
+    },
+    {
+      "race_id": "ab858932-ac02-400a-b74e-ac885e1ed183",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": 1,
+      "start_time": "2027-01-01T16:40:00Z"
     },
     {
       "race_id": "46451b3f-2c52-4e54-8438-e210bcf3013f",
@@ -630,12 +94,36 @@
       "start_time": "2027-01-01T16:45:00Z"
     },
     {
+      "race_id": "16afdc0f-dd5d-4323-86fb-0f6a92973313",
+      "category": "horse",
+      "country": "AE",
+      "venue": "Meydan",
+      "race_number": 9,
+      "start_time": "2027-01-01T17:00:00Z"
+    },
+    {
       "race_id": "1d155c51-4557-42f2-818e-0ac7d307944e",
       "category": "horse",
       "country": "GB",
       "venue": "Newcastle",
       "race_number": 7,
       "start_time": "2027-01-01T17:00:00Z"
+    },
+    {
+      "race_id": "06d0a0b7-d806-4b8e-a2bf-b9f0ef3fbdf1",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": 2,
+      "start_time": "2027-01-01T17:10:00Z"
+    },
+    {
+      "race_id": "9ae566cb-27c8-411b-a65d-1fea3e04f15d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 1,
+      "start_time": "2027-01-01T17:20:00Z"
     },
     {
       "race_id": "056adf0b-2837-4b24-8ea3-6cc3f6dc5c0f",
@@ -646,12 +134,300 @@
       "start_time": "2027-01-01T17:30:00Z"
     },
     {
+      "race_id": "a3224ae6-3477-4cad-9fed-5980fd46bd30",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T17:33:00Z"
+    },
+    {
+      "race_id": "1f9f671f-0f0e-45f6-8050-5a074c6dce15",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T17:39:00Z"
+    },
+    {
+      "race_id": "26fc5d36-a568-45bc-9233-f08463c848da",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 2,
+      "start_time": "2027-01-01T17:49:00Z"
+    },
+    {
+      "race_id": "9f50888d-c754-4dde-9e96-0b9f43682cf9",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T18:03:00Z"
+    },
+    {
+      "race_id": "982c7bba-00ee-41c6-aa0c-dc7d16a52d8d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T18:08:00Z"
+    },
+    {
+      "race_id": "70c52c3d-fe68-484f-9d69-59eadc3ce421",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 3,
+      "start_time": "2027-01-01T18:18:00Z"
+    },
+    {
+      "race_id": "51af7206-054a-4d07-92fb-87522206045f",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T18:30:00Z"
+    },
+    {
+      "race_id": "47b4eb28-a0e3-4f42-b271-a250543b3c09",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T18:34:00Z"
+    },
+    {
+      "race_id": "7c962ba3-ec69-4b66-a362-2dad60f05293",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T18:38:00Z"
+    },
+    {
+      "race_id": "9f7cebbb-b3b4-4f05-b8c3-41125986a9b5",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 4,
+      "start_time": "2027-01-01T18:47:00Z"
+    },
+    {
+      "race_id": "3bb46563-f3c5-423d-ad78-96c25aeb52e6",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T19:04:00Z"
+    },
+    {
+      "race_id": "9bca45a5-d57a-4e66-b694-bcda3b903bc5",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T19:08:00Z"
+    },
+    {
+      "race_id": "26dd29cb-fc8f-4417-8218-0d8e04e4bd94",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 5,
+      "start_time": "2027-01-01T19:17:00Z"
+    },
+    {
+      "race_id": "6afaa8a8-5e40-4655-9608-f4053ed0fe51",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T19:28:00Z"
+    },
+    {
+      "race_id": "2d9c44da-ab48-4940-b583-ad078fba6453",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T19:33:00Z"
+    },
+    {
+      "race_id": "75ac29c2-1172-450f-8d7b-523856676d13",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T19:35:00Z"
+    },
+    {
+      "race_id": "3c3c9d60-45e1-4bbb-b441-357a13c6701f",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T19:38:00Z"
+    },
+    {
+      "race_id": "e2c4b4af-3f1e-4190-85e6-be88aff05722",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 6,
+      "start_time": "2027-01-01T19:47:00Z"
+    },
+    {
+      "race_id": "cf16de81-6b56-4568-8474-3b149772a66c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T19:58:00Z"
+    },
+    {
+      "race_id": "4bd64cb2-128d-494f-af0e-f5af1d6026db",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T20:03:00Z"
+    },
+    {
+      "race_id": "7880ffb6-1843-4563-9f69-f8373558319c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T20:05:00Z"
+    },
+    {
+      "race_id": "92e53729-b305-4c9c-8028-301d4583d677",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T20:09:00Z"
+    },
+    {
+      "race_id": "9b078178-ea40-4fc1-9ff1-567ee1f192c7",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": 7,
+      "start_time": "2027-01-01T20:18:00Z"
+    },
+    {
+      "race_id": "7d0a7e6d-a468-45b5-9dad-5a58d9314539",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T20:40:00Z"
+    },
+    {
+      "race_id": "18a2f541-687e-468d-b28d-09b50ecd69a5",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": null,
+      "start_time": "2027-01-01T20:49:00Z"
+    },
+    {
+      "race_id": "1f170c84-1bac-446b-898a-3da175372725",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T20:58:00Z"
+    },
+    {
+      "race_id": "3c749ccb-30f4-43eb-af94-9633f7b76bd8",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T21:03:00Z"
+    },
+    {
+      "race_id": "f943ae96-b2bd-4e4e-bb3b-b5aa48a75409",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T21:05:00Z"
+    },
+    {
+      "race_id": "2dab4b59-f3cf-4179-b64b-84735e6e792d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Belmont Park",
+      "race_number": null,
+      "start_time": "2027-01-01T21:10:00Z"
+    },
+    {
+      "race_id": "36cb528b-9866-4b77-a4c0-54ec475d2d73",
+      "category": "horse",
+      "country": "US",
+      "venue": "Gulfstream",
+      "race_number": null,
+      "start_time": "2027-01-01T21:19:00Z"
+    },
+    {
+      "race_id": "51f6881a-29e2-4e6f-86dc-b794a495d2a1",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T21:28:00Z"
+    },
+    {
+      "race_id": "a7c40bfe-8a10-431e-a9a6-f04afa52a54c",
+      "category": "horse",
+      "country": "US",
+      "venue": "Tampa Bay Downs",
+      "race_number": null,
+      "start_time": "2027-01-01T21:40:00Z"
+    },
+    {
+      "race_id": "e9218710-965b-43c4-ae72-04be5b74d056",
+      "category": "horse",
+      "country": "US",
+      "venue": "Oaklawn Park",
+      "race_number": null,
+      "start_time": "2027-01-01T21:58:00Z"
+    },
+    {
+      "race_id": "61737c9d-c3ff-4d33-a057-25ff9749768d",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T22:05:00Z"
+    },
+    {
+      "race_id": "bd93665e-99c2-43e4-ab52-0455cc75d3a0",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T23:05:00Z"
+    },
+    {
       "race_id": "6d52b3ee-1995-475d-b741-3c55b17200bd",
       "category": "horse",
       "country": "NZ",
       "venue": "Tauranga",
       "race_number": 1,
       "start_time": "2027-01-01T23:30:00Z"
+    },
+    {
+      "race_id": "2c11c694-e577-49ef-81f2-1539df892e6b",
+      "category": "horse",
+      "country": "US",
+      "venue": "Fair Grounds",
+      "race_number": null,
+      "start_time": "2027-01-01T23:35:00Z"
     },
     {
       "race_id": "83a6e882-2fa6-4873-ac93-dd0fb503ce59",
@@ -1270,557 +1046,641 @@
       "start_time": "2027-01-02T06:55:00Z"
     },
     {
-      "race_id": "0a93d958-3b39-4f3f-8809-7c332a438df4",
-      "category": "greyhound",
+      "race_id": "a5718c50-be1f-4e94-b990-18171d1e4fe5",
+      "category": "horse",
       "country": "AU",
-      "venue": "Q1 Lakeside",
+      "venue": "Gawler",
       "race_number": 9,
-      "start_time": "2027-01-01T07:04:00Z"
+      "start_time": "2027-01-02T07:01:00Z"
     },
     {
-      "race_id": "c1f3a592-aa4a-48f1-84f8-505c8373548b",
-      "category": "greyhound",
+      "race_id": "e6ad66dd-5e6e-4b02-afef-1f3bf90176bd",
+      "category": "horse",
       "country": "AU",
-      "venue": "Taree",
-      "race_number": 10,
-      "start_time": "2027-01-01T07:08:00Z"
-    },
-    {
-      "race_id": "ec743f4d-b827-4a1a-bd4b-35af891e6128",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Traralgon",
-      "race_number": 11,
-      "start_time": "2027-01-01T07:16:00Z"
-    },
-    {
-      "race_id": "522480b6-ada9-4f62-a4b9-857cd8f2c108",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q1 Lakeside",
-      "race_number": 10,
-      "start_time": "2027-01-01T07:19:00Z"
-    },
-    {
-      "race_id": "3b65c8eb-8e21-4d50-9d83-727f04e13f35",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Taree",
-      "race_number": 11,
-      "start_time": "2027-01-01T07:27:00Z"
-    },
-    {
-      "race_id": "3f5c0b22-4b37-4eec-89fa-b95e2d3c33d4",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Traralgon",
-      "race_number": 12,
-      "start_time": "2027-01-01T07:32:00Z"
-    },
-    {
-      "race_id": "8f16aa78-b872-4206-8753-616550d59942",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q1 Lakeside",
-      "race_number": 11,
-      "start_time": "2027-01-01T07:38:00Z"
-    },
-    {
-      "race_id": "87ae8784-3696-4393-b2d8-45f746ab701f",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Taree",
-      "race_number": 12,
-      "start_time": "2027-01-01T07:44:00Z"
-    },
-    {
-      "race_id": "e7112b82-45c3-4c20-964c-641ea07c9435",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 1,
-      "start_time": "2027-01-01T07:47:00Z"
-    },
-    {
-      "race_id": "4bb41dff-9652-46cd-99fb-df87ade28804",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 1,
-      "start_time": "2027-01-01T07:54:00Z"
-    },
-    {
-      "race_id": "fa18b343-06c9-41b7-ae0a-56e38038ebe2",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Q1 Lakeside",
-      "race_number": 12,
-      "start_time": "2027-01-01T07:57:00Z"
-    },
-    {
-      "race_id": "0e4b1494-fff0-4de3-a27d-b957ec1b5a24",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 1,
-      "start_time": "2027-01-01T08:01:00Z"
-    },
-    {
-      "race_id": "cefe70a4-ba3c-42cc-b5c1-da6f3d6e5650",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 2,
-      "start_time": "2027-01-01T08:08:00Z"
-    },
-    {
-      "race_id": "3aeefcb2-5ca9-4e29-93a8-611562e9b67a",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 2,
-      "start_time": "2027-01-01T08:15:00Z"
-    },
-    {
-      "race_id": "5e0a46b4-9370-4b23-a854-16bde8759cfe",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 2,
-      "start_time": "2027-01-01T08:23:00Z"
-    },
-    {
-      "race_id": "09803ca7-1ef9-4708-b810-969d896ad0e4",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 1,
-      "start_time": "2027-01-01T08:26:00Z"
-    },
-    {
-      "race_id": "7c563cd8-212f-4d1f-aeb5-7ada41de08fa",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
+      "venue": "Cranbourne",
       "race_number": 3,
-      "start_time": "2027-01-01T08:29:00Z"
+      "start_time": "2027-01-02T07:05:00Z"
     },
     {
-      "race_id": "c49dcd1c-1b9c-45e1-a216-c60e37835bcd",
-      "category": "greyhound",
+      "race_id": "db50f80b-bdf7-47fc-a831-2b3797995c69",
+      "category": "horse",
       "country": "AU",
-      "venue": "Richmond",
+      "venue": "Esperance",
       "race_number": 3,
-      "start_time": "2027-01-01T08:37:00Z"
+      "start_time": "2027-01-02T07:09:00Z"
     },
     {
-      "race_id": "e78215e4-58be-43dd-a345-fd20970463fa",
-      "category": "greyhound",
+      "race_id": "ac7eeb41-821d-4765-b31f-dd143f0658b0",
+      "category": "horse",
       "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 3,
-      "start_time": "2027-01-01T08:44:00Z"
-    },
-    {
-      "race_id": "c20ba821-7fc2-4e63-a6de-c6fa272e7738",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 2,
-      "start_time": "2027-01-01T08:47:00Z"
-    },
-    {
-      "race_id": "aecaeef7-9499-46bc-bd83-544e6f0a4462",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 4,
-      "start_time": "2027-01-01T08:54:00Z"
-    },
-    {
-      "race_id": "2905315b-ae39-41f4-9202-6ca62f0bac85",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 4,
-      "start_time": "2027-01-01T08:57:00Z"
-    },
-    {
-      "race_id": "f042c4a7-f960-4593-9b58-ef3a5b871416",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 4,
-      "start_time": "2027-01-01T09:05:00Z"
-    },
-    {
-      "race_id": "d670283f-b82e-4585-aa4e-e55b30945219",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 3,
-      "start_time": "2027-01-01T09:08:00Z"
-    },
-    {
-      "race_id": "daf89a41-2ca3-4e83-b9c3-f9f882ba77c8",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 5,
-      "start_time": "2027-01-01T09:11:00Z"
-    },
-    {
-      "race_id": "e33133df-3722-46c0-8c72-d40d6fe522f9",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 5,
-      "start_time": "2027-01-01T09:19:00Z"
-    },
-    {
-      "race_id": "fefac312-ec39-4f87-8298-dd8b504f5bb0",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 5,
-      "start_time": "2027-01-01T09:22:00Z"
-    },
-    {
-      "race_id": "7a67d4c1-6e1a-4598-aa21-7627d0d98be0",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 6,
-      "start_time": "2027-01-01T09:29:00Z"
-    },
-    {
-      "race_id": "4e768fe8-5aa8-4cd5-abae-a00008f5d0bc",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 4,
-      "start_time": "2027-01-01T09:32:00Z"
-    },
-    {
-      "race_id": "9d14e298-b60c-4ede-a7b0-5b1c3476adb8",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 6,
-      "start_time": "2027-01-01T09:40:00Z"
-    },
-    {
-      "race_id": "9831c735-f8cb-496d-ba1b-f3d4ca3cc6cb",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 6,
-      "start_time": "2027-01-01T09:43:00Z"
-    },
-    {
-      "race_id": "e5127ca5-c9a0-453e-ac79-31ddf6085476",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 7,
-      "start_time": "2027-01-01T09:54:00Z"
-    },
-    {
-      "race_id": "1d30d81c-8e20-4857-9d4f-90c147a23181",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 5,
-      "start_time": "2027-01-01T09:58:00Z"
-    },
-    {
-      "race_id": "51b7187c-fa65-4c23-97cc-45a17013f8b6",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 7,
-      "start_time": "2027-01-01T10:02:00Z"
-    },
-    {
-      "race_id": "091b8c56-31be-45cd-9808-83c424b12fbf",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 7,
-      "start_time": "2027-01-01T10:10:00Z"
-    },
-    {
-      "race_id": "17f322f0-da2e-4810-8a0e-d1c02c04d3f3",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 6,
-      "start_time": "2027-01-01T10:15:00Z"
-    },
-    {
-      "race_id": "5776bd13-6601-476b-ae33-7e9a4540e1cc",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 8,
-      "start_time": "2027-01-01T10:18:00Z"
-    },
-    {
-      "race_id": "517ef1ef-abcf-4c49-b492-fedb50059b8b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 8,
-      "start_time": "2027-01-01T10:25:00Z"
-    },
-    {
-      "race_id": "dbef1331-e28e-4d24-bfa3-7ae8b59240d1",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 8,
-      "start_time": "2027-01-01T10:28:00Z"
-    },
-    {
-      "race_id": "11b3b06d-76c6-44b9-951e-971adfef22df",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 7,
-      "start_time": "2027-01-01T10:35:00Z"
-    },
-    {
-      "race_id": "e32d2e8c-e90b-408c-87d8-3ebe6d1a40e1",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
+      "venue": "Eagle Farm",
       "race_number": 9,
-      "start_time": "2027-01-01T10:38:00Z"
+      "start_time": "2027-01-02T07:15:00Z"
     },
     {
-      "race_id": "ba63cee9-76e7-4353-89ed-31dcb400f4de",
-      "category": "greyhound",
+      "race_id": "bb34a695-14eb-49c8-8087-9712bc7d7a17",
+      "category": "horse",
       "country": "AU",
-      "venue": "Richmond",
-      "race_number": 9,
-      "start_time": "2027-01-01T10:45:00Z"
-    },
-    {
-      "race_id": "64f45e38-7261-4617-ad19-342ac6ea323d",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 9,
-      "start_time": "2027-01-01T10:51:00Z"
-    },
-    {
-      "race_id": "dc5a5733-dd7a-4af2-85de-6ee6154abfa9",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Grafton",
-      "race_number": 8,
-      "start_time": "2027-01-01T10:54:00Z"
-    },
-    {
-      "race_id": "a6e5d305-d45e-4b76-82e0-2f9014dbf118",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 10,
-      "start_time": "2027-01-01T11:02:00Z"
-    },
-    {
-      "race_id": "db06b0ec-214e-4914-8ac5-2cfd42ac55eb",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 10,
-      "start_time": "2027-01-01T11:05:00Z"
-    },
-    {
-      "race_id": "b952103e-398e-45fc-9c00-b818424c3ce8",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 10,
-      "start_time": "2027-01-01T11:12:00Z"
-    },
-    {
-      "race_id": "ebdd3452-be48-43c9-a71e-20bb9c2d4c5c",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
-      "race_number": 1,
-      "start_time": "2027-01-01T11:19:00Z"
-    },
-    {
-      "race_id": "fe5b12ce-d30e-43e7-be63-1b3d95851423",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 11,
-      "start_time": "2027-01-01T11:22:00Z"
-    },
-    {
-      "race_id": "c04012a8-6350-4343-bad4-cf1732680e2f",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 11,
-      "start_time": "2027-01-01T11:25:00Z"
-    },
-    {
-      "race_id": "e43414e7-dd6a-48d0-b3e1-63bbe58cb75e",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 11,
-      "start_time": "2027-01-01T11:28:00Z"
-    },
-    {
-      "race_id": "98b4818f-33b4-43c0-938b-a3d0cfce494f",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
-      "race_number": 2,
-      "start_time": "2027-01-01T11:39:00Z"
-    },
-    {
-      "race_id": "28f749dd-f3d6-4836-9000-2ecb70920f2b",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 12,
-      "start_time": "2027-01-01T11:42:00Z"
-    },
-    {
-      "race_id": "e539c318-9d5d-4b00-ab99-f2da684ea49c",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Richmond",
-      "race_number": 12,
-      "start_time": "2027-01-01T11:45:00Z"
-    },
-    {
-      "race_id": "298f916f-ba89-481c-9b3e-0d32286361cb",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Bendigo",
-      "race_number": 12,
-      "start_time": "2027-01-01T11:48:00Z"
-    },
-    {
-      "race_id": "a01321c6-a838-4e61-9fd2-8fb47dc473e9",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
-      "race_number": 3,
-      "start_time": "2027-01-01T11:57:00Z"
-    },
-    {
-      "race_id": "de92b3d8-d59c-45a6-aebb-cc200be4eea6",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
+      "venue": "Darwin",
       "race_number": 4,
-      "start_time": "2027-01-01T12:18:00Z"
+      "start_time": "2027-01-02T07:19:00Z"
     },
     {
-      "race_id": "27323623-5371-4810-b629-7d7c7af028db",
-      "category": "greyhound",
+      "race_id": "595f7cca-7584-441c-8066-135f960077c5",
+      "category": "horse",
       "country": "AU",
-      "venue": "Mandurah",
+      "venue": "Toowoomba",
+      "race_number": 1,
+      "start_time": "2027-01-02T07:25:00Z"
+    },
+    {
+      "race_id": "ef366298-8b66-4f4d-962c-94d3f9ddba94",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Cranbourne",
+      "race_number": 4,
+      "start_time": "2027-01-02T07:40:00Z"
+    },
+    {
+      "race_id": "dd2442ed-03f9-4a30-84a3-25ba39972d58",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Esperance",
+      "race_number": 4,
+      "start_time": "2027-01-02T07:44:00Z"
+    },
+    {
+      "race_id": "779e9750-3103-4c74-8001-8f49dd8c222a",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Darwin",
       "race_number": 5,
-      "start_time": "2027-01-01T12:35:00Z"
+      "start_time": "2027-01-02T07:49:00Z"
     },
     {
-      "race_id": "b8cf4231-ac25-4f86-bbc0-1f070ae2631f",
-      "category": "greyhound",
+      "race_id": "88e41076-4bd6-4b3e-9697-dedb0f4c4551",
+      "category": "horse",
       "country": "AU",
-      "venue": "Mandurah",
+      "venue": "Eagle Farm",
+      "race_number": 10,
+      "start_time": "2027-01-02T07:52:00Z"
+    },
+    {
+      "race_id": "de1adb2a-c5b4-4f67-ae03-e844ffdac839",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 2,
+      "start_time": "2027-01-02T08:03:00Z"
+    },
+    {
+      "race_id": "2c76797b-e0cc-4419-a6fb-7b06e52db226",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Cranbourne",
+      "race_number": 5,
+      "start_time": "2027-01-02T08:15:00Z"
+    },
+    {
+      "race_id": "c60c652b-9149-4d02-92bf-10923d1fa1d1",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Esperance",
+      "race_number": 5,
+      "start_time": "2027-01-02T08:26:00Z"
+    },
+    {
+      "race_id": "0cac4f30-5835-4c3d-aebd-332a6f72f013",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 3,
+      "start_time": "2027-01-02T08:43:00Z"
+    },
+    {
+      "race_id": "4a80a47b-fbcc-4d66-8c7b-6e8960ae6b5c",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Cranbourne",
       "race_number": 6,
-      "start_time": "2027-01-01T12:53:00Z"
+      "start_time": "2027-01-02T08:50:00Z"
     },
     {
-      "race_id": "bbf10859-b624-4d70-bea1-76d58a25e5c1",
-      "category": "greyhound",
+      "race_id": "f5e5a8b2-279c-4458-aeb3-d508034149a6",
+      "category": "horse",
       "country": "AU",
-      "venue": "Mandurah",
+      "venue": "Esperance",
+      "race_number": 6,
+      "start_time": "2027-01-02T09:01:00Z"
+    },
+    {
+      "race_id": "48ed5889-aa41-4254-8a8e-64a16c9b673b",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 4,
+      "start_time": "2027-01-02T09:18:00Z"
+    },
+    {
+      "race_id": "c14abafb-2a3b-4ab3-bfff-d5797fa9d5c9",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Cranbourne",
       "race_number": 7,
-      "start_time": "2027-01-01T13:13:00Z"
+      "start_time": "2027-01-02T09:25:00Z"
     },
     {
-      "race_id": "9aa2b0cc-24f9-42f8-90d8-549f01241fdc",
-      "category": "greyhound",
+      "race_id": "6767e83a-5c24-4eb3-9f47-ec16ba1d3f6c",
+      "category": "horse",
       "country": "AU",
-      "venue": "Mandurah",
+      "venue": "Esperance",
+      "race_number": 7,
+      "start_time": "2027-01-02T09:36:00Z"
+    },
+    {
+      "race_id": "bfdb57b3-82ad-4040-a5d6-01dfe090c2a1",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 5,
+      "start_time": "2027-01-02T09:58:00Z"
+    },
+    {
+      "race_id": "72f2b64f-1f3b-4529-88d7-4d8bb87127ec",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 1,
+      "start_time": "2027-01-02T10:05:00Z"
+    },
+    {
+      "race_id": "85a127c4-f494-401b-883b-446919a61483",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 6,
+      "start_time": "2027-01-02T10:32:00Z"
+    },
+    {
+      "race_id": "42c80436-7723-4166-b12d-c5ca56f37aa5",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 2,
+      "start_time": "2027-01-02T10:40:00Z"
+    },
+    {
+      "race_id": "ec5a7c1f-9be8-47e5-9aad-4dbc9eedfa23",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
+      "race_number": 7,
+      "start_time": "2027-01-02T11:03:00Z"
+    },
+    {
+      "race_id": "1b26143b-d666-47b8-84a4-0e79d2b260ac",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 3,
+      "start_time": "2027-01-02T11:15:00Z"
+    },
+    {
+      "race_id": "5fb45aec-6126-458f-bd9d-adb92de9059c",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 1,
+      "start_time": "2027-01-02T11:35:00Z"
+    },
+    {
+      "race_id": "2fe68ed2-1857-4bec-b058-e3abf5acd4ab",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Toowoomba",
       "race_number": 8,
-      "start_time": "2027-01-01T13:28:00Z"
+      "start_time": "2027-01-02T11:35:00Z"
     },
     {
-      "race_id": "2c1dd1cb-d608-4b5b-9cea-87393fa504c8",
-      "category": "greyhound",
-      "country": "AU",
-      "venue": "Mandurah",
+      "race_id": "56e7e47f-38b6-4304-a275-bea556399330",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 4,
+      "start_time": "2027-01-02T11:50:00Z"
+    },
+    {
+      "race_id": "5aa8e3e4-47cd-4aa8-b1dd-c563075f835b",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 2,
+      "start_time": "2027-01-02T12:05:00Z"
+    },
+    {
+      "race_id": "3d993368-dd69-40be-b07a-6f92a200a874",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 1,
+      "start_time": "2027-01-02T12:20:00Z"
+    },
+    {
+      "race_id": "91e8daff-ae8d-4270-a912-e2c753af4e4a",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 5,
+      "start_time": "2027-01-02T12:25:00Z"
+    },
+    {
+      "race_id": "1c4d5fca-1287-415f-b2e2-0893812acdcb",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 3,
+      "start_time": "2027-01-02T12:35:00Z"
+    },
+    {
+      "race_id": "19e0648b-af14-4e11-887a-b4f8691b6feb",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 2,
+      "start_time": "2027-01-02T12:55:00Z"
+    },
+    {
+      "race_id": "0a180c70-1b72-4332-96a1-6af5165f019a",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 6,
+      "start_time": "2027-01-02T13:00:00Z"
+    },
+    {
+      "race_id": "d444a868-0ad6-4734-af7f-0814fff6f6e4",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 4,
+      "start_time": "2027-01-02T13:05:00Z"
+    },
+    {
+      "race_id": "d2e25b0b-0d8a-42d9-9ace-6ef8d7fcbcd1",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 3,
+      "start_time": "2027-01-02T13:28:00Z"
+    },
+    {
+      "race_id": "491f000b-5fbd-4f86-9b84-89995304e995",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 7,
+      "start_time": "2027-01-02T13:36:00Z"
+    },
+    {
+      "race_id": "6b349606-2aff-43b4-85ad-3c3563b723ee",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 5,
+      "start_time": "2027-01-02T13:40:00Z"
+    },
+    {
+      "race_id": "dfbdf9cc-4707-472d-8afe-f225de5274bd",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 4,
+      "start_time": "2027-01-02T14:00:00Z"
+    },
+    {
+      "race_id": "47656bb5-327f-4f56-ad1e-33850b644372",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Cork",
+      "race_number": 5,
+      "start_time": "2027-01-02T14:10:00Z"
+    },
+    {
+      "race_id": "cc8cb39f-d9c6-45d6-b76c-6d6f5e6ac07a",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
+      "race_number": 8,
+      "start_time": "2027-01-02T14:12:00Z"
+    },
+    {
+      "race_id": "67d7d182-3917-4ce9-8af3-d1cca6f2c69e",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 6,
+      "start_time": "2027-01-02T14:15:00Z"
+    },
+    {
+      "race_id": "2da2a9fb-f9d3-4a5e-9fff-54d2679c3cdc",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 5,
+      "start_time": "2027-01-02T14:33:00Z"
+    },
+    {
+      "race_id": "a68035ef-c96a-4f9b-8d53-f8194ae541a0",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Greyville",
+      "race_number": 1,
+      "start_time": "2027-01-02T14:37:00Z"
+    },
+    {
+      "race_id": "f793933b-312a-4404-99da-420c870dc9a4",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 7,
+      "start_time": "2027-01-02T14:45:00Z"
+    },
+    {
+      "race_id": "febe1136-511a-43c6-8daf-a1ffcfc33e4e",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Turffontein",
       "race_number": 9,
-      "start_time": "2027-01-01T13:48:00Z"
+      "start_time": "2027-01-02T14:52:00Z"
     },
     {
-      "race_id": "46bb7170-540a-413b-9452-34ea8078fbcd",
+      "race_id": "06a0483c-c7ca-4ee0-be6a-f7dc1bea6d9e",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Ayr",
+      "race_number": 6,
+      "start_time": "2027-01-02T15:10:00Z"
+    },
+    {
+      "race_id": "79d4c85a-ee0b-41af-9196-99fa30480728",
+      "category": "horse",
+      "country": "ZA",
+      "venue": "Greyville",
+      "race_number": 2,
+      "start_time": "2027-01-02T15:15:00Z"
+    },
+    {
+      "race_id": "3ebc4200-dd91-4072-b8d2-0448273f0a58",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Lingfield",
+      "race_number": 8,
+      "start_time": "2027-01-02T15:22:00Z"
+    },
+    {
+      "race_id": "d69bc3a1-5f59-4d55-bcfe-b111cc862577",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Towcester",
+      "race_number": 5,
+      "start_time": "2027-01-01T15:38:00Z"
+    },
+    {
+      "race_id": "9c7c711b-9e95-496d-8e1c-d3eb9908eecc",
       "category": "greyhound",
       "country": "GB",
       "venue": "Star Pelaw",
-      "race_number": 1,
-      "start_time": "2027-01-01T13:54:00Z"
+      "race_number": 7,
+      "start_time": "2027-01-01T15:41:00Z"
     },
     {
-      "race_id": "07e7fd8f-e524-466f-90a1-83e558fcced2",
+      "race_id": "98631512-236b-4b10-be2b-a2ee99b31ed5",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Kinsley",
+      "race_number": 5,
+      "start_time": "2027-01-01T15:44:00Z"
+    },
+    {
+      "race_id": "a68bbbe4-0e2a-4fed-9e1b-ff427bd4981e",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 5,
+      "start_time": "2027-01-01T15:51:00Z"
+    },
+    {
+      "race_id": "d86ce2bf-e24f-431c-82ba-989ba4fc17eb",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Towcester",
+      "race_number": 6,
+      "start_time": "2027-01-01T15:57:00Z"
+    },
+    {
+      "race_id": "45df293e-0c6c-4477-aa2f-30a2dcf28f9e",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Star Pelaw",
+      "race_number": 8,
+      "start_time": "2027-01-01T15:59:00Z"
+    },
+    {
+      "race_id": "d7fcdaee-3ece-499f-8970-5b703a7b996c",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Kinsley",
+      "race_number": 6,
+      "start_time": "2027-01-01T16:03:00Z"
+    },
+    {
+      "race_id": "35f5f058-7f11-47a6-8419-f6147e74758d",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 6,
+      "start_time": "2027-01-01T16:09:00Z"
+    },
+    {
+      "race_id": "e362978c-2dac-400a-a146-9cecd6690140",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Towcester",
+      "race_number": 7,
+      "start_time": "2027-01-01T16:16:00Z"
+    },
+    {
+      "race_id": "a3c233d8-5754-4445-abdb-c29129ffe053",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Star Pelaw",
+      "race_number": 9,
+      "start_time": "2027-01-01T16:18:00Z"
+    },
+    {
+      "race_id": "87288e2b-12b8-450c-9649-a9f8a449fc2d",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Kinsley",
+      "race_number": 7,
+      "start_time": "2027-01-01T16:22:00Z"
+    },
+    {
+      "race_id": "f9bb01c1-8b87-4c75-a4aa-b6fc164edf32",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 7,
+      "start_time": "2027-01-01T16:28:00Z"
+    },
+    {
+      "race_id": "6a9eefae-65c2-438f-b9df-2aea8a15c973",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Towcester",
+      "race_number": 8,
+      "start_time": "2027-01-01T16:34:00Z"
+    },
+    {
+      "race_id": "da3caa28-eddb-4648-9e19-43b425ffe069",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Star Pelaw",
+      "race_number": 10,
+      "start_time": "2027-01-01T16:37:00Z"
+    },
+    {
+      "race_id": "d821c70e-9640-43b3-9b4c-d1eb31dbdddd",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Kinsley",
+      "race_number": 8,
+      "start_time": "2027-01-01T16:41:00Z"
+    },
+    {
+      "race_id": "f4637400-8ed8-47ab-ba34-ac2173d549a0",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Newcastle",
+      "race_number": 8,
+      "start_time": "2027-01-01T16:47:00Z"
+    },
+    {
+      "race_id": "d2f754e7-efa1-4a66-b978-39ae4ffa8990",
       "category": "greyhound",
       "country": "AU",
-      "venue": "Mandurah",
-      "race_number": 10,
-      "start_time": "2027-01-01T14:03:00Z"
+      "venue": "Q2 Parklands",
+      "race_number": 1,
+      "start_time": "2027-01-02T07:16:00Z"
+    },
+    {
+      "race_id": "25b771c3-1ea1-41d1-8c6c-6e6eb3414ab3",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Gosford City",
+      "race_number": 6,
+      "start_time": "2027-01-02T09:45:00Z"
+    },
+    {
+      "race_id": "fb6587e5-393c-47e3-bdb0-c1e289bd8fda",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Sale",
+      "race_number": 8,
+      "start_time": "2027-01-02T10:21:00Z"
+    },
+    {
+      "race_id": "46af2b46-a743-4c8a-b9dd-3b9c6e5da026",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Gosford City",
+      "race_number": 8,
+      "start_time": "2027-01-02T10:36:00Z"
+    },
+    {
+      "race_id": "260d60b7-5864-4d92-9e30-03d4a00d3215",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 2,
+      "start_time": "2027-01-02T12:01:00Z"
+    },
+    {
+      "race_id": "9ab38c26-8767-46c4-af50-43bfa4901e6e",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 3,
+      "start_time": "2027-01-02T12:22:00Z"
+    },
+    {
+      "race_id": "e100c866-d673-459a-8185-17c028e9a368",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 4,
+      "start_time": "2027-01-02T12:46:00Z"
+    },
+    {
+      "race_id": "6691090a-997c-49cb-9c34-9894ad603ae7",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 5,
+      "start_time": "2027-01-02T13:03:00Z"
+    },
+    {
+      "race_id": "50a41688-e19c-48e8-9904-95afb8cc8404",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 6,
+      "start_time": "2027-01-02T13:18:00Z"
+    },
+    {
+      "race_id": "4d1a35ef-30f4-40d0-b59e-464a69376159",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 7,
+      "start_time": "2027-01-02T13:34:00Z"
+    },
+    {
+      "race_id": "31a2fa38-c143-481c-96e4-c4a3a87f5a68",
+      "category": "greyhound",
+      "country": "AU",
+      "venue": "Cannington",
+      "race_number": 8,
+      "start_time": "2027-01-02T13:53:00Z"
     }
   ],
   "errors": [],
-  "credits_remaining": "1480",
+  "credits_remaining": "1470",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
       "country": "AE",
       "category": "horse",
-      "races": 2,
+      "races": 3,
       "status": "queried"
     },
     {
       "country": "AU",
       "category": "horse",
-      "races": 72,
+      "races": 92,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 48,
-      "status": "queried"
-    },
-    {
-      "country": "HK",
-      "category": "horse",
-      "races": 6,
+      "races": 21,
       "status": "queried"
     },
     {
       "country": "IE",
       "category": "horse",
-      "races": 7,
-      "status": "queried"
-    },
-    {
-      "country": "JP",
-      "category": "horse",
-      "races": 4,
+      "races": 1,
       "status": "queried"
     },
     {
@@ -1830,32 +1690,43 @@
       "status": "queried"
     },
     {
+      "country": "TR",
+      "category": "horse",
+      "races": 2,
+      "status": "queried"
+    },
+    {
+      "country": "US",
+      "category": "horse",
+      "races": 39,
+      "status": "queried"
+    },
+    {
       "country": "ZA",
       "category": "horse",
-      "races": 9,
+      "races": 11,
       "status": "queried"
     },
     {
       "country": "AU",
       "category": "greyhound",
-      "races": 63,
+      "races": 11,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "greyhound",
-      "races": 1,
+      "races": 16,
       "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 221,
-    "valid_place_candidates": 5,
+    "races_checked": 205,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 5,
-  "new_settlements": 2,
+  "verified_place_candidates": 0,
+  "new_settlements": 5,
   "results_returned": 200,
   "settlement_diagnostics": [
     {
@@ -2537,34 +2408,9 @@
       "key": "PLACE:greyhound:f255ed92-2bd2-4324-97de-859c52188ff8:1",
       "runner_name": "Where's Pablo",
       "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:horse:93979cd4-0010-4650-96b6-33358f950f7c:8",
-      "runner_name": "Dark Matter",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:c1f3a592-aa4a-48f1-84f8-505c8373548b:1",
-      "runner_name": "Send It Ace",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:ec743f4d-b827-4a1a-bd4b-35af891e6128:1",
-      "runner_name": "Torpedo Giblet",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:522480b6-ada9-4f62-a4b9-857cd8f2c108:1",
-      "runner_name": "Typhoon Baylee",
-      "reason": "赛果接口未返回该赛事"
-    },
-    {
-      "key": "PLACE:greyhound:3b65c8eb-8e21-4d50-9d83-727f04e13f35:2",
-      "runner_name": "Outplayed",
-      "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2027-01-01T06:57:18.919971+00:00",
+  "settlement_checked_at": "2027-01-01T15:36:31.281093+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -2604,12 +2450,12 @@
       "category": "greyhound",
       "band": "1.50–1.79",
       "bets": 34,
-      "settled": 14,
-      "open": 17,
+      "settled": 15,
+      "open": 16,
       "wins": 8,
-      "hit_rate_pct": 57.14,
-      "profit_aud": "-1.65",
-      "roi_pct": -11.79
+      "hit_rate_pct": 53.33,
+      "profit_aud": "-2.65",
+      "roi_pct": -17.67
     },
     {
       "category": "greyhound",
@@ -2634,10 +2480,10 @@
       "roi_pct": null
     }
   ],
-  "wins": 192,
-  "losses": 37,
-  "paper_bets_open": 141,
-  "new_paper_bets": 5,
+  "wins": 195,
+  "losses": 39,
+  "paper_bets_open": 136,
+  "new_paper_bets": 0,
   "recent_paper_bets": [
     {
       "key": "PLACE:horse:179ab53e-f35c-4cfd-aa6c-12ec3f46bc73:5",
@@ -2865,8 +2711,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T06:57:15.715357+00:00",
       "start_time": "2027-01-01T07:00:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.28",
+        "profit_aud": "0.28",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T15:36:27.127136+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:c1f3a592-aa4a-48f1-84f8-505c8373548b:1",
@@ -2882,8 +2734,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T06:57:18.919501+00:00",
       "start_time": "2027-01-01T07:08:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.12",
+        "profit_aud": "0.12",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T15:36:27.127172+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:ec743f4d-b827-4a1a-bd4b-35af891e6128:1",
@@ -2899,8 +2757,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T06:57:18.919598+00:00",
       "start_time": "2027-01-01T07:16:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "WON",
+      "settlement": {
+        "position": 1,
+        "payout_aud": "1.35",
+        "profit_aud": "0.35",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T15:36:27.127183+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:522480b6-ada9-4f62-a4b9-857cd8f2c108:1",
@@ -2916,8 +2780,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T06:57:18.919642+00:00",
       "start_time": "2027-01-01T07:19:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 4,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T15:36:27.127192+00:00"
+      }
     },
     {
       "key": "PLACE:greyhound:3b65c8eb-8e21-4d50-9d83-727f04e13f35:2",
@@ -2933,8 +2803,14 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2027-01-01T06:57:18.919680+00:00",
       "start_time": "2027-01-01T07:27:00Z",
-      "status": "OPEN",
-      "settlement": null
+      "status": "LOST",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "0.00",
+        "profit_aud": "-1.00",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T15:36:27.127200+00:00"
+      }
     }
   ]
 }
