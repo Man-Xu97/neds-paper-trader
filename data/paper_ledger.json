@@ -1,5 +1,5 @@
 {
-  "cash_aud": "876.28",
+  "cash_aud": "875.68",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -8029,6 +8029,46 @@
       "source": "PuntersEdge / Neds",
       "observed_at": "2026-12-31T19:00:28.350252+00:00",
       "start_time": "2026-12-31T19:08:00Z",
+      "status": "WON",
+      "settlement": {
+        "position": 3,
+        "payout_aud": "1.40",
+        "profit_aud": "0.40",
+        "source": "PuntersEdge final results",
+        "settled_at": "2027-01-01T00:13:22.403332+00:00"
+      }
+    },
+    {
+      "key": "PLACE:horse:9642d330-b065-4e83-a175-67cb4fe535b7:1",
+      "race_id": "9642d330-b065-4e83-a175-67cb4fe535b7",
+      "category": "horse",
+      "runner_id": "1",
+      "runner_name": "Penvose Lad",
+      "market": "PLACE",
+      "win_odds": "3.2",
+      "odds": "1.75",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T00:13:25.945381+00:00",
+      "start_time": "2027-01-01T00:25:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:greyhound:33b2bb51-4033-49db-82b6-b124a120d9ee:6",
+      "race_id": "33b2bb51-4033-49db-82b6-b124a120d9ee",
+      "category": "greyhound",
+      "runner_id": "6",
+      "runner_name": "Elswyk Sid",
+      "market": "PLACE",
+      "win_odds": "1.85",
+      "odds": "1.26",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-01T00:13:28.374111+00:00",
+      "start_time": "2027-01-01T00:32:00Z",
       "status": "OPEN",
       "settlement": null
     }
