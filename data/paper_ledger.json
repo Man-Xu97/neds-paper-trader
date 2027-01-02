@@ -1,5 +1,5 @@
 {
-  "cash_aud": "877.44",
+  "cash_aud": "875.44",
   "bets": [
     {
       "key": "PLACE:greyhound:58f48586-a61d-4bff-b55b-7f6a329ab4b4:2",
@@ -8198,6 +8198,40 @@
         "source": "PuntersEdge final results",
         "settled_at": "2027-01-01T15:36:27.127200+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:e17e4fa3-f361-43c5-9f8f-3f89af7acca8:3",
+      "race_id": "e17e4fa3-f361-43c5-9f8f-3f89af7acca8",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Pretty Dang Fast",
+      "market": "PLACE",
+      "win_odds": "2.05",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-02T02:16:32.768642+00:00",
+      "start_time": "2027-01-02T02:17:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:5c203023-cbb3-4b97-a921-74af58d57230:14",
+      "race_id": "5c203023-cbb3-4b97-a921-74af58d57230",
+      "category": "horse",
+      "runner_id": "14",
+      "runner_name": "Tempranillo",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-02T02:16:32.768792+00:00",
+      "start_time": "2027-01-02T02:18:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }

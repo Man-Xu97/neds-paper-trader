@@ -1,217 +1,25 @@
 {
-  "updated_at": "2027-01-01T21:48:53.435789+00:00",
+  "updated_at": "2027-01-02T02:16:29.811823+00:00",
   "mode": "LOWEST_WIN_ODDS_PLACE_PAPER",
   "source": "PuntersEdge / Neds",
   "live_betting": false,
   "paper_betting_enabled": true,
-  "bankroll_aud": "877.44",
+  "bankroll_aud": "875.44",
   "stake_aud": 1,
   "settled_bets": 234,
   "profit_aud": "13.44",
-  "place_bets": 394,
+  "place_bets": 396,
   "favourite_vs_field_bets": 0,
-  "races_seen_total": 13946,
-  "new_races": 96,
+  "races_seen_total": 13968,
+  "new_races": 22,
   "observations": [
-    {
-      "race_id": "e9218710-965b-43c4-ae72-04be5b74d056",
-      "category": "horse",
-      "country": "US",
-      "venue": "Oaklawn Park",
-      "race_number": 8,
-      "start_time": "2027-01-01T21:58:00Z"
-    },
-    {
-      "race_id": "61737c9d-c3ff-4d33-a057-25ff9749768d",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 6,
-      "start_time": "2027-01-01T22:05:00Z"
-    },
-    {
-      "race_id": "c5d9b275-2655-4203-a1a1-17b61cab8ff7",
-      "category": "horse",
-      "country": "US",
-      "venue": "Oaklawn Park",
-      "race_number": 9,
-      "start_time": "2027-01-01T22:26:00Z"
-    },
-    {
-      "race_id": "8a9d14db-1937-4f6e-a5fd-738ae82848d7",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 7,
-      "start_time": "2027-01-01T22:35:00Z"
-    },
-    {
-      "race_id": "d306b340-7a81-45e9-b94d-f740df3c5424",
-      "category": "horse",
-      "country": "US",
-      "venue": "Oaklawn Park",
-      "race_number": 10,
-      "start_time": "2027-01-01T22:54:00Z"
-    },
-    {
-      "race_id": "0c4c0653-ad36-422f-a5b6-25e44ade41aa",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 1,
-      "start_time": "2027-01-01T22:55:00Z"
-    },
-    {
-      "race_id": "bd93665e-99c2-43e4-ab52-0455cc75d3a0",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 8,
-      "start_time": "2027-01-01T23:05:00Z"
-    },
-    {
-      "race_id": "91a6d565-b27e-4c52-a192-8c12bf2d7039",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 2,
-      "start_time": "2027-01-01T23:25:00Z"
-    },
-    {
-      "race_id": "6d52b3ee-1995-475d-b741-3c55b17200bd",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Tauranga",
-      "race_number": 1,
-      "start_time": "2027-01-01T23:30:00Z"
-    },
-    {
-      "race_id": "2c11c694-e577-49ef-81f2-1539df892e6b",
-      "category": "horse",
-      "country": "US",
-      "venue": "Fair Grounds",
-      "race_number": 9,
-      "start_time": "2027-01-01T23:35:00Z"
-    },
-    {
-      "race_id": "7f5b4f73-fc1c-4220-8ca5-8aedd28080d8",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 3,
-      "start_time": "2027-01-01T23:55:00Z"
-    },
-    {
-      "race_id": "83a6e882-2fa6-4873-ac93-dd0fb503ce59",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Tauranga",
-      "race_number": 2,
-      "start_time": "2027-01-02T00:00:00Z"
-    },
-    {
-      "race_id": "df42a907-cc76-4788-9651-d17783aaf89f",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 4,
-      "start_time": "2027-01-02T00:25:00Z"
-    },
-    {
-      "race_id": "d269b9ba-bcec-4678-8e93-f0beb80a6426",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Tauranga",
-      "race_number": 3,
-      "start_time": "2027-01-02T00:35:00Z"
-    },
-    {
-      "race_id": "4575f53b-c8b9-4256-bead-21049aa4691f",
-      "category": "horse",
-      "country": "US",
-      "venue": "Turfway Park",
-      "race_number": 5,
-      "start_time": "2027-01-02T00:55:00Z"
-    },
-    {
-      "race_id": "b8314fed-fcdd-43ab-8ee8-497daab5778b",
-      "category": "horse",
-      "country": "US",
-      "venue": "Sam Houston",
-      "race_number": 2,
-      "start_time": "2027-01-02T00:57:00Z"
-    },
-    {
-      "race_id": "81ad5cdc-8868-4c53-b60a-27460fce5da3",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Tauranga",
-      "race_number": 4,
-      "start_time": "2027-01-02T01:15:00Z"
-    },
-    {
-      "race_id": "6ee379b8-cecd-4dbd-bdf2-68c830631118",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 1,
-      "start_time": "2027-01-02T01:20:00Z"
-    },
-    {
-      "race_id": "0fff7b0b-5652-402a-b69f-3588c668de31",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Randwick",
-      "race_number": 1,
-      "start_time": "2027-01-02T01:35:00Z"
-    },
-    {
-      "race_id": "a698cc2f-f8d4-4566-a9a5-cf2f1f6123a9",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Geelong",
-      "race_number": 2,
-      "start_time": "2027-01-02T01:50:00Z"
-    },
-    {
-      "race_id": "b970b022-8426-41b9-8314-dbe506212861",
-      "category": "horse",
-      "country": "US",
-      "venue": "Sam Houston",
-      "race_number": 4,
-      "start_time": "2027-01-02T01:51:00Z"
-    },
-    {
-      "race_id": "3f6350f9-08fc-49de-8d1b-d1e8a85cd8e1",
-      "category": "horse",
-      "country": "NZ",
-      "venue": "Tauranga",
-      "race_number": 5,
-      "start_time": "2027-01-02T01:57:00Z"
-    },
-    {
-      "race_id": "b4fd884a-7cda-4607-b254-add1a99bc0a1",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Gawler",
-      "race_number": 1,
-      "start_time": "2027-01-02T02:01:00Z"
-    },
-    {
-      "race_id": "fcbb384b-dff4-4105-9785-0c34d4e8d9c8",
-      "category": "horse",
-      "country": "AU",
-      "venue": "Randwick",
-      "race_number": 2,
-      "start_time": "2027-01-02T02:10:00Z"
-    },
     {
       "race_id": "e17e4fa3-f361-43c5-9f8f-3f89af7acca8",
       "category": "horse",
       "country": "US",
       "venue": "Sam Houston",
       "race_number": 5,
-      "start_time": "2027-01-02T02:18:00Z"
+      "start_time": "2027-01-02T02:17:00Z"
     },
     {
       "race_id": "5c203023-cbb3-4b97-a921-74af58d57230",
@@ -222,6 +30,14 @@
       "start_time": "2027-01-02T02:18:00Z"
     },
     {
+      "race_id": "5111a75f-8ea5-4b98-97ee-08503d95ad8a",
+      "category": "horse",
+      "country": "US",
+      "venue": "Turfway Park",
+      "race_number": 8,
+      "start_time": "2027-01-02T02:25:00Z"
+    },
+    {
       "race_id": "53164332-8298-4c92-99eb-821d1e0d0fdb",
       "category": "horse",
       "country": "AU",
@@ -230,12 +46,20 @@
       "start_time": "2027-01-02T02:25:00Z"
     },
     {
+      "race_id": "8e1e5fae-d890-4b2d-b63e-6b661027776c",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Kawasaki",
+      "race_number": 2,
+      "start_time": "2027-01-02T02:30:00Z"
+    },
+    {
       "race_id": "2bab7021-fdc2-4f68-9273-ffc84b77f0b0",
       "category": "horse",
       "country": "NZ",
       "venue": "Tauranga",
       "race_number": 6,
-      "start_time": "2027-01-02T02:32:00Z"
+      "start_time": "2027-01-02T02:34:00Z"
     },
     {
       "race_id": "b91b3551-2396-4dd8-a847-fb48980bbb6a",
@@ -243,7 +67,7 @@
       "country": "AU",
       "venue": "Gawler",
       "race_number": 2,
-      "start_time": "2027-01-02T02:36:00Z"
+      "start_time": "2027-01-02T02:39:00Z"
     },
     {
       "race_id": "b0587476-3910-4946-924f-40e9b3291359",
@@ -262,11 +86,27 @@
       "start_time": "2027-01-02T02:53:00Z"
     },
     {
+      "race_id": "4b56e709-b1fb-485b-9f8b-31ba9e2798e1",
+      "category": "horse",
+      "country": "US",
+      "venue": "Turfway Park",
+      "race_number": 9,
+      "start_time": "2027-01-02T02:55:00Z"
+    },
+    {
       "race_id": "60f7ee93-4ebc-4233-a0ab-b4f9322a4025",
       "category": "horse",
       "country": "AU",
       "venue": "Geelong",
       "race_number": 4,
+      "start_time": "2027-01-02T03:00:00Z"
+    },
+    {
+      "race_id": "61f2644f-5c72-4d16-9429-a5f354f05b70",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Kawasaki",
+      "race_number": 3,
       "start_time": "2027-01-02T03:00:00Z"
     },
     {
@@ -283,7 +123,7 @@
       "country": "NZ",
       "venue": "Tauranga",
       "race_number": 7,
-      "start_time": "2027-01-02T03:07:00Z"
+      "start_time": "2027-01-02T03:08:00Z"
     },
     {
       "race_id": "36922d4c-48c3-4361-ac54-178c32be90c0",
@@ -350,6 +190,22 @@
       "start_time": "2027-01-02T03:35:00Z"
     },
     {
+      "race_id": "4f431bc3-ba3a-4c85-ae28-d4d5b461da2e",
+      "category": "horse",
+      "country": "JP",
+      "venue": "Kawasaki",
+      "race_number": 4,
+      "start_time": "2027-01-02T03:35:00Z"
+    },
+    {
+      "race_id": "9c773d8b-74f3-49ec-9872-1861280c2a54",
+      "category": "horse",
+      "country": "US",
+      "venue": "Sam Houston",
+      "race_number": 8,
+      "start_time": "2027-01-02T03:39:00Z"
+    },
+    {
       "race_id": "7f02c89d-733f-493b-829b-a60d2b978c6e",
       "category": "horse",
       "country": "AU",
@@ -363,7 +219,7 @@
       "country": "NZ",
       "venue": "Tauranga",
       "race_number": 8,
-      "start_time": "2027-01-02T03:42:00Z"
+      "start_time": "2027-01-02T03:43:00Z"
     },
     {
       "race_id": "e6127015-d73f-4ef2-b7a9-aae17a9a309f",
@@ -435,7 +291,7 @@
       "country": "NZ",
       "venue": "Tauranga",
       "race_number": 9,
-      "start_time": "2027-01-02T04:17:00Z"
+      "start_time": "2027-01-02T04:18:00Z"
     },
     {
       "race_id": "61af1a5b-5148-4221-9639-29be38fc5188",
@@ -1046,19 +902,19 @@
       "start_time": "2027-01-02T12:55:00Z"
     },
     {
-      "race_id": "91819b09-9307-4e93-a406-268c2300063b",
-      "category": "horse",
-      "country": "IE",
-      "venue": "Cork",
-      "race_number": 3,
-      "start_time": "2027-01-02T13:00:00Z"
-    },
-    {
       "race_id": "0a180c70-1b72-4332-96a1-6af5165f019a",
       "category": "horse",
       "country": "ZA",
       "venue": "Turffontein",
       "race_number": 6,
+      "start_time": "2027-01-02T13:00:00Z"
+    },
+    {
+      "race_id": "91819b09-9307-4e93-a406-268c2300063b",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Cork",
+      "race_number": 3,
       "start_time": "2027-01-02T13:00:00Z"
     },
     {
@@ -1254,12 +1110,44 @@
       "start_time": "2027-01-02T15:50:00Z"
     },
     {
+      "race_id": "40eba7c6-4469-4d27-9708-2d277584a243",
+      "category": "horse",
+      "country": "IE",
+      "venue": "Cork",
+      "race_number": 8,
+      "start_time": "2027-01-02T15:54:00Z"
+    },
+    {
+      "race_id": "e9ac8b95-41c3-4bd8-a2e1-871057be2b28",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 5,
+      "start_time": "2027-01-02T16:10:00Z"
+    },
+    {
       "race_id": "168f1df1-bb8f-49c9-88f6-1b671f4fd411",
       "category": "horse",
       "country": "ZA",
       "venue": "Greyville",
       "race_number": 4,
       "start_time": "2027-01-02T16:25:00Z"
+    },
+    {
+      "race_id": "c3ab6eae-0947-42c7-8332-3e71daf3042e",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 6,
+      "start_time": "2027-01-02T16:45:00Z"
+    },
+    {
+      "race_id": "94670cad-2bc8-4141-be90-7ab49fa86d9e",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 1,
+      "start_time": "2027-01-02T17:00:00Z"
     },
     {
       "race_id": "a91e04ce-ea1e-41ee-9281-ddbcbac494c5",
@@ -1270,12 +1158,36 @@
       "start_time": "2027-01-02T17:00:00Z"
     },
     {
+      "race_id": "108343d5-0870-4e88-8882-aa0e38023338",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Wolverhampton",
+      "race_number": 7,
+      "start_time": "2027-01-02T17:15:00Z"
+    },
+    {
+      "race_id": "0c627984-73b7-4d7e-a00b-cf0e0c75cca7",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 2,
+      "start_time": "2027-01-02T17:30:00Z"
+    },
+    {
       "race_id": "6b3a789d-7d1c-4174-a5b4-4c3db7dc0706",
       "category": "horse",
       "country": "ZA",
       "venue": "Greyville",
       "race_number": 6,
       "start_time": "2027-01-02T17:35:00Z"
+    },
+    {
+      "race_id": "e5e2f7c1-cee9-4642-8868-9fb7b9b24bf6",
+      "category": "horse",
+      "country": "GB",
+      "venue": "Southwell",
+      "race_number": 3,
+      "start_time": "2027-01-02T18:00:00Z"
     },
     {
       "race_id": "92fec0d3-58e2-4091-9327-b99619d18e34",
@@ -1292,6 +1204,70 @@
       "venue": "Greyville",
       "race_number": 8,
       "start_time": "2027-01-02T18:45:00Z"
+    },
+    {
+      "race_id": "b336c75d-3d20-4972-912e-ecfa04b684dc",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Matamata",
+      "race_number": 1,
+      "start_time": "2027-01-02T23:35:00Z"
+    },
+    {
+      "race_id": "b418bc99-5023-442e-a4bd-6b1c285344d2",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Matamata",
+      "race_number": 2,
+      "start_time": "2027-01-03T00:10:00Z"
+    },
+    {
+      "race_id": "8244f2b8-335d-4b34-b071-aaeba21694a6",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Matamata",
+      "race_number": 3,
+      "start_time": "2027-01-03T00:45:00Z"
+    },
+    {
+      "race_id": "c54be11d-ed3f-4e10-9030-a39118489925",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Matamata",
+      "race_number": 4,
+      "start_time": "2027-01-03T01:20:00Z"
+    },
+    {
+      "race_id": "d3250ec5-2c4b-4887-8030-9282a08cfc78",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Alice Springs",
+      "race_number": 1,
+      "start_time": "2027-01-03T01:40:00Z"
+    },
+    {
+      "race_id": "d56a0ce2-2132-4d13-bbb9-8bcdffa3dc9c",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Moe",
+      "race_number": 1,
+      "start_time": "2027-01-03T01:50:00Z"
+    },
+    {
+      "race_id": "c70119f6-89b9-4928-bc42-60957d180710",
+      "category": "horse",
+      "country": "NZ",
+      "venue": "Matamata",
+      "race_number": 5,
+      "start_time": "2027-01-03T01:58:00Z"
+    },
+    {
+      "race_id": "c3b9cd5c-3838-455b-b16a-e7e90ba61822",
+      "category": "horse",
+      "country": "AU",
+      "venue": "Gilgandra",
+      "race_number": 1,
+      "start_time": "2027-01-03T02:10:00Z"
     },
     {
       "race_id": "66caf049-f978-4461-a8f9-45640a68b5c0",
@@ -1742,6 +1718,14 @@
       "start_time": "2027-01-02T10:29:00Z"
     },
     {
+      "race_id": "990ac5bf-ef5c-4541-8c1c-d155dc7235ce",
+      "category": "greyhound",
+      "country": "GB",
+      "venue": "Doncaster",
+      "race_number": 1,
+      "start_time": "2027-01-02T10:32:00Z"
+    },
+    {
       "race_id": "db74cc72-f151-41b9-bc28-8f7cfedf320d",
       "category": "greyhound",
       "country": "AU",
@@ -1919,26 +1903,32 @@
     }
   ],
   "errors": [],
-  "credits_remaining": "1460",
+  "credits_remaining": "1450",
   "notice": "每场只选择有效 Neds 独赢赔率最低的参赛者，以实际 Place 赔率进行 A$10 虚拟投注；没有有效 Place 赔率、名次条款或赛前信息则跳过。只做模拟，不提交真实订单。",
   "countries_requested": "ALL_AVAILABLE",
   "country_coverage": [
     {
       "country": "AU",
       "category": "horse",
-      "races": 92,
+      "races": 90,
       "status": "queried"
     },
     {
       "country": "GB",
       "category": "horse",
-      "races": 19,
+      "races": 25,
       "status": "queried"
     },
     {
       "country": "IE",
       "category": "horse",
-      "races": 7,
+      "races": 8,
+      "status": "queried"
+    },
+    {
+      "country": "JP",
+      "category": "horse",
+      "races": 3,
       "status": "queried"
     },
     {
@@ -1950,7 +1940,7 @@
     {
       "country": "US",
       "category": "horse",
-      "races": 16,
+      "races": 5,
       "status": "queried"
     },
     {
@@ -1964,14 +1954,21 @@
       "category": "greyhound",
       "races": 78,
       "status": "queried"
+    },
+    {
+      "country": "GB",
+      "category": "greyhound",
+      "races": 1,
+      "status": "queried"
     }
   ],
   "market_diagnostics": {
-    "races_checked": 238,
+    "races_checked": 236,
+    "valid_place_candidates": 2,
     "explanation": "valid_place_candidates counts races with a lowest-WIN-odds runner and valid Neds PLACE price, terms and start time; duplicates and bankroll limits may reduce new bets."
   },
   "research_market": "PLACE_LOWEST_WIN_ODDS",
-  "verified_place_candidates": 0,
+  "verified_place_candidates": 2,
   "new_settlements": 0,
   "results_returned": 200,
   "settlement_diagnostics": [
@@ -2654,9 +2651,19 @@
       "key": "PLACE:greyhound:f255ed92-2bd2-4324-97de-859c52188ff8:1",
       "runner_name": "Where's Pablo",
       "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:e17e4fa3-f361-43c5-9f8f-3f89af7acca8:3",
+      "runner_name": "Pretty Dang Fast",
+      "reason": "赛果接口未返回该赛事"
+    },
+    {
+      "key": "PLACE:horse:5c203023-cbb3-4b97-a921-74af58d57230:14",
+      "runner_name": "Tempranillo",
+      "reason": "赛果接口未返回该赛事"
     }
   ],
-  "settlement_checked_at": "2027-01-01T21:48:59.104590+00:00",
+  "settlement_checked_at": "2027-01-02T02:16:35.714208+00:00",
   "settlement_error": null,
   "place_odds_analysis": [
     {
@@ -2728,49 +2735,9 @@
   ],
   "wins": 195,
   "losses": 39,
-  "paper_bets_open": 136,
-  "new_paper_bets": 0,
+  "paper_bets_open": 138,
+  "new_paper_bets": 2,
   "recent_paper_bets": [
-    {
-      "key": "PLACE:horse:179ab53e-f35c-4cfd-aa6c-12ec3f46bc73:5",
-      "race_id": "179ab53e-f35c-4cfd-aa6c-12ec3f46bc73",
-      "category": "horse",
-      "runner_id": "5",
-      "runner_name": "Glastonbury Girl",
-      "market": "PLACE",
-      "win_odds": "4.2",
-      "odds": "1.7",
-      "places_paid": 3,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-31T03:47:00.404355+00:00",
-      "start_time": "2026-12-31T05:05:00Z",
-      "status": "OPEN",
-      "settlement": null
-    },
-    {
-      "key": "PLACE:greyhound:dc1d037f-8fa4-4ab4-8326-8e65f368075d:7",
-      "race_id": "dc1d037f-8fa4-4ab4-8326-8e65f368075d",
-      "category": "greyhound",
-      "runner_id": "7",
-      "runner_name": "Jack's Doubled",
-      "market": "PLACE",
-      "win_odds": "2.5",
-      "odds": "1.5",
-      "places_paid": 2,
-      "stake_aud": "1.00",
-      "source": "PuntersEdge / Neds",
-      "observed_at": "2026-12-31T03:47:07.745339+00:00",
-      "start_time": "2026-12-31T03:51:00Z",
-      "status": "LOST",
-      "settlement": {
-        "position": 3,
-        "payout_aud": "0.00",
-        "profit_aud": "-1.00",
-        "source": "PuntersEdge final results",
-        "settled_at": "2026-12-31T11:39:26.554268+00:00"
-      }
-    },
     {
       "key": "PLACE:greyhound:28629c0e-8b3e-476f-ac82-32131f42f86f:8",
       "race_id": "28629c0e-8b3e-476f-ac82-32131f42f86f",
@@ -3057,6 +3024,40 @@
         "source": "PuntersEdge final results",
         "settled_at": "2027-01-01T15:36:27.127200+00:00"
       }
+    },
+    {
+      "key": "PLACE:horse:e17e4fa3-f361-43c5-9f8f-3f89af7acca8:3",
+      "race_id": "e17e4fa3-f361-43c5-9f8f-3f89af7acca8",
+      "category": "horse",
+      "runner_id": "3",
+      "runner_name": "Pretty Dang Fast",
+      "market": "PLACE",
+      "win_odds": "2.05",
+      "odds": "1.4",
+      "places_paid": 2,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-02T02:16:32.768642+00:00",
+      "start_time": "2027-01-02T02:17:00Z",
+      "status": "OPEN",
+      "settlement": null
+    },
+    {
+      "key": "PLACE:horse:5c203023-cbb3-4b97-a921-74af58d57230:14",
+      "race_id": "5c203023-cbb3-4b97-a921-74af58d57230",
+      "category": "horse",
+      "runner_id": "14",
+      "runner_name": "Tempranillo",
+      "market": "PLACE",
+      "win_odds": "3.0",
+      "odds": "1.45",
+      "places_paid": 3,
+      "stake_aud": "1.00",
+      "source": "PuntersEdge / Neds",
+      "observed_at": "2027-01-02T02:16:32.768792+00:00",
+      "start_time": "2027-01-02T02:18:00Z",
+      "status": "OPEN",
+      "settlement": null
     }
   ]
 }
